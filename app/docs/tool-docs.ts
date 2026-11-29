@@ -790,6 +790,37 @@ export const TOOL_DOCS: ToolDoc[] = [
     updated: "November 17, 2026",
   },
   {
+    key: "mp3-tag-editor",
+    name: "MP3 Tag Editor",
+    href: "/tools/mp3-tag-editor/",
+    icon: "/bum/icons/mp3-tag-editor.png",
+    summary:
+      "MP3 Tag Editor edits the ID3 tags inside an MP3: title, artist, album, genre, year, track number, BPM, comment, lyrics, and the album cover picture. Drop a file in and any tags it already carries fill the form, so fixing one field takes seconds. The retagged MP3 downloads straight from your browser.",
+    steps: [
+      "Drop your MP3 onto the page, or click to pick it. Existing tags fill in automatically.",
+      "Edit any of the fields: song name, artist, album name, genre, year, track number, BPM, comment, and lyrics.",
+      "Add an album cover, or replace the one the file already has, with a JPG or PNG.",
+      "Download the tagged MP3. If artist and title are set, the file is named after them.",
+    ],
+    goodToKnow: [
+      "MP3 Tag Editor is free, with no sign-up.",
+      "Everything runs in your browser. Your audio is never uploaded or sent anywhere.",
+      "The audio itself is copied through untouched. Only the tag block is rebuilt, so sound and quality do not change.",
+      "The cover is embedded as the front cover picture, which is what music players and streaming uploads read.",
+    ],
+    data: "Your MP3 is read and rewritten on your device only. Nothing is stored or sent to Bum Bum.",
+    tips: [
+      "Tag songs before you upload them anywhere. Players and platforms read the tags inside the file, not the filename.",
+      "Square cover art at 1000 pixels or larger stays sharp in players. A small cover looks fine on a phone and fuzzy on a TV.",
+      "Fields this page does not show, like composer or disc number, are not carried into the saved file. The FAQ on the tool page says the same, plainly.",
+    ],
+    faq: [
+      ["Does editing tags change the sound?", "No. The audio is copied through exactly as it was. Only the ID3 tag block at the front of the file changes."],
+      ["Which tags can I edit?", "Title, artist, album, genre, year, track number, BPM, comment, lyrics, and the album cover picture."],
+    ],
+    updated: "November 29, 2026",
+  },
+  {
     key: "purr-code",
     name: "QR Code Generator",
     href: "/tools/purr-code/",

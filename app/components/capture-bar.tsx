@@ -105,6 +105,7 @@ const PIN_PLACEHOLDERS: Record<string, string> = {
   "jpg-to-pdf": "Drop the images here to make one PDF…",
   "image-to-pdf": "Drop the images here to make one PDF…",
   "zoom-in-on-photo": "Drop the photo here to zoom right into it…",
+  "mp3-tag-editor": "Drop the MP3 here to fix its tags and cover…",
   "split-pdf": "Drop the PDF here to pull pages out of it…",
   "png-to-jpg": "Drop the PNG here to turn it into a JPG…",
   "sound-human": "e.g. Paste the AI-sounding draft, get the add-ons that fix the voice…",
