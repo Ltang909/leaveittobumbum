@@ -1,26 +1,26 @@
 <?php require dirname(__DIR__, 2) . '/api/_bootstrap.php'; $subject = pageSubject(); $user = $subject['kind'] === 'user' ? $subject['user'] : null; $isGuest = $subject['kind'] === 'guest'; $guestId = $isGuest ? $subject['guest_id'] : null; $usage = $subject['kind'] === 'none' ? null : subjectUsage($subject); ?>
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no"><title>Photo Zoom Viewer | Zoom Into a Photo in Your Browser | Leave It to Bum Bum</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no"><title>Zoom In On Photo | Zoom Into a Photo in Your Browser | Leave It to Bum Bum</title>
 <meta name="description" content="Free photo zoom viewer that runs in your browser. Paste or drop a photo, scroll to zoom in right where your cursor sits, drag to look around, go full screen. Your photo never leaves your device.">
-<meta property="og:title" content="Photo Zoom Viewer | Zoom Into a Photo in Your Browser | Leave It to Bum Bum">
+<meta property="og:title" content="Zoom In On Photo | Zoom Into a Photo in Your Browser | Leave It to Bum Bum">
 <meta property="og:description" content="Free photo zoom viewer that runs in your browser. Paste or drop a photo, scroll to zoom in right where your cursor sits, drag to look around, go full screen. Your photo never leaves your device.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://leaveittobumbum.com/tools/photo-zoom-viewer/">
-<meta property="og:image" content="https://leaveittobumbum.com/bum/og/photo-zoom-viewer.jpg">
+<meta property="og:url" content="https://leaveittobumbum.com/tools/zoom-in-on-photo/">
+<meta property="og:image" content="https://leaveittobumbum.com/bum/og/zoom-in-on-photo.jpg">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Photo Zoom Viewer | Zoom Into a Photo in Your Browser | Leave It to Bum Bum">
+<meta name="twitter:title" content="Zoom In On Photo | Zoom Into a Photo in Your Browser | Leave It to Bum Bum">
 <meta name="twitter:description" content="Free photo zoom viewer that runs in your browser. Paste or drop a photo, scroll to zoom in right where your cursor sits, drag to look around, go full screen. Your photo never leaves your device.">
-<meta name="twitter:image" content="https://leaveittobumbum.com/bum/og/photo-zoom-viewer.jpg">
-<link rel="canonical" href="https://leaveittobumbum.com/tools/photo-zoom-viewer/">
+<meta name="twitter:image" content="https://leaveittobumbum.com/bum/og/zoom-in-on-photo.jpg">
+<link rel="canonical" href="https://leaveittobumbum.com/tools/zoom-in-on-photo/">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "Photo Zoom Viewer",
+  "name": "Zoom In On Photo",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "description": "Free photo zoom viewer that runs in your browser. Paste or drop a photo, scroll to zoom in right where your cursor sits, drag to look around, go full screen. Your photo never leaves your device.",
-  "url": "https://leaveittobumbum.com/tools/photo-zoom-viewer/"
+  "url": "https://leaveittobumbum.com/tools/zoom-in-on-photo/"
 }
 </script>
 <script type="application/ld+json">
@@ -37,9 +37,9 @@
   ]
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Photo Zoom Viewer | Leave It to Bum Bum","speakable":{"@type":"SpeakableSpecification","cssSelector":["#faq summary","#faq details p"]}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Toolbox","item":"https://leaveittobumbum.com/tools/"},{"@type":"ListItem","position":2,"name":"Photo Zoom Viewer","item":"https://leaveittobumbum.com/tools/photo-zoom-viewer/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use Photo Zoom Viewer","description":"Zoom into a photo in your browser, right where your cursor sits.","step":[{"@type":"HowToStep","position":1,"name":"Paste a photo with Ctrl+V or Cmd+V, or drop one onto the page."},{"@type":"HowToStep","position":2,"name":"Put your cursor over the detail and scroll to zoom in on it."},{"@type":"HowToStep","position":3,"name":"Drag to look around. Double-click to jump between the full photo and full size."},{"@type":"HowToStep","position":4,"name":"Go full screen for a closer look, or copy and download the view to keep it."}]}</script><link rel="stylesheet" href="/app.css?v=11"><link rel="icon" href="/bum/favicon-cat.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..900&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet"><?php require dirname(__DIR__, 2) . '/includes/analytics.php'; ?><style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Zoom In On Photo | Leave It to Bum Bum","speakable":{"@type":"SpeakableSpecification","cssSelector":["#faq summary","#faq details p"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Toolbox","item":"https://leaveittobumbum.com/tools/"},{"@type":"ListItem","position":2,"name":"Zoom In On Photo","item":"https://leaveittobumbum.com/tools/zoom-in-on-photo/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to use Zoom In On Photo","description":"Zoom into a photo in your browser, right where your cursor sits.","step":[{"@type":"HowToStep","position":1,"name":"Paste a photo with Ctrl+V or Cmd+V, or drop one onto the page."},{"@type":"HowToStep","position":2,"name":"Put your cursor over the detail and scroll to zoom in on it."},{"@type":"HowToStep","position":3,"name":"Drag to look around. Double-click to jump between the full photo and full size."},{"@type":"HowToStep","position":4,"name":"Go full screen for a closer look, or copy and download the view to keep it."}]}</script><link rel="stylesheet" href="/app.css?v=11"><link rel="icon" href="/bum/favicon-cat.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..900&family=Nunito+Sans:wght@400;700;800;900&display=swap" rel="stylesheet"><?php require dirname(__DIR__, 2) . '/includes/analytics.php'; ?><style>
 h1{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:.98;letter-spacing:-.045em;margin:0 0 20px;font-size:clamp(2rem,5.2vw,4.5rem);max-width:none}.lede{max-width:none}
 .dropzone{border:2px dashed #d9cdae;border-radius:14px;background:#fffdf8;padding:28px 20px;text-align:center;cursor:pointer;transition:border-color .15s;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .dropzone:hover,.dropzone.over{border-color:#b3a37e;background:#fff}
@@ -65,7 +65,7 @@ section.panel{border:1px solid #e2d7bf;box-shadow:0 2px 10px rgba(90,72,38,.08)}
 .viewer-wrap:fullscreen .viewer-note{color:#cfc6ae}
 details{border-top:1px solid var(--line);padding:10px 0}details:last-child{border-bottom:1px solid var(--line)}summary{font-weight:800;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"+ ";color:var(--accent,#b3541e)}details[open] summary::before{content:"- "}
 @media (max-width:860px){main.shell{display:flex;flex-direction:column}main.shell>p.lede.bb-desc{order:40}main.shell>section#faq{order:50}main.shell>section[aria-label="More tiny tools"]{order:60}main.shell>section[aria-label="Guide"]{order:70}}
-</style></head><body><?php $showMeter = true; require dirname(__DIR__, 2) . '/includes/site-header.php'; ?><main class="shell"><?php $crumbTrail=[["label"=>"Toolbox","url"=>"/tools/"],["label"=>"Photo Zoom Viewer"]]; require dirname(__DIR__,2)."/includes/breadcrumbs.php"; ?><p class="eyebrow">Bum Bum's toolbox</p><div class="tool-head"><img class="tool-mascot-page" src="/bum/icons/photo-zoom-viewer.png" alt="Photo Zoom Viewer"><div><h1>Photo Zoom Viewer</h1><p class="lede bb-desc">Paste a photo, scroll to zoom in where your cursor sits, and drag to look around. Just like on a PC.</p></div></div>
+</style></head><body><?php $showMeter = true; require dirname(__DIR__, 2) . '/includes/site-header.php'; ?><main class="shell"><?php $crumbTrail=[["label"=>"Toolbox","url"=>"/tools/"],["label"=>"Zoom In On Photo"]]; require dirname(__DIR__,2)."/includes/breadcrumbs.php"; ?><p class="eyebrow">Bum Bum's toolbox</p><div class="tool-head"><img class="tool-mascot-page" src="/bum/icons/zoom-in-on-photo.png" alt="Zoom In On Photo"><div><h1>Zoom In On Photo</h1><p class="lede bb-desc">Paste a photo, scroll to zoom in where your cursor sits, and drag to look around. Just like on a PC.</p></div></div>
 <section class="panel" id="viewerPanel">
 <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Choose a photo">
 <p style="font-size:40px;margin:0">🔍</p>
@@ -125,10 +125,10 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <h3>Take the close-up with you</h3>
 <p>When the detail is the whole point, Copy view and Download view save exactly what is on screen at full resolution. Paste it into an email or a listing and the other person sees the stitching, the signature, or the fine print, not a whole photo they have to squint at.</p>
 </section>
-<?php $bbTool = 'photo-zoom-viewer'; require dirname(__DIR__, 2) . '/includes/next-tasks.php'; ?>
+<?php $bbTool = 'zoom-in-on-photo'; require dirname(__DIR__, 2) . '/includes/next-tasks.php'; ?>
 </main>
 <script>
-bbTrack('tool_opened',{tool:'photo-zoom-viewer'});
+bbTrack('tool_opened',{tool:'zoom-in-on-photo'});
 const dropzone=document.querySelector('#dropzone'),fileInput=document.querySelector('#fileInput'),btnPick=document.querySelector('#btnPick'),pickRow=document.querySelector('#pickRow');
 const viewError=document.querySelector('#viewError'),viewerWrap=document.querySelector('#viewerWrap'),stage=document.querySelector('#stage'),vimg=document.querySelector('#viewImg');
 const zoomRead=document.querySelector('#zoomRead'),viewerNote=document.querySelector('#viewerNote');
@@ -229,7 +229,7 @@ function setImage(f){
     vimg.src=imgUrl;vimg.style.width=NW+'px';vimg.style.height=NH+'px';
     dropzone.classList.add('hidden');pickRow.classList.add('hidden');viewerWrap.classList.remove('hidden');
     requestAnimationFrame(()=>fit());
-    bbTrack('photo_loaded',{tool:'photo-zoom-viewer'});
+    bbTrack('photo_loaded',{tool:'zoom-in-on-photo'});
   };
   probe.onerror=()=>{viewError.textContent='Bum Bum could not read that file. Try a PNG or JPG?'};
   probe.src=imgUrl;
