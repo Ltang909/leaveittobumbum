@@ -193,14 +193,14 @@
       "mascot": "/bum/cat-box-v2.png"
     },
     {
-      "key": "photo-zoom-viewer",
-      "name": "Photo Zoom Viewer",
+      "key": "zoom-in-on-photo",
+      "name": "Zoom In On Photo",
       "tag": "Files",
       "icon": "🔍",
-      "iconImg": "/bum/icons/photo-zoom-viewer.png",
+      "iconImg": "/bum/icons/zoom-in-on-photo.png",
       "description": "Paste a photo and scroll to zoom in right where your cursor sits. Drag to look around, full screen when you want it.",
-      "url": "/tools/photo-zoom-viewer/",
-      "cardTitle": ["Photo Zoom", "Viewer"],
+      "url": "/tools/zoom-in-on-photo/",
+      "cardTitle": ["Zoom In", "On Photo"],
       "cta": "Zoom into a photo",
       "mascot": "/bum/cat-box-v2.png"
     },

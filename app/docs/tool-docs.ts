@@ -693,12 +693,12 @@ export const TOOL_DOCS: ToolDoc[] = [
     updated: "November 18, 2026",
   },
   {
-    key: "photo-zoom-viewer",
-    name: "Photo Zoom Viewer",
-    href: "/tools/photo-zoom-viewer/",
-    icon: "/bum/icons/photo-zoom-viewer.png",
+    key: "zoom-in-on-photo",
+    name: "Zoom In On Photo",
+    href: "/tools/zoom-in-on-photo/",
+    icon: "/bum/icons/zoom-in-on-photo.png",
     summary:
-      "Photo Zoom Viewer shows one photo big in your browser and zooms the way PC preview does: put your cursor over the detail and scroll, and that exact spot grows under your mouse. Drag to look around, double-click to jump between the full photo and full size, and go full screen when you want the whole monitor. It runs entirely in your browser.",
+      "Zoom In On Photo shows one photo big in your browser and zooms the way PC preview does: put your cursor over the detail and scroll, and that exact spot grows under your mouse. Drag to look around, double-click to jump between the full photo and full size, and go full screen when you want the whole monitor. It runs entirely in your browser.",
     steps: [
       "Paste a photo with Ctrl+V or Cmd+V, drop one onto the page, or pick a file.",
       "Put your cursor over the part you want to inspect and scroll to zoom in on it.",
@@ -706,7 +706,7 @@ export const TOOL_DOCS: ToolDoc[] = [
       "Use Full screen for the biggest view, or Copy view and Download view to keep the part on screen as a PNG.",
     ],
     goodToKnow: [
-      "Photo Zoom Viewer is free, with no sign-up.",
+      "Zoom In On Photo is free, with no sign-up.",
       "Everything runs in your browser. Your photo is never uploaded or sent anywhere.",
       "The zoom follows your cursor instead of the middle of the photo, so the corner you pointed at stays put.",
       "Copy view and Download view save the visible part of the photo at its full resolution, not a shrunken screenshot.",
