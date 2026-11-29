@@ -253,6 +253,18 @@
       "mascot": "/bum/cat-laptop.png"
     },
     {
+      "key": "mp3-tag-editor",
+      "name": "MP3 Tag Editor",
+      "tag": "Content",
+      "icon": "🎵",
+      "iconImg": "/bum/icons/mp3-tag-editor.png",
+      "description": "Set an MP3's title, artist, album, and cover in your browser. Existing tags fill in for you.",
+      "url": "/tools/mp3-tag-editor/",
+      "cardTitle": ["MP3 Tag", "Editor"],
+      "cta": "Tag an MP3",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
       "key": "purr-code",
       "name": "QR Code Generator",
       "tag": "Design",

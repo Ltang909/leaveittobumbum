@@ -35,6 +35,7 @@ CARDS = {
     'ghostwriter': ("Voice to Content", "Ramble out loud, get hooks and captions back."),
     'sound-human': ("Make AI Sound Human", "Prompt add-ons that make AI replies sound human."),
     'audiogram': ("Audiogram Maker", "Turn an MP3 into a captioned video for social."),
+    'mp3-tag-editor': ("MP3 Tag Editor", "Title, artist, album, and cover, fixed in your browser."),
     'purr-code': ("QR Code Generator", "Cute QR codes for your links, ready to share."),
     'sop-ify': ("SOP Generator", "Turn your messy process into a clean playbook."),
     'hearsay': ("AI Mention Tracker", "See what AI models say about your brand."),
