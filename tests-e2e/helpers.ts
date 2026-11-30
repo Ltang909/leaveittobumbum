@@ -4,7 +4,7 @@ import { join } from 'node:path';
 export const FIXTURES = join(__dirname, 'fixtures');
 export const fixture = (name: string) => join(FIXTURES, name);
 
-/** The 37 live tools, mirroring hostinger/public_html/tools/registry.json.
+/** The 39 live tools, mirroring hostinger/public_html/tools/registry.json.
  *  `primary` is each page's primary control (real id from the page source).
  *  Day Log is accounts-only: for a guest its primary control is the
  *  sign-in CTA, which is all a signed-out visitor ever sees. */
@@ -47,6 +47,8 @@ export const TOOLS: ToolDef[] = [
   { key: 'split-pdf', name: 'Split PDF', url: '/tools/split-pdf/', primary: '#dropzone' },
   { key: 'mp4-to-webm', name: 'MP4 to WebM Converter', url: '/tools/mp4-to-webm/', primary: '#vcDrop' },
   { key: 'mp4-to-gif', name: 'MP4 to GIF Converter', url: '/tools/mp4-to-gif/', primary: '#vcDrop' },
+  { key: 'zoom-in-on-photo', name: 'Zoom In On Photo', url: '/tools/zoom-in-on-photo/', primary: '#dropzone' },
+  { key: 'mp3-tag-editor', name: 'MP3 Tag Editor', url: '/tools/mp3-tag-editor/', primary: '#dropzone' },
 ];
 
 /** Social links every footer (Next chrome AND the PHP tool-page footer)
