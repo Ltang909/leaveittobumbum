@@ -98,6 +98,7 @@ export default function PaidDemos() {
       <SiteHeader />
       <section className="page-head shell">
         <h1>{copy.headline}</h1>
+        <p className="lede">{copy.subhead}</p>
         <p className="offer-updated">{updatedLabel(data.updated_at)}</p>
       </section>
 
