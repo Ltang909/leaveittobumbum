@@ -12,7 +12,7 @@ function bb_mail_configured(): bool {
         && is_string($mail['user'] ?? null) && $mail['user'] !== '' && $mail['user'] !== 'replace_me';
 }
 
-function bb_send_mail(string $to, string $subject, string $body, string $replyTo = ''): array {
+function bb_send_mail(string $to, string $subject, string $body, string $replyTo = '', string $fromNameOverride = ''): array {
     $mail = config()['mail'] ?? [];
     $host = (string) ($mail['host'] ?? '');
     $port = (int) ($mail['port'] ?? 587);
@@ -20,6 +20,7 @@ function bb_send_mail(string $to, string $subject, string $body, string $replyTo
     $smtpPass = (string) ($mail['pass'] ?? '');
     $fromEmail = (string) ($mail['from_email'] ?? '');
     $fromName = (string) ($mail['from_name'] ?? '');
+    if ($fromNameOverride !== '') $fromName = $fromNameOverride;
     if ($host === '' || $host === 'replace_me' || $smtpUser === '' || $smtpUser === 'replace_me') {
         return [false, 'mail not configured'];
     }
