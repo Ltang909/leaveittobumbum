@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SiteHeader, SiteFooter } from "../components/chrome";
 import data from "./offers.json";
-import { DemoListDock } from "./signup-form";
+import { DemoListForm, DemoListDock } from "./signup-form";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/paid-demos/" },
@@ -25,6 +25,7 @@ interface Offer {
   who_its_for: string;
   terms_summary: string;
   offer_deadline: string | null;
+  first_seen?: string;
   landing_url?: string;
   source: { url: string };
   show_on_page: boolean;
@@ -73,34 +74,24 @@ function OfferCard({ offer }: { offer: Offer }) {
           <span className="offer-brand">{offer.reward.gift_card_brand} gift card</span>
         ) : null}
       </div>
-      <p className="offer-source">Source: Meta Ad Library · Checked Dec 1, 2026</p>
+      <p className="offer-source">
+        {offer.first_seen ? `First seen ${shortDate(offer.first_seen)} · ` : ""}Source: Meta Ad Library
+      </p>
     </article>
   );
+}
+
+function shortDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map((n) => parseInt(n, 10));
+  return `${MONTHS[m - 1]} ${d}, ${y}`;
 }
 
 export default function PaidDemos() {
   const copy = data.page_copy;
   const offers = data.offers as Offer[];
-  const shown = offers.filter((o) => o.show_on_page);
   const visibleSections = data.sections.filter((s) =>
     offers.some((o) => o.section === s.id && o.show_on_page),
   );
-
-  const amounts = shown.map((o) => o.reward.amount_usd ?? 0);
-  const topReward = Math.max(...amounts);
-  const combined = amounts.reduce((a, b) => a + b, 0);
-  const updatedDate = new Date(data.updated_at);
-  const endingSoon = shown.filter((o) => {
-    if (!o.offer_deadline) return false;
-    const days = (new Date(`${o.offer_deadline}T23:59:59`).getTime() - updatedDate.getTime()) / 86400000;
-    return days >= 0 && days <= 7;
-  }).length;
-  const scorecards = [
-    { value: String(shown.length), label: "companies paying for demos right now" },
-    { value: `$${topReward}`, label: "top reward per demo, usually 15–30 minutes" },
-    { value: `$${combined.toLocaleString("en-US")}`, label: "total on the table across every offer here" },
-    { value: String(endingSoon), label: endingSoon === 1 ? "offer ending this week" : "offers ending this week" },
-  ];
 
   return (
     <main>
@@ -108,14 +99,6 @@ export default function PaidDemos() {
       <section className="page-head shell">
         <h1>{copy.headline}</h1>
         <p className="offer-updated">{updatedLabel(data.updated_at)}</p>
-        <div className="offer-stats score-grid">
-          {scorecards.map((s) => (
-            <div className="offer-stat" key={s.label}>
-              <b>{s.value}</b>
-              <span>{s.label}</span>
-            </div>
-          ))}
-        </div>
       </section>
 
       {visibleSections.map((section) => (
@@ -144,8 +127,15 @@ export default function PaidDemos() {
         </div>
       </section>
 
-      <section className="shell demo-list-anchor" id="demo-list">
-        <h2 className="offer-h2">{copy.signup.headline}</h2>
+      <section className="shell" id="demo-list">
+        <div className="promise-callout">
+          <h2>{copy.signup.headline}</h2>
+          <DemoListForm
+            label={copy.signup.input_label}
+            placeholder={copy.signup.input_placeholder}
+            button={copy.signup.button}
+          />
+        </div>
       </section>
       <div className="demo-dock-spacer" aria-hidden="true" />
       <DemoListDock

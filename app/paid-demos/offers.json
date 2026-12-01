@@ -94,7 +94,8 @@
         "active_ads_seen": 5
       },
       "show_on_page": true,
-      "landing_url": "https://www.xero.com/us/partner-programme/demo/"
+      "landing_url": "https://www.xero.com/us/partner-programme/demo/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "ipromote",
@@ -120,7 +121,8 @@
         "active_ads_seen": 2
       },
       "show_on_page": true,
-      "landing_url": "https://insights.ipromote.com/gc-booking-meta"
+      "landing_url": "https://insights.ipromote.com/gc-booking-meta",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "spike-ai",
@@ -146,7 +148,8 @@
         "active_ads_seen": 16
       },
       "show_on_page": true,
-      "landing_url": "https://getspike.ai/"
+      "landing_url": "https://getspike.ai/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "relay",
@@ -172,7 +175,8 @@
         "active_ads_seen": 1
       },
       "show_on_page": true,
-      "landing_url": "https://join.relayfi.com/demo-request-gift-card"
+      "landing_url": "https://join.relayfi.com/demo-request-gift-card",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "avalara",
@@ -198,7 +202,8 @@
         "active_ads_seen": 30
       },
       "show_on_page": true,
-      "landing_url": "https://www.avalara.com/simplify/en/asset/100-amazon-demo-request-ltlp.html"
+      "landing_url": "https://www.avalara.com/simplify/en/asset/100-amazon-demo-request-ltlp.html",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "bill",
@@ -224,7 +229,8 @@
         "active_ads_seen": 38
       },
       "show_on_page": true,
-      "landing_url": "https://www.bill.com/demo-request"
+      "landing_url": "https://www.bill.com/demo-request",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "instant-one",
@@ -250,7 +256,8 @@
         "active_ads_seen": 12
       },
       "show_on_page": true,
-      "landing_url": "https://www.instant.one/lp/gift-card-offer-for-250k-brands/"
+      "landing_url": "https://www.instant.one/lp/gift-card-offer-for-250k-brands/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "clear-digital",
@@ -276,7 +283,8 @@
         "active_ads_seen": 1
       },
       "show_on_page": true,
-      "landing_url": "https://www.getcleardigital.com/pages/watch-demo"
+      "landing_url": "https://www.getcleardigital.com/pages/watch-demo",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "motive",
@@ -302,7 +310,8 @@
         "active_ads_seen": 2
       },
       "show_on_page": true,
-      "landing_url": "https://gomotive.com/contact-sales/"
+      "landing_url": "https://gomotive.com/contact-sales/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "talkatoo",
@@ -328,7 +337,8 @@
         "active_ads_seen": 10
       },
       "show_on_page": true,
-      "landing_url": "https://talkatoo.com/lp/talkatoo-demo-facebook/"
+      "landing_url": "https://talkatoo.com/lp/talkatoo-demo-facebook/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "petdesk",
@@ -354,7 +364,8 @@
         "active_ads_seen": 1
       },
       "show_on_page": true,
-      "landing_url": "https://info.petdesk.com/black_friday_promotion"
+      "landing_url": "https://info.petdesk.com/black_friday_promotion",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "forus-ai",
@@ -380,7 +391,8 @@
         "active_ads_seen": 14
       },
       "show_on_page": true,
-      "landing_url": "https://try.forus.com/gift-card"
+      "landing_url": "https://try.forus.com/gift-card",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "rectangle-health",
@@ -406,7 +418,8 @@
         "active_ads_seen": 3
       },
       "show_on_page": true,
-      "landing_url": "https://www.rectanglehealth.com/demo-request"
+      "landing_url": "https://www.rectanglehealth.com/demo-request",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "weave",
@@ -432,7 +445,8 @@
         "active_ads_seen": 10
       },
       "show_on_page": true,
-      "landing_url": "https://www.getweave.com/demo/"
+      "landing_url": "https://www.getweave.com/demo/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "acculynx",
@@ -458,7 +472,8 @@
         "active_ads_seen": 1
       },
       "show_on_page": true,
-      "landing_url": "https://acculynx.com/demonstration-request/"
+      "landing_url": "https://acculynx.com/demonstration-request/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "ninjaone",
@@ -484,7 +499,8 @@
         "active_ads_seen": 8
       },
       "show_on_page": true,
-      "landing_url": "https://www.ninjaone.com/demos/"
+      "landing_url": "https://www.ninjaone.com/demos/",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "zen-planner",
@@ -510,7 +526,8 @@
         "active_ads_seen": 1
       },
       "show_on_page": true,
-      "landing_url": "https://www.zenplanner.com/landing/black-friday"
+      "landing_url": "https://www.zenplanner.com/landing/black-friday",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "exercise-com",
@@ -536,7 +553,8 @@
         "active_ads_seen": 2
       },
       "show_on_page": true,
-      "landing_url": "https://landing.exercise.com/black-friday"
+      "landing_url": "https://landing.exercise.com/black-friday",
+      "first_seen": "2026-12-01"
     },
     {
       "id": "rippling",
@@ -561,7 +579,8 @@
         "newest_ad_started": "2026-11-23",
         "active_ads_seen": 49
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "when-i-work",
@@ -586,7 +605,8 @@
         "newest_ad_started": "2026-11-24",
         "active_ads_seen": 4
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "paystand",
@@ -611,7 +631,8 @@
         "newest_ad_started": "2026-11-18",
         "active_ads_seen": 11
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "doss",
@@ -636,7 +657,8 @@
         "newest_ad_started": "2026-11-30",
         "active_ads_seen": 3
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "upkeep",
@@ -661,7 +683,8 @@
         "newest_ad_started": "2026-11-13",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "foley-equipment",
@@ -686,7 +709,8 @@
         "newest_ad_started": "2026-11-26",
         "active_ads_seen": 37
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "motivosity",
@@ -711,7 +735,8 @@
         "newest_ad_started": "2026-11-19",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "haus",
@@ -736,7 +761,8 @@
         "newest_ad_started": "2026-11-20",
         "active_ads_seen": 7
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "nilus",
@@ -761,7 +787,8 @@
         "newest_ad_started": "2026-11-23",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "caremesh",
@@ -786,7 +813,8 @@
         "newest_ad_started": "2026-10-27",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "changeengine",
@@ -811,7 +839,8 @@
         "newest_ad_started": "2026-11-13",
         "active_ads_seen": 15
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "cresta",
@@ -836,7 +865,8 @@
         "newest_ad_started": "2026-12-01",
         "active_ads_seen": 5
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "purple",
@@ -861,7 +891,8 @@
         "newest_ad_started": "2026-11-29",
         "active_ads_seen": 5
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "adentro",
@@ -886,7 +917,8 @@
         "newest_ad_started": "2026-11-22",
         "active_ads_seen": 4
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "restaurant365",
@@ -911,7 +943,8 @@
         "newest_ad_started": "2026-11-24",
         "active_ads_seen": 5
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "performyard",
@@ -936,7 +969,8 @@
         "newest_ad_started": "2026-11-30",
         "active_ads_seen": 3
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "amex-gbt",
@@ -961,7 +995,8 @@
         "newest_ad_started": "2026-11-20",
         "active_ads_seen": 8
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "logicmonitor",
@@ -986,7 +1021,8 @@
         "newest_ad_started": "2026-07-08",
         "active_ads_seen": 16
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "morning-consult",
@@ -1011,7 +1047,8 @@
         "newest_ad_started": "2026-11-12",
         "active_ads_seen": 2
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "metadata-io",
@@ -1036,7 +1073,8 @@
         "newest_ad_started": "2026-11-26",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "hfd",
@@ -1061,7 +1099,8 @@
         "newest_ad_started": "2026-11-04",
         "active_ads_seen": 2
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "alara",
@@ -1086,7 +1125,8 @@
         "newest_ad_started": "2026-11-26",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "north-cloud",
@@ -1111,7 +1151,8 @@
         "newest_ad_started": "2026-11-25",
         "active_ads_seen": 3
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "technologymatch",
@@ -1136,7 +1177,8 @@
         "newest_ad_started": "2026-11-25",
         "active_ads_seen": 2
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "smart-church",
@@ -1161,7 +1203,8 @@
         "newest_ad_started": "2026-07-01",
         "active_ads_seen": 2
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "corporate-traditions",
@@ -1186,7 +1229,8 @@
         "newest_ad_started": "2026-10-22",
         "active_ads_seen": 6
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "vyne-dental",
@@ -1211,7 +1255,8 @@
         "newest_ad_started": "2026-11-10",
         "active_ads_seen": 6
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "on-track-equipment",
@@ -1236,7 +1281,8 @@
         "newest_ad_started": "2026-11-14",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "skyslope",
@@ -1261,7 +1307,8 @@
         "newest_ad_started": "2026-11-18",
         "active_ads_seen": 1
       },
-      "show_on_page": false
+      "show_on_page": false,
+      "first_seen": "2026-12-01"
     }
   ],
   "updated_at": "2026-12-01T13:56:00-05:00"
