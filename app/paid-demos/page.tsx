@@ -24,6 +24,7 @@ interface Offer {
   who_its_for: string;
   terms_summary: string;
   offer_deadline: string | null;
+  landing_url?: string;
   source: { url: string };
   show_on_page: boolean;
 }
@@ -54,7 +55,7 @@ function OfferCard({ offer }: { offer: Offer }) {
         <p className="offer-extra">Bonus: {offer.reward.extra_reward_note}</p>
       ) : null}
       <div className="offer-foot">
-        <a className="button button-small" href={offer.source.url} target="_blank" rel="noopener noreferrer">
+        <a className="button button-small" href={offer.landing_url ?? offer.source.url} target="_blank" rel="noopener noreferrer">
           See the offer <span aria-hidden="true">↗</span>
         </a>
         {offer.reward.gift_card_brand ? (
