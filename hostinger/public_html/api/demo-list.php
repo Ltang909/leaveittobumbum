@@ -1,7 +1,9 @@
 <?php
 // Email list signup for the paid-demos page. One row per address.
 // The monthly demo-offers roundup mails this list; signups are also
-// counted in PostHog as demo_list_signup.
+// counted in PostHog as demo_list_signup. A new signup triggers two
+// best-effort emails via bbSendEmail: a confirmation to the subscriber
+// and a notification to hello@. Duplicates get neither.
 require __DIR__ . '/_bootstrap.php';
 requirePost();
 $input = body();
@@ -34,5 +36,7 @@ try {
 
 if (!$already) {
     posthogCapture('demo_list_signup', $email, ['source' => 'paid-demos']);
+    bbSendEmail($email, "You're on the paid-demo watch list", "Hi!\n\nYou're on the list. Once a month, Bum Bum rounds up the software companies paying for demos and sends the new offers, sorted by who actually qualifies.\n\nThe next roundup lands in your inbox next month. The current list lives here: https://leaveittobumbum.com/paid-demos/\n\n— Bum Bum");
+    bbSendEmail('hello@leaveittobumbum.com', 'New paid-demo list signup', "Someone just joined the paid-demo watch list.\n\nEmail: {$email}\nPage: https://leaveittobumbum.com/paid-demos/\n\nThe monthly roundup mails everyone in the demo_list_signups table.");
 }
 jsonResponse(['ok' => true, 'already' => $already]);
