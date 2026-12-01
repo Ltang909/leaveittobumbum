@@ -39,7 +39,7 @@ try {
 
 if (!$already) {
     posthogCapture('demo_list_signup', $email, ['source' => 'paid-demos']);
-    [$sentOk, $sentErr] = bb_send_mail($email, "You're on the paid-demo watch list", "Hi!\n\nYou're on the list. Once a month, Bum Bum rounds up the software companies paying for demos and sends the new offers, sorted by who actually qualifies.\n\nThe next roundup lands in your inbox next month. The current list lives here: https://leaveittobumbum.com/paid-demos/\n\n— Bum Bum");
+    [$sentOk, $sentErr] = bb_send_mail($email, "You're on the paid-demo watch list", "Hi!\n\nYou're on the list. Once a month, we round up the software companies paying for demos and send the new offers, sorted by who actually qualifies.\n\nThe next roundup lands in your inbox next month. The current list lives here: https://leaveittobumbum.com/paid-demos/", '', 'Paid Demo Watch List');
     if (!$sentOk) {
         error_log('demo-list confirmation mail failed: ' . $sentErr);
     }
