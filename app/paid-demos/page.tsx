@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: { url: "/paid-demos/" },
   title: "Get Paid to Evaluate Software | Leave It to Bum Bum",
   description:
-    "Software companies are paying business owners $10–$200 to sit through demos. Bum Bum collected the current offers, sorted by who actually qualifies.",
+    "Software companies are paying business owners $25–$200 to sit through demos. Bum Bum collected the current offers, sorted by who actually qualifies.",
 };
 
 interface Offer {
