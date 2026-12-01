@@ -27,10 +27,10 @@
   "page_copy": {
     "eyebrow": "Bum Bum read the ads so you don't have to",
     "headline": "Looking for new software? Get paid to evaluate it.",
-    "subhead": "Right now, 18 software companies are running ads that pay business owners $10–$200 to sit through a demo. Bum Bum found them, sorted them by who actually qualifies, and put them on one page. If you were going to shop for this stuff anyway, you might as well get paid for it.",
+    "subhead": "Right now, 12 software companies are running ads that pay business owners $25–$200 to sit through a demo. Bum Bum found them, sorted them by who actually qualifies, and put them on one page. If you were going to shop for this stuff anyway, you might as well get paid for it.",
     "stats": [
       {
-        "value": "18",
+        "value": "12",
         "label": "companies paying for demos right now"
       },
       {
@@ -147,7 +147,7 @@
         "newest_ad_started": "2026-11-29",
         "active_ads_seen": 16
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://getspike.ai/",
       "first_seen": "2026-12-01"
     },
@@ -228,7 +228,7 @@
         "newest_ad_started": "2026-11-19",
         "active_ads_seen": 38
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://www.bill.com/demo-request",
       "first_seen": "2026-12-01"
     },
@@ -282,7 +282,7 @@
         "newest_ad_started": "2026-11-11",
         "active_ads_seen": 1
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://www.getcleardigital.com/pages/watch-demo",
       "first_seen": "2026-12-01"
     },
@@ -309,7 +309,7 @@
         "newest_ad_started": "2026-11-28",
         "active_ads_seen": 2
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://gomotive.com/contact-sales/",
       "first_seen": "2026-12-01"
     },
@@ -444,7 +444,7 @@
         "newest_ad_started": "2026-11-18",
         "active_ads_seen": 10
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://www.getweave.com/demo/",
       "first_seen": "2026-12-01"
     },
@@ -498,7 +498,7 @@
         "newest_ad_started": "2026-11-23",
         "active_ads_seen": 8
       },
-      "show_on_page": true,
+      "show_on_page": false,
       "landing_url": "https://www.ninjaone.com/demos/",
       "first_seen": "2026-12-01"
     },
@@ -517,7 +517,7 @@
       "shopping_for": "Studio and membership software",
       "who_its_for": "Martial arts academies",
       "terms_summary": "$25 for a demo, plus an entry to win a $5,000 gift card.",
-      "offer_deadline": null,
+      "offer_deadline": "2026-12-04",
       "source": {
         "type": "meta_ad_library",
         "ad_library_id": "1363178762509702",
@@ -1311,5 +1311,5 @@
       "first_seen": "2026-12-01"
     }
   ],
-  "updated_at": "2026-12-01T13:56:00-05:00"
+  "updated_at": "2026-12-01T14:15:00-05:00"
 }
