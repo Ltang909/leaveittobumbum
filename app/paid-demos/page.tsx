@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SiteHeader, SiteFooter } from "../components/chrome";
 import data from "./offers.json";
-import { DemoListForm } from "./signup-form";
+import { DemoListDock } from "./signup-form";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/paid-demos/" },
@@ -16,6 +16,7 @@ interface Offer {
   company: string;
   section: string;
   reward: {
+    amount_usd: number | null;
     display: string;
     gift_card_brand: string | null;
     extra_reward_note: string | null;
@@ -34,6 +35,16 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 function deadlineLabel(iso: string): string {
   const parts = iso.split("-").map((n) => parseInt(n, 10));
   return `Ends ${MONTHS[parts[1] - 1]} ${parts[2]}`;
+}
+
+function updatedLabel(iso: string): string {
+  const [datePart, timePart] = iso.split("T");
+  const [y, m, d] = datePart.split("-").map((n) => parseInt(n, 10));
+  const [hh, mm] = timePart.split(":").map((n) => parseInt(n, 10));
+  const ampm = hh >= 12 ? "PM" : "AM";
+  const hour12 = hh % 12 === 0 ? 12 : hh % 12;
+  const zone = iso.includes("-05:00") ? "EST" : iso.includes("-04:00") ? "EDT" : "";
+  return `Last updated ${MONTHS[m - 1]} ${d}, ${y} · ${hour12}:${String(mm).padStart(2, "0")} ${ampm} ${zone}`.trim();
 }
 
 function OfferCard({ offer }: { offer: Offer }) {
@@ -70,35 +81,39 @@ function OfferCard({ offer }: { offer: Offer }) {
 export default function PaidDemos() {
   const copy = data.page_copy;
   const offers = data.offers as Offer[];
+  const shown = offers.filter((o) => o.show_on_page);
   const visibleSections = data.sections.filter((s) =>
     offers.some((o) => o.section === s.id && o.show_on_page),
   );
+
+  const amounts = shown.map((o) => o.reward.amount_usd ?? 0);
+  const topReward = Math.max(...amounts);
+  const combined = amounts.reduce((a, b) => a + b, 0);
+  const updatedDate = new Date(data.updated_at);
+  const endingSoon = shown.filter((o) => {
+    if (!o.offer_deadline) return false;
+    const days = (new Date(`${o.offer_deadline}T23:59:59`).getTime() - updatedDate.getTime()) / 86400000;
+    return days >= 0 && days <= 7;
+  }).length;
+  const scorecards = [
+    { value: String(shown.length), label: "companies paying for demos right now" },
+    { value: `$${topReward}`, label: "top reward per demo, usually 15–30 minutes" },
+    { value: `$${combined.toLocaleString("en-US")}`, label: "total on the table across every offer here" },
+    { value: String(endingSoon), label: endingSoon === 1 ? "offer ending this week" : "offers ending this week" },
+  ];
+
   return (
     <main>
       <SiteHeader />
       <section className="page-head shell">
-        <p className="kicker">{copy.eyebrow}</p>
         <h1>{copy.headline}</h1>
-        <p className="lede">{copy.subhead}</p>
-        <div className="offer-stats">
-          {copy.stats.map((s) => (
+        <p className="offer-updated">{updatedLabel(data.updated_at)}</p>
+        <div className="offer-stats score-grid">
+          {scorecards.map((s) => (
             <div className="offer-stat" key={s.label}>
               <b>{s.value}</b>
               <span>{s.label}</span>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="shell">
-        <h2 className="offer-h2">How it works</h2>
-        <div className="promise-steps offer-steps">
-          {copy.how_it_works.map((step) => (
-            <article className="promise-step" key={step.step}>
-              <b>Step {step.step}</b>
-              <h3>{step.title}</h3>
-              <p>{step.body}</p>
-            </article>
           ))}
         </div>
       </section>
@@ -129,17 +144,15 @@ export default function PaidDemos() {
         </div>
       </section>
 
-      <section className="shell">
-        <div className="promise-callout">
-          <h2>{copy.signup.headline}</h2>
-          <p>{copy.signup.body}</p>
-          <DemoListForm
-            label={copy.signup.input_label}
-            placeholder={copy.signup.input_placeholder}
-            button={copy.signup.button}
-          />
-        </div>
+      <section className="shell demo-list-anchor" id="demo-list">
+        <h2 className="offer-h2">{copy.signup.headline}</h2>
       </section>
+      <div className="demo-dock-spacer" aria-hidden="true" />
+      <DemoListDock
+        label={copy.signup.input_label}
+        placeholder={copy.signup.input_placeholder}
+        button={copy.signup.button}
+      />
       <SiteFooter />
     </main>
   );
