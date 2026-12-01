@@ -1,0 +1,1249 @@
+{
+  "schema_version": "1.1",
+  "checked_on": "2026-12-01",
+  "source_note": "Collected from active US ads in Meta's public Ad Library. Each company sets its own terms and eligibility; Leave it to Bum Bum is not affiliated with these companies and does not send the gift cards.",
+  "fit_scale": {
+    "high": "Most solopreneurs and small businesses qualify",
+    "medium": "Qualifies only within one industry or business type",
+    "low": "Aimed at teams or larger companies (not shown on the page)"
+  },
+  "sections": [
+    {
+      "id": "general",
+      "title": "For most small businesses",
+      "subtitle": "Solopreneurs and small teams usually qualify for these."
+    },
+    {
+      "id": "industry",
+      "title": "For specific industries",
+      "subtitle": "Only worth it if you run this kind of business."
+    },
+    {
+      "id": "teams",
+      "title": "For teams and larger companies",
+      "subtitle": "Most solopreneurs won't qualify. Hidden by default (show_on_page: false)."
+    }
+  ],
+  "page_copy": {
+    "eyebrow": "Bum Bum read the ads so you don't have to",
+    "headline": "Looking for new software? Get paid to evaluate it.",
+    "subhead": "Right now, 18 software companies are running ads that pay business owners $10–$200 to sit through a demo. Bum Bum found them, sorted them by who actually qualifies, and put them on one page. If you were going to shop for this stuff anyway, you might as well get paid for it.",
+    "stats": [
+      {
+        "value": "18",
+        "label": "companies paying for demos right now"
+      },
+      {
+        "value": "up to $200",
+        "label": "per demo, usually in 15–30 minutes"
+      }
+    ],
+    "how_it_works": [
+      {
+        "step": 1,
+        "title": "Pick software you'd actually use",
+        "body": "Start with what you're already shopping for: accounting, payments, marketing, scheduling. Each offer below says who it's for."
+      },
+      {
+        "step": 2,
+        "title": "Book it and show up",
+        "body": "Most demos take 15–30 minutes. Ask your real questions: it's a free consultation as much as a sales call."
+      },
+      {
+        "step": 3,
+        "title": "The company sends your gift card",
+        "body": "Rewards come from the company, under its own terms. Most say one per business, for new prospects only."
+      }
+    ],
+    "ground_rules": [
+      "Only book demos for software you'd genuinely consider. Companies screen for real buyers, and no-shows ruin it for everyone.",
+      "Each company sets its own terms and decides who qualifies. Read them before you book.",
+      "Leave it to Bum Bum isn't affiliated with these companies and doesn't send the gift cards.",
+      "Offers end without warning. Everything here was checked on Dec 1, 2026."
+    ],
+    "signup": {
+      "headline": "New offers show up every month. Bum Bum keeps watch.",
+      "body": "Get next month's list, sorted by what you'd actually qualify for.",
+      "input_label": "Work email",
+      "input_placeholder": "you@yourbusiness.com",
+      "button": "Send me the list"
+    }
+  },
+  "offers": [
+    {
+      "id": "xero",
+      "company": "Xero",
+      "section": "general",
+      "solopreneur_fit": "high",
+      "reward": {
+        "amount_usd": 200,
+        "display": "$200",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Accounting and bookkeeping software",
+      "who_its_for": "Small businesses",
+      "terms_summary": "$200 Amazon gift card for completing a free demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2397601637645947",
+        "url": "https://www.facebook.com/ads/library/?id=2397601637645947",
+        "newest_ad_started": "2026-11-18",
+        "active_ads_seen": 5
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "ipromote",
+      "company": "iPromote",
+      "section": "general",
+      "solopreneur_fit": "high",
+      "reward": {
+        "amount_usd": 150,
+        "display": "$150",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "A digital ads tool for client work",
+      "who_its_for": "Digital agencies, including one-person shops",
+      "terms_summary": "$150 Amazon gift card for attending a 25-minute call.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1715944153418116",
+        "url": "https://www.facebook.com/ads/library/?id=1715944153418116",
+        "newest_ad_started": "2026-11-20",
+        "active_ads_seen": 2
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "spike-ai",
+      "company": "Spike AI",
+      "section": "general",
+      "solopreneur_fit": "high",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Google Ads reporting for your clients",
+      "who_its_for": "Fractional B2B marketers",
+      "terms_summary": "$100 gift card for a 15-minute demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1615789639864920",
+        "url": "https://www.facebook.com/ads/library/?id=1615789639864920",
+        "newest_ad_started": "2026-11-29",
+        "active_ads_seen": 16
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "relay",
+      "company": "Relay",
+      "section": "general",
+      "solopreneur_fit": "high",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Business banking and cash-flow tools",
+      "who_its_for": "Small businesses",
+      "terms_summary": "$100 gift card for requesting a demo. Terms apply.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "4706837082881411",
+        "url": "https://www.facebook.com/ads/library/?id=4706837082881411",
+        "newest_ad_started": "2026-10-19",
+        "active_ads_seen": 1
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "avalara",
+      "company": "Avalara",
+      "section": "general",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Visa/Mastercard",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Sales tax automation",
+      "who_its_for": "Businesses that collect sales tax, especially on QuickBooks",
+      "terms_summary": "$100 Visa or Mastercard gift card after a personalized demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2193432261208041",
+        "url": "https://www.facebook.com/ads/library/?id=2193432261208041",
+        "newest_ad_started": "2026-11-23",
+        "active_ads_seen": 30
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "bill",
+      "company": "BILL",
+      "section": "general",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Bill pay and expense management",
+      "who_its_for": "Small businesses and accountants",
+      "terms_summary": "$100 Amazon gift card when you schedule and attend a demo. Terms apply.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1865187147838800",
+        "url": "https://www.facebook.com/ads/library/?id=1865187147838800",
+        "newest_ad_started": "2026-11-19",
+        "active_ads_seen": 38
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "instant-one",
+      "company": "instant.one",
+      "section": "general",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Sephora",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Email and SMS marketing help",
+      "who_its_for": "Online stores",
+      "terms_summary": "$100 Sephora gift card plus a free retention audit for booking a call.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1901260427898598",
+        "url": "https://www.facebook.com/ads/library/?id=1901260427898598",
+        "newest_ad_started": "2026-11-30",
+        "active_ads_seen": 12
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "clear-digital",
+      "company": "Clear Digital",
+      "section": "general",
+      "solopreneur_fit": "high",
+      "reward": {
+        "amount_usd": 10,
+        "display": "$10",
+        "gift_card_brand": "Dunkin",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Digital signs on the TVs you already have",
+      "who_its_for": "Shops, cafés and venues",
+      "terms_summary": "$10 Dunkin gift card for a 15-minute demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2127764101175479",
+        "url": "https://www.facebook.com/ads/library/?id=2127764101175479",
+        "newest_ad_started": "2026-11-11",
+        "active_ads_seen": 1
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "motive",
+      "company": "Motive",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Fleet and vehicle management",
+      "who_its_for": "Commercial fleet operators",
+      "terms_summary": "$100 gift card for a qualifying 30-minute demo. Eligibility rules apply.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1670462804428677",
+        "url": "https://www.facebook.com/ads/library/?id=1670462804428677",
+        "newest_ad_started": "2026-11-28",
+        "active_ads_seen": 2
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "talkatoo",
+      "company": "Talkatoo",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "AI notes for medical records",
+      "who_its_for": "Veterinarians",
+      "terms_summary": "$100 gift card for a free 30-minute demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1000938009412390",
+        "url": "https://www.facebook.com/ads/library/?id=1000938009412390",
+        "newest_ad_started": "2026-06-23",
+        "active_ads_seen": 10
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "petdesk",
+      "company": "PetDesk",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Client texting, reminders and phones",
+      "who_its_for": "Veterinary practices",
+      "terms_summary": "$100 Amazon gift card for a demo before Dec 4.",
+      "offer_deadline": "2026-12-04",
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2127087294594436",
+        "url": "https://www.facebook.com/ads/library/?id=2127087294594436",
+        "newest_ad_started": "2026-11-26",
+        "active_ads_seen": 1
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "forus-ai",
+      "company": "Forus AI",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Digital gift card",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Help with prior authorizations",
+      "who_its_for": "Dermatology practices",
+      "terms_summary": "$100 digital gift card for a qualifying demo by Dec 31. One per practice.",
+      "offer_deadline": "2026-12-31",
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2367267410691538",
+        "url": "https://www.facebook.com/ads/library/?id=2367267410691538",
+        "newest_ad_started": "2026-11-30",
+        "active_ads_seen": 14
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "rectangle-health",
+      "company": "Rectangle Health",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": "Second $100 gift card if you sign up"
+      },
+      "shopping_for": "Patient payments",
+      "who_its_for": "Medical and dental practices",
+      "terms_summary": "$100 gift card for a demo, plus another $100 if you sign up. Ends Dec 31.",
+      "offer_deadline": "2026-12-31",
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1647469557051462",
+        "url": "https://www.facebook.com/ads/library/?id=1647469557051462",
+        "newest_ad_started": "2026-11-11",
+        "active_ads_seen": 3
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "weave",
+      "company": "Weave",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 50,
+        "display": "$50",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Patient calls and texting",
+      "who_its_for": "Dental and medical practices",
+      "terms_summary": "$50 gift card after completing a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2328729374579651",
+        "url": "https://www.facebook.com/ads/library/?id=2328729374579651",
+        "newest_ad_started": "2026-11-18",
+        "active_ads_seen": 10
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "acculynx",
+      "company": "AccuLynx",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 50,
+        "display": "$50",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": "Solo Stove fire pit for new accounts"
+      },
+      "shopping_for": "Roofing business software",
+      "who_its_for": "Roofing contractors",
+      "terms_summary": "$50 for seeing a demo. New accounts also get a fire pit.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1638187281097222",
+        "url": "https://www.facebook.com/ads/library/?id=1638187281097222",
+        "newest_ad_started": "2026-11-17",
+        "active_ads_seen": 1
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "ninjaone",
+      "company": "NinjaOne",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 50,
+        "display": "$50 credit",
+        "gift_card_brand": "NinjaOne swag store credit",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Remote IT management",
+      "who_its_for": "IT providers and MSPs",
+      "terms_summary": "$50 to spend in NinjaOne's swag store for completing a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2314093669169753",
+        "url": "https://www.facebook.com/ads/library/?id=2314093669169753",
+        "newest_ad_started": "2026-11-23",
+        "active_ads_seen": 8
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "zen-planner",
+      "company": "Zen Planner",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": 25,
+        "display": "$25 + draw",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": true,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Studio and membership software",
+      "who_its_for": "Martial arts academies",
+      "terms_summary": "$25 for a demo, plus an entry to win a $5,000 gift card.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1363178762509702",
+        "url": "https://www.facebook.com/ads/library/?id=1363178762509702",
+        "newest_ad_started": "2026-11-24",
+        "active_ads_seen": 1
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "exercise-com",
+      "company": "Exercise.com",
+      "section": "industry",
+      "solopreneur_fit": "medium",
+      "reward": {
+        "amount_usd": null,
+        "display": "Gift card + draw",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": true,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Gym management software",
+      "who_its_for": "Gym owners",
+      "terms_summary": "A gift card for attending a demo, plus an entry to win $5,000. Ends Dec 31.",
+      "offer_deadline": "2026-12-31",
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "996493733517186",
+        "url": "https://www.facebook.com/ads/library/?id=996493733517186",
+        "newest_ad_started": "2026-11-24",
+        "active_ads_seen": 2
+      },
+      "show_on_page": true
+    },
+    {
+      "id": "rippling",
+      "company": "Rippling",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 150,
+        "display": "$100–$150",
+        "gift_card_brand": "Amazon, DoorDash, Lululemon or Nike",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "HR and payroll software",
+      "who_its_for": "Companies with employees",
+      "terms_summary": "$100–$150 gift card for a demo or tour. Aimed at teams.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1018714250567342",
+        "url": "https://www.facebook.com/ads/library/?id=1018714250567342",
+        "newest_ad_started": "2026-11-23",
+        "active_ads_seen": 49
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "when-i-work",
+      "company": "When I Work",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Payroll for hourly teams",
+      "who_its_for": "Businesses with hourly staff",
+      "terms_summary": "$100 gift card for attending a Rippling payroll demo. Terms apply.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1192354437101052",
+        "url": "https://www.facebook.com/ads/library/?id=1192354437101052",
+        "newest_ad_started": "2026-11-24",
+        "active_ads_seen": 4
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "paystand",
+      "company": "Paystand",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 250,
+        "display": "$250",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "B2B payment collection",
+      "who_its_for": "B2B companies collecting payments",
+      "terms_summary": "$250 gift card for a qualified demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1587873740046787",
+        "url": "https://www.facebook.com/ads/library/?id=1587873740046787",
+        "newest_ad_started": "2026-11-18",
+        "active_ads_seen": 11
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "doss",
+      "company": "DOSS",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 200,
+        "display": "$200",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "AI operations software",
+      "who_its_for": "Operations teams",
+      "terms_summary": "$200 Amazon gift card for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1948013383237518",
+        "url": "https://www.facebook.com/ads/library/?id=1948013383237518",
+        "newest_ad_started": "2026-11-30",
+        "active_ads_seen": 3
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "upkeep",
+      "company": "UpKeep",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 200,
+        "display": "$200",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Maintenance work orders",
+      "who_its_for": "Maintenance teams",
+      "terms_summary": "$200 Amazon gift card for completing a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "4508190086110256",
+        "url": "https://www.facebook.com/ads/library/?id=4508190086110256",
+        "newest_ad_started": "2026-11-13",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "foley-equipment",
+      "company": "Foley Equipment",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 200,
+        "display": "$200",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Compact construction and farm machines",
+      "who_its_for": "Farms and construction crews",
+      "terms_summary": "$200 gift card for demoing compact machines in person.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2680048972423404",
+        "url": "https://www.facebook.com/ads/library/?id=2680048972423404",
+        "newest_ad_started": "2026-11-26",
+        "active_ads_seen": 37
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "motivosity",
+      "company": "Motivosity",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 200,
+        "display": "$200",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Employee recognition",
+      "who_its_for": "HR teams",
+      "terms_summary": "$200 gift card for a 20-minute demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1505398041443943",
+        "url": "https://www.facebook.com/ads/library/?id=1505398041443943",
+        "newest_ad_started": "2026-11-19",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "haus",
+      "company": "Haus",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 150,
+        "display": "$150",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Marketing measurement",
+      "who_its_for": "Brands measuring marketing",
+      "terms_summary": "$150 gift card for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "30320393057551062",
+        "url": "https://www.facebook.com/ads/library/?id=30320393057551062",
+        "newest_ad_started": "2026-11-20",
+        "active_ads_seen": 7
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "nilus",
+      "company": "Nilus",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 150,
+        "display": "$150",
+        "gift_card_brand": "Visa",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Transportation management",
+      "who_its_for": "Logistics teams",
+      "terms_summary": "$150 Visa gift card for a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "968993736019960",
+        "url": "https://www.facebook.com/ads/library/?id=968993736019960",
+        "newest_ad_started": "2026-11-23",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "caremesh",
+      "company": "careMESH",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 150,
+        "display": "$150",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Care coordination",
+      "who_its_for": "Healthcare organizations",
+      "terms_summary": "$150 gift card for a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1641487047332141",
+        "url": "https://www.facebook.com/ads/library/?id=1641487047332141",
+        "newest_ad_started": "2026-10-27",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "changeengine",
+      "company": "ChangeEngine",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 125,
+        "display": "$125",
+        "gift_card_brand": "Uber Eats",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Employee communications",
+      "who_its_for": "HR teams",
+      "terms_summary": "$125 Uber Eats gift card for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1154242320459903",
+        "url": "https://www.facebook.com/ads/library/?id=1154242320459903",
+        "newest_ad_started": "2026-11-13",
+        "active_ads_seen": 15
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "cresta",
+      "company": "Cresta",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 105,
+        "display": "$105",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "AI customer-service agents",
+      "who_its_for": "Enterprise customer-service teams",
+      "terms_summary": "$105 Amazon gift card for a 30-minute demo. Terms apply.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "4178619422441432",
+        "url": "https://www.facebook.com/ads/library/?id=4178619422441432",
+        "newest_ad_started": "2026-12-01",
+        "active_ads_seen": 5
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "purple",
+      "company": "Purple",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Apple (or AirPods)",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Guest WiFi platform",
+      "who_its_for": "Venues running guest WiFi",
+      "terms_summary": "AirPods or a $100 Apple gift card. Eligible decision-makers only.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2327074834737839",
+        "url": "https://www.facebook.com/ads/library/?id=2327074834737839",
+        "newest_ad_started": "2026-11-29",
+        "active_ads_seen": 5
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "adentro",
+      "company": "Adentro",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Visa",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Guest WiFi marketing",
+      "who_its_for": "Brands with 5+ locations",
+      "terms_summary": "$100 Visa gift card after a 30-minute demo. One per company.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "3030888263928534",
+        "url": "https://www.facebook.com/ads/library/?id=3030888263928534",
+        "newest_ad_started": "2026-11-22",
+        "active_ads_seen": 4
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "restaurant365",
+      "company": "Restaurant365",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Restaurant back-office software",
+      "who_its_for": "Restaurant groups",
+      "terms_summary": "$100 gift card or charity donation for a personalized demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1853161229219289",
+        "url": "https://www.facebook.com/ads/library/?id=1853161229219289",
+        "newest_ad_started": "2026-11-24",
+        "active_ads_seen": 5
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "performyard",
+      "company": "PerformYard",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Performance reviews",
+      "who_its_for": "HR leaders",
+      "terms_summary": "$100 gift card for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1901155857672613",
+        "url": "https://www.facebook.com/ads/library/?id=1901155857672613",
+        "newest_ad_started": "2026-11-30",
+        "active_ads_seen": 3
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "amex-gbt",
+      "company": "American Express GBT",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Uber (or $200 hotel voucher)",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Business travel management",
+      "who_its_for": "Companies managing business travel",
+      "terms_summary": "$100 Uber gift card (or $200 hotel voucher) for a demo by Dec 31.",
+      "offer_deadline": "2026-12-31",
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2366913784123797",
+        "url": "https://www.facebook.com/ads/library/?id=2366913784123797",
+        "newest_ad_started": "2026-11-20",
+        "active_ads_seen": 8
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "logicmonitor",
+      "company": "LogicMonitor",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "IT monitoring",
+      "who_its_for": "Enterprise IT teams",
+      "terms_summary": "$100 gift card for taking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1997403614203656",
+        "url": "https://www.facebook.com/ads/library/?id=1997403614203656",
+        "newest_ad_started": "2026-07-08",
+        "active_ads_seen": 16
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "morning-consult",
+      "company": "Morning Consult",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Uber Eats",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Consumer research data",
+      "who_its_for": "Research and insights teams",
+      "terms_summary": "$100 Uber Eats voucher for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1650367966789125",
+        "url": "https://www.facebook.com/ads/library/?id=1650367966789125",
+        "newest_ad_started": "2026-11-12",
+        "active_ads_seen": 2
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "metadata-io",
+      "company": "metadata.io",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "B2B ad automation",
+      "who_its_for": "B2B marketing teams",
+      "terms_summary": "$100 gift card for an intro call.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2599195293838483",
+        "url": "https://www.facebook.com/ads/library/?id=2599195293838483",
+        "newest_ad_started": "2026-11-26",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "hfd",
+      "company": "HFD",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Patient financing",
+      "who_its_for": "Orthodontic practices",
+      "terms_summary": "$100 Amazon gift card for booking a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1071300515968131",
+        "url": "https://www.facebook.com/ads/library/?id=1071300515968131",
+        "newest_ad_started": "2026-11-04",
+        "active_ads_seen": 2
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "alara",
+      "company": "ALARA",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 100,
+        "display": "$100",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Dental supply price comparison",
+      "who_its_for": "Dental practices",
+      "terms_summary": "$100 Amazon gift card, redeemable only after a first order of $250+.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "2212739679659571",
+        "url": "https://www.facebook.com/ads/library/?id=2212739679659571",
+        "newest_ad_started": "2026-11-26",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "north-cloud",
+      "company": "North.cloud",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 500,
+        "display": "$500",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Cloud and AI cost tracking",
+      "who_its_for": "Cloud and AI spend owners (AWS re:Invent)",
+      "terms_summary": "$500 gift card for a qualifying 30-minute demo. Eligible participants only.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1165127576069554",
+        "url": "https://www.facebook.com/ads/library/?id=1165127576069554",
+        "newest_ad_started": "2026-11-25",
+        "active_ads_seen": 3
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "technologymatch",
+      "company": "technologymatch",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 50,
+        "display": "$50",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Vendor shortlists for IT purchases",
+      "who_its_for": "IT leaders at US companies with $15M+ revenue",
+      "terms_summary": "$50 gift card for a 15-minute requirements call.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1465537012199666",
+        "url": "https://www.facebook.com/ads/library/?id=1465537012199666",
+        "newest_ad_started": "2026-11-25",
+        "active_ads_seen": 2
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "smart-church",
+      "company": "Smart Church Solutions (eSPACE)",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 50,
+        "display": "$50",
+        "gift_card_brand": "Amazon",
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Facility management",
+      "who_its_for": "Churches",
+      "terms_summary": "$50 (or Amazon) gift card for a demo.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1639658320518586",
+        "url": "https://www.facebook.com/ads/library/?id=1639658320518586",
+        "newest_ad_started": "2026-07-01",
+        "active_ads_seen": 2
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "corporate-traditions",
+      "company": "Corporate Traditions",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 25,
+        "display": "$25",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Employee recognition",
+      "who_its_for": "Employers",
+      "terms_summary": "$25 gift card for learning more.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1140774218474054",
+        "url": "https://www.facebook.com/ads/library/?id=1140774218474054",
+        "newest_ad_started": "2026-10-22",
+        "active_ads_seen": 6
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "vyne-dental",
+      "company": "Vyne Dental",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 25,
+        "display": "$25",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Dental claims and payments",
+      "who_its_for": "Existing Vyne Dental customers only",
+      "terms_summary": "$25 gift card for current customers only.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1821515098970574",
+        "url": "https://www.facebook.com/ads/library/?id=1821515098970574",
+        "newest_ad_started": "2026-11-10",
+        "active_ads_seen": 6
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "on-track-equipment",
+      "company": "On Track Equipment",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 25,
+        "display": "$25",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Track loaders",
+      "who_its_for": "Buyers near Weatherford, TX",
+      "terms_summary": "$25 gift card for an in-person test run, by appointment.",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1456684226670284",
+        "url": "https://www.facebook.com/ads/library/?id=1456684226670284",
+        "newest_ad_started": "2026-11-14",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    },
+    {
+      "id": "skyslope",
+      "company": "SkySlope",
+      "section": "teams",
+      "solopreneur_fit": "low",
+      "reward": {
+        "amount_usd": 500,
+        "display": "$500",
+        "gift_card_brand": null,
+        "includes_sweepstakes_entry": false,
+        "extra_reward_note": null
+      },
+      "shopping_for": "Real estate transaction management",
+      "who_its_for": "Real estate agents and brokerages",
+      "terms_summary": "$500 gift card only if you sign up for a year (a purchase offer, not a demo reward).",
+      "offer_deadline": null,
+      "source": {
+        "type": "meta_ad_library",
+        "ad_library_id": "1151597590850794",
+        "url": "https://www.facebook.com/ads/library/?id=1151597590850794",
+        "newest_ad_started": "2026-11-18",
+        "active_ads_seen": 1
+      },
+      "show_on_page": false
+    }
+  ]
+}

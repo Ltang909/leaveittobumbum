@@ -312,4 +312,32 @@ export const GUIDES: GuideDoc[] = [
       { note: "None of that it? Email hello@leaveittobumbum.com with what you were doing and what the tool said. Error screens in the tools are written to be quoted, so copy the words." },
     ],
   },
+  {
+    slug: "paid-demo-offers",
+    section: "Getting started",
+    title: "Paid demo offers",
+    summary:
+      "Software companies pay business owners to sit through demos. The paid demos page collects the current offers, links each one to the ad it came from, and sorts them by who actually qualifies.",
+    updated: "December 1, 2026",
+    blocks: [
+      { h: "What the page is" },
+      { p: "The [paid demos page](/paid-demos/) lists software companies that are paying for demo calls right now. If you were going to shop for accounting software, a banking tool, or a marketing platform anyway, the page shows which companies will pay you for the time you were about to spend." },
+      { h: "How offers get checked" },
+      { p: "Offers are collected from active ads in Meta's public Ad Library and checked on the date shown on the page. Every card links to the source ad, so you can read the company's own wording before you book. Each company sets its own terms and decides who qualifies." },
+      { h: "Booking a demo" },
+      { ul: [
+        "Only book demos for software you would genuinely consider. Companies screen for real buyers.",
+        "Read the company's terms before you book. Most offers are one per business, for new prospects only.",
+        "The reward comes from the company, under its terms. Bum Bum does not send gift cards.",
+      ] },
+      { h: "The monthly list" },
+      { p: "New offers show up every month. Leave a work email on the [paid demos page](/paid-demos/) and the next roundup comes to you, sorted by what you would actually qualify for. Offers aimed at large teams are kept off the page, because most solopreneurs will not qualify for them." },
+      { note: "Leave It to Bum Bum is not affiliated with the companies listed and does not send the gift cards. Offers end without warning, so check the date on the page." },
+      { faq: [
+        ["Do the gift cards come from Bum Bum?", "No. Each company sends its own reward after your demo, under its own terms."],
+        ["Why are some big offers missing?", "Offers aimed at teams and larger companies are kept off the page on purpose. Most solopreneurs would not qualify, and a list full of dead ends helps nobody."],
+        ["How often is the page updated?", "The offers are rechecked monthly, and the checked date on the page always says when."],
+      ] },
+    ],
+  },
 ];

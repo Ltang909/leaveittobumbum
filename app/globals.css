@@ -570,3 +570,33 @@ h1 em { color:var(--blue); font-style:italic; font-weight:800; }
   .docs-side.docs-open nav { margin-top:8px; }
   .docs-tool-grid { grid-template-columns:1fr; }
 }
+
+/* Paid demo offers page */
+.offer-stats { display:flex; gap:18px; flex-wrap:wrap; margin:8px 0 10px; }
+.offer-stat { border:var(--line); border-radius:16px; background:#fff; padding:18px 22px; box-shadow:5px 5px 0 var(--ink); }
+.offer-stat b { display:block; font-family:var(--font-display),serif; font-size:2rem; line-height:1; }
+.offer-stat span { font-size:.95rem; }
+.offer-h2 { font-size:clamp(2rem,4vw,3.2rem); margin:56px 0 6px; }
+.offer-steps { grid-template-columns:repeat(3,1fr); margin-top:26px; }
+.offer-sub { font-size:1.1rem; margin:0 0 26px; }
+.offer-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.offer-card { border:var(--line); border-radius:18px; background:#fff; padding:24px; box-shadow:6px 6px 0 var(--ink); display:flex; flex-direction:column; }
+.offer-top { display:flex; justify-content:space-between; align-items:start; gap:10px; }
+.offer-reward { font-family:var(--font-display),serif; font-size:2.1rem; font-weight:800; line-height:1; }
+.offer-deadline { background:var(--orange); color:#fff; font-weight:800; font-size:.78rem; padding:5px 10px; border-radius:999px; border:var(--line); white-space:nowrap; }
+.offer-card h3 { font-family:var(--font-display),serif; font-size:1.45rem; margin:14px 0 6px; }
+.offer-shopping { font-weight:700; margin:0 0 10px; }
+.offer-who, .offer-terms { margin:0 0 10px; }
+.offer-extra { margin:0 0 10px; font-weight:700; color:var(--blue); }
+.offer-foot { margin-top:auto; display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding-top:8px; }
+.offer-brand { font-size:.85rem; font-weight:700; }
+.offer-source { font-size:.78rem; opacity:.65; margin:12px 0 0; }
+.offer-source-note { font-size:.9rem; opacity:.75; }
+.demo-signup { display:flex; gap:14px; align-items:end; flex-wrap:wrap; margin-top:22px; }
+.demo-signup label { display:flex; flex-direction:column; gap:6px; font-weight:800; flex:1 1 260px; }
+.demo-signup input { border:var(--line); border-radius:7px; padding:13px 14px; background:#fff; color:var(--ink); }
+.demo-signup .button { background:var(--yellow); color:var(--ink); }
+.demo-signup-done { font-weight:800; font-size:1.1rem; margin-top:22px; }
+.demo-signup-error { width:100%; font-weight:700; margin:4px 0 0; }
+@media (max-width:900px){ .offer-grid{grid-template-columns:1fr 1fr} .offer-steps{grid-template-columns:1fr} }
+@media (max-width:600px){ .offer-grid{grid-template-columns:1fr} }
