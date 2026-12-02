@@ -89,14 +89,26 @@ export default function CapCutAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main advantage</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/video-trimmer/">Leave It to Bum Bum</a></strong></td><td>Trimming and converting clips</td><td>In your browser, finished file out</td></tr>
-                <tr><td><strong><a href="https://www.descript.com/" rel="noopener">Descript</a></strong></td><td>Editing by transcript</td><td>Cut video by editing text</td></tr>
-                <tr><td><strong><a href="https://www.kapwing.com/" rel="noopener">Kapwing</a></strong></td><td>Online collaborative editing</td><td>Full editor in the browser</td></tr>
-                <tr><td><strong><a href="https://www.veed.io/" rel="noopener">VEED</a></strong></td><td>Subtitles and social video</td><td>Polished online editor</td></tr>
                 <tr><td><strong><a href="https://www.canva.com/" rel="noopener">Canva</a></strong></td><td>Design plus simple video</td><td>One subscription for both</td></tr>
+                <tr><td><strong><a href="https://www.veed.io/" rel="noopener">VEED</a></strong></td><td>Subtitles and social video</td><td>Polished online editor</td></tr>
+                <tr><td><strong><a href="https://www.kapwing.com/" rel="noopener">Kapwing</a></strong></td><td>Online collaborative editing</td><td>Full editor in the browser</td></tr>
+                <tr><td><strong><a href="https://www.descript.com/" rel="noopener">Descript</a></strong></td><td>Editing by transcript</td><td>Cut video by editing text</td></tr>
+                <tr><td><strong><a href="/tools/video-trimmer/">Leave It to Bum Bum</a></strong></td><td>Trimming and converting clips</td><td>In your browser, finished file out</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Canva: Best if you already design there</h2>
+          <p>If you are already paying for Canva, its video editor handles simple cuts and social formats without another tool. The video features are not its strength, and Canva's own pricing rose with its AI bundle, but marginal cost matters: for a subscriber, this alternative is already paid for.</p>
+          <p><strong>Best for:</strong> Canva subscribers with light video needs.</p>
+          <h2>4. VEED: Best for subtitles and social polish</h2>
+          <p>VEED is a polished online editor aimed at social video, with strong subtitle tooling. Like the others here, the useful AI features live on paid plans, so it is a subscription decision rather than a free swap.</p>
+          <p><strong>Best for:</strong> Marketers producing subtitled social clips at volume.</p>
+          <h2>3. Kapwing: Best full editor in the browser</h2>
+          <p>Kapwing is a complete online editor with collaboration features and per-member pricing. Its free tier watermarks exports and deletes projects after 7 days, and AI features draw from a monthly credit pool, so check the export terms before a deadline depends on them.</p>
+          <p><strong>Best for:</strong> Small teams editing together online.</p>
+          <h2>2. Descript: Best for editing by transcript</h2>
+          <p>Descript (Hobbyist $24 per month, Creator $35, Business $65) lets you edit audio and video by editing the transcript, which is genuinely fast for talking-head content. In September 2025 it rebuilt pricing around metered media minutes and AI credits that do not roll over, so heavy months cost more than the sticker price suggests.</p>
+          <p><strong>Best for:</strong> Podcasters and educators who live in spoken-word footage.</p>
           <h2>1. Leave It to Bum Bum: Best for trim-and-done edits</h2>
           <p><a href="/">Leave It to Bum Bum</a> keeps video small on purpose. The <a href="/tools/video-trimmer/">Video Trimmer</a> cuts a clip to the part that matters, and the <a href="/tools/video-converter/">Video Converter</a> turns it into the format the next platform wants. Both run in your browser, and what comes out is a finished file, not a project to manage.</p>
           <p>No watermark on exports, no perpetual license over your uploads, and no subscription that doubles next year.</p>
@@ -111,18 +123,6 @@ export default function CapCutAlternatives() {
           <p><strong>Where CapCut wins:</strong> A real timeline editor with effects, transitions, templates, and mobile apps. If you produce edited content daily, CapCut is still a serious tool. The question is whether your edits use it.</p>
           <p><strong>Best for:</strong> Creators and solopreneurs whose video work is mostly cutting and converting.</p>
           <p><strong><a href="/tools/video-trimmer/">Try the Video Trimmer</a></strong></p>
-          <h2>2. Descript: Best for editing by transcript</h2>
-          <p>Descript (Hobbyist $24 per month, Creator $35, Business $65) lets you edit audio and video by editing the transcript, which is genuinely fast for talking-head content. In September 2025 it rebuilt pricing around metered media minutes and AI credits that do not roll over, so heavy months cost more than the sticker price suggests.</p>
-          <p><strong>Best for:</strong> Podcasters and educators who live in spoken-word footage.</p>
-          <h2>3. Kapwing: Best full editor in the browser</h2>
-          <p>Kapwing is a complete online editor with collaboration features and per-member pricing. Its free tier watermarks exports and deletes projects after 7 days, and AI features draw from a monthly credit pool, so check the export terms before a deadline depends on them.</p>
-          <p><strong>Best for:</strong> Small teams editing together online.</p>
-          <h2>4. VEED: Best for subtitles and social polish</h2>
-          <p>VEED is a polished online editor aimed at social video, with strong subtitle tooling. Like the others here, the useful AI features live on paid plans, so it is a subscription decision rather than a free swap.</p>
-          <p><strong>Best for:</strong> Marketers producing subtitled social clips at volume.</p>
-          <h2>5. Canva: Best if you already design there</h2>
-          <p>If you are already paying for Canva, its video editor handles simple cuts and social formats without another tool. The video features are not its strength, and Canva's own pricing rose with its AI bundle, but marginal cost matters: for a subscriber, this alternative is already paid for.</p>
-          <p><strong>Best for:</strong> Canva subscribers with light video needs.</p>
           <h2>Is CapCut worth it in 2026?</h2>
           <p>At roughly $180 a year, CapCut Pro is priced like professional software now. For a creator publishing edited videos every day, it can still earn that. For the much larger group who open it to trim a clip, remove a background, or export without a watermark, the free tool they loved has become a subscription they resent.</p>
           <p>Match the tool to the edit you actually make most weeks, not the one you might make someday.</p>

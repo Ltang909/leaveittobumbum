@@ -89,14 +89,26 @@ export default function HoneyBookAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main advantage</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free to start</td></tr>
-                <tr><td><strong><a href="https://www.dubsado.com/" rel="noopener">Dubsado</a></strong></td><td>Contracts and client portals</td><td>Full clientflow, lower entry price</td></tr>
-                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Proposals, contracts, invoicing</td><td>Simple all-in-one for freelancers</td></tr>
-                <tr><td><strong><a href="https://www.withmoxie.com/" rel="noopener">Moxie</a></strong></td><td>Client management</td><td>Lower starting price, well reviewed</td></tr>
                 <tr><td><strong><a href="https://www.waveapps.com/" rel="noopener">Wave</a></strong></td><td>Invoicing and accounting</td><td>Free starter plan</td></tr>
+                <tr><td><strong><a href="https://www.withmoxie.com/" rel="noopener">Moxie</a></strong></td><td>Client management</td><td>Lower starting price, well reviewed</td></tr>
+                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Proposals, contracts, invoicing</td><td>Simple all-in-one for freelancers</td></tr>
+                <tr><td><strong><a href="https://www.dubsado.com/" rel="noopener">Dubsado</a></strong></td><td>Contracts and client portals</td><td>Full clientflow, lower entry price</td></tr>
+                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free to start</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Wave: Best free invoicing and accounting</h2>
+          <p>Wave's Starter plan is free and covers invoicing and accounting. The catch: unrestricted automatic payment reminders require the Pro plan ($19 per month), and several features that used to be free, like bank auto-import and receipt scanning, moved behind Pro in 2024 and 2025.</p>
+          <p><strong>Best for:</strong> Solos who need real accounting and send a modest number of invoices.</p>
+          <h2>4. Moxie: Best lower-cost suite</h2>
+          <p>Moxie starts at $12 per month, with Pro at $25, and it is genuinely well liked (4.7 out of 5 on Trustpilot across hundreds of reviews). Automations and the client portal sit on the higher tiers, but if you want a suite and HoneyBook's renewal shocked you, Moxie is the calmer price.</p>
+          <p><strong>Best for:</strong> Solopreneurs who still want a suite, at a saner price.</p>
+          <h2>3. Bonsai: Best simple all-in-one for freelancers</h2>
+          <p>Bonsai covers proposals, contracts, invoicing, and time tracking. Its Basic plan ($15 per month) does not include invoicing; Essentials ($25 per month) is the first tier a solo can actually bill from. Bonsai was acquired by Zoom in late 2025, and its own blog says capabilities will be incorporated into Zoom over time, which is worth weighing if you want a stable standalone product.</p>
+          <p><strong>Best for:</strong> Freelancers who want one tidy workspace for the whole engagement.</p>
+          <h2>2. Dubsado: Best for contracts and client portals</h2>
+          <p>Dubsado is the closest like-for-like replacement: forms, contracts, invoices, and client portals, with workflow automation on its Premier plan ($55 per month; Starter is $35). Expect a real setup project. Reviews consistently describe a steep learning curve, so budget time to configure it before it saves you any.</p>
+          <p><strong>Best for:</strong> Established studios that want deep workflows and will invest the setup hours.</p>
           <h2>1. Leave It to Bum Bum: Best for chasing invoices and follow-ups</h2>
           <p><a href="/">Leave It to Bum Bum</a> is a toolbox of small, single-purpose tools. Two of them cover the jobs most people actually open a suite for: the <a href="/tools/invoice-chaser/">Invoice Chaser</a>, which drafts and tracks your payment nudges, and the <a href="/tools/purrsuit/">Client Follow-Up Tracker</a>, which keeps every promised follow-up visible until it is done.</p>
           <p>There is no clientflow pipeline to configure and no tier wall around automations. You start free, and you only use the tools you need.</p>
@@ -111,18 +123,6 @@ export default function HoneyBookAlternatives() {
           <p><strong>Where HoneyBook wins:</strong> A complete clientflow in one place: inquiries, proposals, contracts, payments, and scheduling, with an established name in creative industries. If you genuinely use all of that weekly, a suite earns its price.</p>
           <p><strong>Best for:</strong> Freelancers and solopreneurs whose suite usage is really invoicing plus follow-ups.</p>
           <p><strong><a href="/tools/invoice-chaser/">Try the Invoice Chaser</a></strong></p>
-          <h2>2. Dubsado: Best for contracts and client portals</h2>
-          <p>Dubsado is the closest like-for-like replacement: forms, contracts, invoices, and client portals, with workflow automation on its Premier plan ($55 per month; Starter is $35). Expect a real setup project. Reviews consistently describe a steep learning curve, so budget time to configure it before it saves you any.</p>
-          <p><strong>Best for:</strong> Established studios that want deep workflows and will invest the setup hours.</p>
-          <h2>3. Bonsai: Best simple all-in-one for freelancers</h2>
-          <p>Bonsai covers proposals, contracts, invoicing, and time tracking. Its Basic plan ($15 per month) does not include invoicing; Essentials ($25 per month) is the first tier a solo can actually bill from. Bonsai was acquired by Zoom in late 2025, and its own blog says capabilities will be incorporated into Zoom over time, which is worth weighing if you want a stable standalone product.</p>
-          <p><strong>Best for:</strong> Freelancers who want one tidy workspace for the whole engagement.</p>
-          <h2>4. Moxie: Best lower-cost suite</h2>
-          <p>Moxie starts at $12 per month, with Pro at $25, and it is genuinely well liked (4.7 out of 5 on Trustpilot across hundreds of reviews). Automations and the client portal sit on the higher tiers, but if you want a suite and HoneyBook's renewal shocked you, Moxie is the calmer price.</p>
-          <p><strong>Best for:</strong> Solopreneurs who still want a suite, at a saner price.</p>
-          <h2>5. Wave: Best free invoicing and accounting</h2>
-          <p>Wave's Starter plan is free and covers invoicing and accounting. The catch: unrestricted automatic payment reminders require the Pro plan ($19 per month), and several features that used to be free, like bank auto-import and receipt scanning, moved behind Pro in 2024 and 2025.</p>
-          <p><strong>Best for:</strong> Solos who need real accounting and send a modest number of invoices.</p>
           <h2>Is HoneyBook worth it in 2026?</h2>
           <p>At $36 per month for Starter (billed monthly) with no automations, and $59 for Essentials where automations live, HoneyBook now costs $432 to $708 a year before transaction fees. That is defensible if the full pipeline, from inquiry to contract to payment, runs your business.</p>
           <p>It is much harder to defend if your week inside HoneyBook is: send invoice, send reminder, check who owes you. That is a follow-up problem, not a clientflow problem.</p>

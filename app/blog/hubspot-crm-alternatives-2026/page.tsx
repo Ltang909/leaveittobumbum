@@ -92,14 +92,30 @@ export default function HubspotCrmAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main strength</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/purrsuit/">Leave It to Bum Bum</a></strong></td><td>Solo client follow-ups</td><td>Lightweight follow-up tracking</td></tr>
-                <tr><td><strong><a href="https://www.zoho.com/" rel="noopener">Zoho CRM</a></strong></td><td>Small sales teams</td><td>Full CRM with free tier</td></tr>
-                <tr><td><strong><a href="https://www.pipedrive.com/" rel="noopener">Pipedrive</a></strong></td><td>Sales pipelines</td><td>Visual deal management</td></tr>
-                <tr><td><strong><a href="https://www.folk.app/" rel="noopener">folk</a></strong></td><td>Relationship-based selling</td><td>Contact and relationship management</td></tr>
                 <tr><td><strong><a href="https://www.bigin.com/" rel="noopener">Bigin by Zoho CRM</a></strong></td><td>Small business pipelines</td><td>Simplified sales CRM</td></tr>
+                <tr><td><strong><a href="https://www.folk.app/" rel="noopener">folk</a></strong></td><td>Relationship-based selling</td><td>Contact and relationship management</td></tr>
+                <tr><td><strong><a href="https://www.pipedrive.com/" rel="noopener">Pipedrive</a></strong></td><td>Sales pipelines</td><td>Visual deal management</td></tr>
+                <tr><td><strong><a href="https://www.zoho.com/" rel="noopener">Zoho CRM</a></strong></td><td>Small sales teams</td><td>Full CRM with free tier</td></tr>
+                <tr><td><strong><a href="/tools/purrsuit/">Leave It to Bum Bum</a></strong></td><td>Solo client follow-ups</td><td>Lightweight follow-up tracking</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Bigin by Zoho CRM: Best for simple sales pipelines</h2>
+          <p>Bigin is Zoho's streamlined CRM for smaller businesses.</p>
+          <p>It offers a more focused approach to pipeline management than a comprehensive CRM suite.</p>
+          <p><strong>Best for:</strong> Teams moving beyond spreadsheets that still want formal deal stages.</p>
+          <h2>4. folk: Best for relationship-driven businesses</h2>
+          <p>folk focuses on organizing contacts and managing professional relationships.</p>
+          <p>It's particularly relevant to founders, agencies, and teams doing relationship-driven outreach.</p>
+          <p><strong>Best for:</strong> Agencies, partnerships, recruiting, and founder-led sales.</p>
+          <h2>3. Pipedrive: Best for visual pipelines</h2>
+          <p>Pipedrive centers the sales process around moving deals from one stage to the next.</p>
+          <p>Its visual interface makes it useful for companies managing multiple prospects and sales opportunities.</p>
+          <p><strong>Best for:</strong> Small B2B sales teams that want pipeline visibility.</p>
+          <h2>2. Zoho CRM: Best for small sales teams</h2>
+          <p>Zoho CRM offers contact management, deal tracking, workflow rules, reporting, and a mobile app.</p>
+          <p>Its free edition supports up to three users, making it a credible free alternative for a small team that genuinely needs a CRM.</p>
+          <p><strong>Best for:</strong> Growing businesses that need a more structured sales process.</p>
           <h2>1. Leave It to Bum Bum: Best for remembering client follow-ups</h2>
           <p><a href="/">Leave It to Bum Bum</a> offers a tiny CRM called <a href="/tools/purrsuit/">Purrsuit</a>.</p>
           <p>It's built around a common small business problem: you meet someone, have a great conversation, promise to follow up, and then completely forget.</p>
@@ -116,22 +132,6 @@ export default function HubspotCrmAlternatives() {
           <p><strong>Where HubSpot wins:</strong> Company-wide contact management, deal reporting, shared sales workflows, marketing automation, and deep integrations.</p>
           <p><strong>Best for:</strong> Freelancers, independent consultants, solo founders, and small service businesses whose biggest challenge is staying in touch.</p>
           <p><strong><a href="/tools/purrsuit/">Try Purrsuit</a></strong></p>
-          <h2>2. Zoho CRM: Best for small sales teams</h2>
-          <p>Zoho CRM offers contact management, deal tracking, workflow rules, reporting, and a mobile app.</p>
-          <p>Its free edition supports up to three users, making it a credible free alternative for a small team that genuinely needs a CRM.</p>
-          <p><strong>Best for:</strong> Growing businesses that need a more structured sales process.</p>
-          <h2>3. Pipedrive: Best for visual pipelines</h2>
-          <p>Pipedrive centers the sales process around moving deals from one stage to the next.</p>
-          <p>Its visual interface makes it useful for companies managing multiple prospects and sales opportunities.</p>
-          <p><strong>Best for:</strong> Small B2B sales teams that want pipeline visibility.</p>
-          <h2>4. folk: Best for relationship-driven businesses</h2>
-          <p>folk focuses on organizing contacts and managing professional relationships.</p>
-          <p>It's particularly relevant to founders, agencies, and teams doing relationship-driven outreach.</p>
-          <p><strong>Best for:</strong> Agencies, partnerships, recruiting, and founder-led sales.</p>
-          <h2>5. Bigin by Zoho CRM: Best for simple sales pipelines</h2>
-          <p>Bigin is Zoho's streamlined CRM for smaller businesses.</p>
-          <p>It offers a more focused approach to pipeline management than a comprehensive CRM suite.</p>
-          <p><strong>Best for:</strong> Teams moving beyond spreadsheets that still want formal deal stages.</p>
           <h2>Is HubSpot too much for a small business?</h2>
           <p>Not necessarily.</p>
           <p>HubSpot's core CRM has a free edition, and paid options expand its capabilities. Starter is advertised from $15 per seat per month, subject to offer and eligibility conditions.</p>
