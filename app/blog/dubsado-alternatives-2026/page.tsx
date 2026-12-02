@@ -89,14 +89,26 @@ export default function DubsadoAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main advantage</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/purrsuit/">Leave It to Bum Bum</a></strong></td><td>Client follow-up tracking</td><td>Running in minutes, not weekends</td></tr>
-                <tr><td><strong><a href="https://www.honeybook.com/" rel="noopener">HoneyBook</a></strong></td><td>Full clientflow</td><td>Easier setup than Dubsado</td></tr>
-                <tr><td><strong><a href="https://www.withmoxie.com/" rel="noopener">Moxie</a></strong></td><td>Client management</td><td>Lower starting price, well reviewed</td></tr>
-                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Contracts plus invoicing</td><td>Simple all-in-one workspace</td></tr>
                 <tr><td><strong><a href="https://plutio.com/" rel="noopener">Plutio</a></strong></td><td>Projects plus client admin</td><td>Broader project features</td></tr>
+                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Contracts plus invoicing</td><td>Simple all-in-one workspace</td></tr>
+                <tr><td><strong><a href="https://www.withmoxie.com/" rel="noopener">Moxie</a></strong></td><td>Client management</td><td>Lower starting price, well reviewed</td></tr>
+                <tr><td><strong><a href="https://www.honeybook.com/" rel="noopener">HoneyBook</a></strong></td><td>Full clientflow</td><td>Easier setup than Dubsado</td></tr>
+                <tr><td><strong><a href="/tools/purrsuit/">Leave It to Bum Bum</a></strong></td><td>Client follow-up tracking</td><td>Running in minutes, not weekends</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Plutio: Best if you also need project management</h2>
+          <p>Plutio (Core $19 per month, capped at 9 active clients; Pro $49 for unlimited) adds real project features Dubsado lacks. Recent reviews complain about slow support, so weigh that if you rely on help getting set up.</p>
+          <p><strong>Best for:</strong> Small operators juggling projects alongside client admin.</p>
+          <h2>4. Bonsai: Best simple all-in-one</h2>
+          <p>Bonsai (Essentials $25 per month is the first tier with invoicing) keeps proposals, contracts, and invoices in one tidy workspace without Dubsado's depth or its setup cost. Zoom acquired Bonsai in late 2025, which adds some long-term roadmap uncertainty.</p>
+          <p><strong>Best for:</strong> Freelancers who want tidy and standard over deep and custom.</p>
+          <h2>3. Moxie: Best lower-cost suite</h2>
+          <p>Moxie starts at $12 per month (Pro $25) and holds a 4.7 out of 5 on Trustpilot. Automations and the client portal are higher-tier features, but the pricing has stayed calm and the product is aimed squarely at freelancers rather than agencies.</p>
+          <p><strong>Best for:</strong> Solos who want suite coverage at a calmer price.</p>
+          <h2>2. HoneyBook: Best full clientflow, easier setup</h2>
+          <p>HoneyBook covers the same clientflow territory with a friendlier setup, and automations start on Essentials ($59 per month; Starter is $36 with none). It raised prices sharply in February 2025, so go in with your eyes open, but if you want Dubsado's scope with less of the marathon, this is the usual landing spot.</p>
+          <p><strong>Best for:</strong> Creative freelancers who want the suite, minus the steepest learning curve.</p>
           <h2>1. Leave It to Bum Bum: Best for follow-ups without the build-out</h2>
           <p>The <a href="/tools/purrsuit/">Client Follow-Up Tracker</a> from <a href="/">Leave It to Bum Bum</a> does the one job most people buy Dubsado for: every client follow-up you owe, in one list, with due dates that surface before they become apologies. The <a href="/tools/invoice-chaser/">Invoice Chaser</a> covers the payment side the same way.</p>
           <p>No workflows to architect, no triggers to debug, no consultant required. You add a follow-up, the tracker remembers it. That is the whole setup.</p>
@@ -111,18 +123,6 @@ export default function DubsadoAlternatives() {
           <p><strong>Where Dubsado wins:</strong> Depth. Forms, contracts, portals, and genuinely configurable multi-step workflows for studios with a repeatable, high-volume client journey. If that is your business, the setup hours can be worth it.</p>
           <p><strong>Best for:</strong> Solopreneurs who bought automation and mostly got a configuration project.</p>
           <p><strong><a href="/tools/purrsuit/">Try the Follow-Up Tracker</a></strong></p>
-          <h2>2. HoneyBook: Best full clientflow, easier setup</h2>
-          <p>HoneyBook covers the same clientflow territory with a friendlier setup, and automations start on Essentials ($59 per month; Starter is $36 with none). It raised prices sharply in February 2025, so go in with your eyes open, but if you want Dubsado's scope with less of the marathon, this is the usual landing spot.</p>
-          <p><strong>Best for:</strong> Creative freelancers who want the suite, minus the steepest learning curve.</p>
-          <h2>3. Moxie: Best lower-cost suite</h2>
-          <p>Moxie starts at $12 per month (Pro $25) and holds a 4.7 out of 5 on Trustpilot. Automations and the client portal are higher-tier features, but the pricing has stayed calm and the product is aimed squarely at freelancers rather than agencies.</p>
-          <p><strong>Best for:</strong> Solos who want suite coverage at a calmer price.</p>
-          <h2>4. Bonsai: Best simple all-in-one</h2>
-          <p>Bonsai (Essentials $25 per month is the first tier with invoicing) keeps proposals, contracts, and invoices in one tidy workspace without Dubsado's depth or its setup cost. Zoom acquired Bonsai in late 2025, which adds some long-term roadmap uncertainty.</p>
-          <p><strong>Best for:</strong> Freelancers who want tidy and standard over deep and custom.</p>
-          <h2>5. Plutio: Best if you also need project management</h2>
-          <p>Plutio (Core $19 per month, capped at 9 active clients; Pro $49 for unlimited) adds real project features Dubsado lacks. Recent reviews complain about slow support, so weigh that if you rely on help getting set up.</p>
-          <p><strong>Best for:</strong> Small operators juggling projects alongside client admin.</p>
           <h2>Is Dubsado worth it in 2026?</h2>
           <p>Premier, the tier with the workflows that justify Dubsado, is $525 a year, and the true price includes your setup time: 15 to 25 hours at whatever your hour is worth, or $500 to $2,000 for a consultant to do it for you.</p>
           <p>For a studio running the same client journey twenty times a month, that math can work. For a solo operator who needs follow-ups remembered and invoices chased, it is a very expensive way to buy a reminder.</p>

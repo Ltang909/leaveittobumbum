@@ -91,14 +91,31 @@ export default function OtterAiAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Key distinction</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/notes/">Leave It to Bum Bum</a></strong></td><td>Personal voice notes</td><td>Simple speech-to-text</td></tr>
-                <tr><td><strong><a href="https://www.notta.ai/" rel="noopener">Notta</a></strong></td><td>General transcription</td><td>Meetings and uploaded recordings</td></tr>
-                <tr><td><strong><a href="https://fireflies.ai/" rel="noopener">Fireflies.ai</a></strong></td><td>Team meetings</td><td>Meeting intelligence and integrations</td></tr>
-                <tr><td><strong><a href="https://www.fathom.video/" rel="noopener">Fathom</a></strong></td><td>Video meeting notes</td><td>Automated meeting summaries</td></tr>
                 <tr><td><strong><a href="https://docs.google.com/" rel="noopener">Google Docs Voice Typing</a></strong></td><td>Basic dictation</td><td>Dictation inside a document</td></tr>
+                <tr><td><strong><a href="https://www.fathom.video/" rel="noopener">Fathom</a></strong></td><td>Video meeting notes</td><td>Automated meeting summaries</td></tr>
+                <tr><td><strong><a href="https://fireflies.ai/" rel="noopener">Fireflies.ai</a></strong></td><td>Team meetings</td><td>Meeting intelligence and integrations</td></tr>
+                <tr><td><strong><a href="https://www.notta.ai/" rel="noopener">Notta</a></strong></td><td>General transcription</td><td>Meetings and uploaded recordings</td></tr>
+                <tr><td><strong><a href="/tools/notes/">Leave It to Bum Bum</a></strong></td><td>Personal voice notes</td><td>Simple speech-to-text</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Google Docs Voice Typing: Best for free document dictation</h2>
+          <p>If your goal is simply turning speech into text, Google Docs has a built-in voice typing feature in supported browsers.</p>
+          <p>It isn't a dedicated meeting intelligence tool, but it can be sufficient for drafting content.</p>
+          <p><strong>Best for:</strong> Anyone who already works inside Google Docs.</p>
+          <h2>4. Fathom: Best for meeting summaries</h2>
+          <p>Fathom is designed to capture meetings, generate notes, and organize important moments.</p>
+          <p>It's particularly useful for people who want to stay engaged in conversations rather than write everything down.</p>
+          <p><strong>Best for:</strong> Consultants, customer-facing teams, and frequent video meeting participants.</p>
+          <h2>3. Fireflies.ai: Best for team meeting intelligence</h2>
+          <p>Fireflies.ai focuses on recording, transcribing, summarizing, and analyzing meetings.</p>
+          <p>It also offers integrations for connecting meeting insights to business workflows.</p>
+          <p>It's considerably more than a personal dictation tool, and that's the point.</p>
+          <p><strong>Best for:</strong> Sales teams and organizations that want searchable meeting knowledge.</p>
+          <h2>2. Notta: Best for meetings and uploaded recordings</h2>
+          <p>Notta offers AI transcription for audio files, video content, and meetings.</p>
+          <p>It's a more appropriate option when you need to process existing recordings or manage multiple transcription workflows.</p>
+          <p><strong>Best for:</strong> Researchers, interviewers, and professionals dealing with recorded conversations.</p>
           <h2>1. Leave It to Bum Bum: Best for personal voice notes</h2>
           <p><a href="/">Leave It to Bum Bum</a> takes a different approach to productivity software.</p>
           <p>Instead of building one enormous platform for every possible workflow, it offers smaller tools for specific jobs.</p>
@@ -115,23 +132,6 @@ export default function OtterAiAlternatives() {
           <p><strong>Where Otter.ai wins:</strong> Automatic meeting participation, speaker identification, meeting summaries, shared transcripts, and advanced collaboration.</p>
           <p><strong>Best for:</strong> Solopreneurs, writers, founders, and people who want to capture their thoughts without managing meeting software.</p>
           <p><strong><a href="/tools/notes/">Try Voice Notes to Text</a></strong></p>
-          <h2>2. Notta: Best for meetings and uploaded recordings</h2>
-          <p>Notta offers AI transcription for audio files, video content, and meetings.</p>
-          <p>It's a more appropriate option when you need to process existing recordings or manage multiple transcription workflows.</p>
-          <p><strong>Best for:</strong> Researchers, interviewers, and professionals dealing with recorded conversations.</p>
-          <h2>3. Fireflies.ai: Best for team meeting intelligence</h2>
-          <p>Fireflies.ai focuses on recording, transcribing, summarizing, and analyzing meetings.</p>
-          <p>It also offers integrations for connecting meeting insights to business workflows.</p>
-          <p>It's considerably more than a personal dictation tool, and that's the point.</p>
-          <p><strong>Best for:</strong> Sales teams and organizations that want searchable meeting knowledge.</p>
-          <h2>4. Fathom: Best for meeting summaries</h2>
-          <p>Fathom is designed to capture meetings, generate notes, and organize important moments.</p>
-          <p>It's particularly useful for people who want to stay engaged in conversations rather than write everything down.</p>
-          <p><strong>Best for:</strong> Consultants, customer-facing teams, and frequent video meeting participants.</p>
-          <h2>5. Google Docs Voice Typing: Best for free document dictation</h2>
-          <p>If your goal is simply turning speech into text, Google Docs has a built-in voice typing feature in supported browsers.</p>
-          <p>It isn't a dedicated meeting intelligence tool, but it can be sufficient for drafting content.</p>
-          <p><strong>Best for:</strong> Anyone who already works inside Google Docs.</p>
           <h2>Do you actually need an AI meeting assistant?</h2>
           <p>Otter.ai's Basic plan includes 300 transcription minutes per month. Its Pro plan is listed at $16.99 per user per month on monthly billing, with additional recording capacity and features.</p>
           <p>That's a reasonable investment if meeting transcripts save you hours every week.</p>

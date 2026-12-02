@@ -89,14 +89,26 @@ export default function WaveAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main advantage</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Chasing late invoices</td><td>The reminder layer as a standalone tool</td></tr>
-                <tr><td><strong><a href="https://www.freshbooks.com/" rel="noopener">FreshBooks</a></strong></td><td>Invoicing-first accounting</td><td>Polished invoicing experience</td></tr>
-                <tr><td><strong><a href="https://quickbooks.intuit.com/" rel="noopener">QuickBooks Online</a></strong></td><td>Full accounting</td><td>The standard choice among accountants</td></tr>
-                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Contracts plus invoicing</td><td>Engagement paperwork in one place</td></tr>
                 <tr><td><strong><a href="https://www.zoho.com/books/" rel="noopener">Zoho Books</a></strong></td><td>Accounting on a budget</td><td>Generous free tier for tiny businesses</td></tr>
+                <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Contracts plus invoicing</td><td>Engagement paperwork in one place</td></tr>
+                <tr><td><strong><a href="https://quickbooks.intuit.com/" rel="noopener">QuickBooks Online</a></strong></td><td>Full accounting</td><td>The standard choice among accountants</td></tr>
+                <tr><td><strong><a href="https://www.freshbooks.com/" rel="noopener">FreshBooks</a></strong></td><td>Invoicing-first accounting</td><td>Polished invoicing experience</td></tr>
+                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Chasing late invoices</td><td>The reminder layer as a standalone tool</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Zoho Books: Best budget accounting</h2>
+          <p>Zoho Books has a genuinely useful free tier for very small businesses and paid plans that undercut QuickBooks and FreshBooks. The interface is less friendly, but the accounting underneath is complete.</p>
+          <p><strong>Best for:</strong> Solos who want real books at the lowest sustainable price.</p>
+          <h2>4. Bonsai: Best for contracts plus invoicing</h2>
+          <p>Bonsai (Essentials $25 per month is the first tier with invoicing) wraps proposals, contracts, and invoices into one freelancer workspace. It was acquired by Zoom in late 2025, with capabilities to be folded into Zoom over time.</p>
+          <p><strong>Best for:</strong> Freelancers whose workflow starts with a proposal and a signed contract.</p>
+          <h2>3. QuickBooks Online: Best when your accountant uses it</h2>
+          <p>QuickBooks Online (Simple Start $38 per month, Essentials $85, Plus $140, Advanced $340 after the August 2026 increases) is what most accountants ask for by name. Prices have risen every year, and most solos use a fraction of it, but if your accountant wants it, that conversation is already over.</p>
+          <p><strong>Best for:</strong> Businesses with an accountant, payroll, or inventory in the picture.</p>
+          <h2>2. FreshBooks: Best invoicing-first accounting</h2>
+          <p>FreshBooks is the polished option: Lite is $23 per month (up to 5 billable clients), Plus $43 (50 clients), Premium $70. Watch the tier design, though. Automated late-payment reminders and late fees are Premium-tier features, so the chasing job is exactly what FreshBooks uses to pull you up the ladder.</p>
+          <p><strong>Best for:</strong> Freelancers who invoice a handful of clients and want it to feel effortless.</p>
           <h2>1. Leave It to Bum Bum: Best for the chasing layer</h2>
           <p>Full honesty first: <a href="/">Leave It to Bum Bum</a> is not accounting software, and it will not do your books. What it does is the specific job Wave now charges $19 a month to unlock. The <a href="/tools/invoice-chaser/">Invoice Chaser</a> tracks who owes you and drafts the follow-up emails in your voice, and the <a href="/tools/purrsuit/">Client Follow-Up Tracker</a> keeps every other promised follow-up in view.</p>
           <p>Your invoicing can stay exactly where it is, including in Wave's free plan. The chaser sits on top as a standalone tool, so nobody can move it behind a bigger suite later. There is no bigger suite.</p>
@@ -111,18 +123,6 @@ export default function WaveAlternatives() {
           <p><strong>Where Wave wins:</strong> Real double-entry accounting, payments, and a free starter plan. If you need books, Wave (or another pick below) is the tool. Bum Bum is the follow-up layer, nothing more.</p>
           <p><strong>Best for:</strong> Freelancers whose actual pain is late payers, not bookkeeping.</p>
           <p><strong><a href="/tools/invoice-chaser/">Try the Invoice Chaser</a></strong></p>
-          <h2>2. FreshBooks: Best invoicing-first accounting</h2>
-          <p>FreshBooks is the polished option: Lite is $23 per month (up to 5 billable clients), Plus $43 (50 clients), Premium $70. Watch the tier design, though. Automated late-payment reminders and late fees are Premium-tier features, so the chasing job is exactly what FreshBooks uses to pull you up the ladder.</p>
-          <p><strong>Best for:</strong> Freelancers who invoice a handful of clients and want it to feel effortless.</p>
-          <h2>3. QuickBooks Online: Best when your accountant uses it</h2>
-          <p>QuickBooks Online (Simple Start $38 per month, Essentials $85, Plus $140, Advanced $340 after the August 2026 increases) is what most accountants ask for by name. Prices have risen every year, and most solos use a fraction of it, but if your accountant wants it, that conversation is already over.</p>
-          <p><strong>Best for:</strong> Businesses with an accountant, payroll, or inventory in the picture.</p>
-          <h2>4. Bonsai: Best for contracts plus invoicing</h2>
-          <p>Bonsai (Essentials $25 per month is the first tier with invoicing) wraps proposals, contracts, and invoices into one freelancer workspace. It was acquired by Zoom in late 2025, with capabilities to be folded into Zoom over time.</p>
-          <p><strong>Best for:</strong> Freelancers whose workflow starts with a proposal and a signed contract.</p>
-          <h2>5. Zoho Books: Best budget accounting</h2>
-          <p>Zoho Books has a genuinely useful free tier for very small businesses and paid plans that undercut QuickBooks and FreshBooks. The interface is less friendly, but the accounting underneath is complete.</p>
-          <p><strong>Best for:</strong> Solos who want real books at the lowest sustainable price.</p>
           <h2>Is Wave worth it in 2026?</h2>
           <p>Wave Starter is still free, and for basic invoicing plus accounting that remains a good deal. Wave Pro at $19 per month is really a $228-a-year charge for the automations that used to define the free product: bank feeds, receipt scanning, and reminders that work regardless of how clients pay.</p>
           <p>If those automations are why you would upgrade, price them separately before you do. The reminder, on its own, is a much cheaper job than a suite upgrade.</p>

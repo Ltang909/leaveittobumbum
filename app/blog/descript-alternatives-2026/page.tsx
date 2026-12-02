@@ -94,14 +94,31 @@ export default function DescriptAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main strength</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/clips/">Leave It to Bum Bum</a></strong></td><td>Simple recording</td><td>Quick, downloadable screen clips</td></tr>
-                <tr><td><strong><a href="https://www.capcut.com/" rel="noopener">CapCut</a></strong></td><td>Social content</td><td>Accessible video editing</td></tr>
-                <tr><td><strong><a href="https://obsproject.com/" rel="noopener">OBS Studio</a></strong></td><td>Recording and streaming</td><td>Advanced recording controls</td></tr>
-                <tr><td><strong><a href="https://riverside.com/" rel="noopener">Riverside</a></strong></td><td>Podcasts and interviews</td><td>Remote recording workflows</td></tr>
                 <tr><td><strong><a href="https://www.blackmagicdesign.com/" rel="noopener">DaVinci Resolve</a></strong></td><td>Advanced video production</td><td>Professional editing</td></tr>
+                <tr><td><strong><a href="https://riverside.com/" rel="noopener">Riverside</a></strong></td><td>Podcasts and interviews</td><td>Remote recording workflows</td></tr>
+                <tr><td><strong><a href="https://obsproject.com/" rel="noopener">OBS Studio</a></strong></td><td>Recording and streaming</td><td>Advanced recording controls</td></tr>
+                <tr><td><strong><a href="https://www.capcut.com/" rel="noopener">CapCut</a></strong></td><td>Social content</td><td>Accessible video editing</td></tr>
+                <tr><td><strong><a href="/tools/clips/">Leave It to Bum Bum</a></strong></td><td>Simple recording</td><td>Quick, downloadable screen clips</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. DaVinci Resolve: Best for professional editing</h2>
+          <p>DaVinci Resolve offers extensive video editing, color correction, audio production, and visual effects capabilities.</p>
+          <p>It's a powerful option, though it has a steeper learning curve than most lightweight recording tools.</p>
+          <p><strong>Best for:</strong> Video editors and creators working on more complex productions.</p>
+          <h2>4. Riverside: Best for recording interviews</h2>
+          <p>Riverside focuses on recording conversations, podcasts, interviews, and other remote content.</p>
+          <p>It is particularly useful when recording quality and remote guest participation matter.</p>
+          <p><strong>Best for:</strong> Podcasters, interviewers, and video content teams.</p>
+          <h2>3. OBS Studio: Best for advanced recording</h2>
+          <p>OBS Studio is free and open-source.</p>
+          <p>It allows users to configure recording scenes, cameras, audio sources, and streaming setups.</p>
+          <p>It's more technical than a simple browser recorder, but offers substantial control.</p>
+          <p><strong>Best for:</strong> Streamers, educators, and technically inclined creators.</p>
+          <h2>2. CapCut: Best for short-form content</h2>
+          <p>CapCut offers timeline editing, captions, effects, and tools designed for creating social media videos.</p>
+          <p>If your end goal is a TikTok, Reel, or YouTube Short, CapCut is worth considering.</p>
+          <p><strong>Best for:</strong> Creators and social media marketers.</p>
           <h2>1. Leave It to Bum Bum: Best for straightforward screen recording</h2>
           <p><a href="/">Leave It to Bum Bum</a> is built around the idea that software doesn't need to do everything.</p>
           <p>It just needs to do what you need.</p>
@@ -118,23 +135,6 @@ export default function DescriptAlternatives() {
           <p><strong>Where Descript wins:</strong> Text-based editing, transcription-driven workflows, podcast production, AI audio enhancement, and more advanced post-production.</p>
           <p><strong>Best for:</strong> People who need to capture and export a recording, rather than edit it into a polished video.</p>
           <p><strong><a href="/tools/clips/">Try Clips for screen recording</a></strong></p>
-          <h2>2. CapCut: Best for short-form content</h2>
-          <p>CapCut offers timeline editing, captions, effects, and tools designed for creating social media videos.</p>
-          <p>If your end goal is a TikTok, Reel, or YouTube Short, CapCut is worth considering.</p>
-          <p><strong>Best for:</strong> Creators and social media marketers.</p>
-          <h2>3. OBS Studio: Best for advanced recording</h2>
-          <p>OBS Studio is free and open-source.</p>
-          <p>It allows users to configure recording scenes, cameras, audio sources, and streaming setups.</p>
-          <p>It's more technical than a simple browser recorder, but offers substantial control.</p>
-          <p><strong>Best for:</strong> Streamers, educators, and technically inclined creators.</p>
-          <h2>4. Riverside: Best for recording interviews</h2>
-          <p>Riverside focuses on recording conversations, podcasts, interviews, and other remote content.</p>
-          <p>It is particularly useful when recording quality and remote guest participation matter.</p>
-          <p><strong>Best for:</strong> Podcasters, interviewers, and video content teams.</p>
-          <h2>5. DaVinci Resolve: Best for professional editing</h2>
-          <p>DaVinci Resolve offers extensive video editing, color correction, audio production, and visual effects capabilities.</p>
-          <p>It's a powerful option, though it has a steeper learning curve than most lightweight recording tools.</p>
-          <p><strong>Best for:</strong> Video editors and creators working on more complex productions.</p>
           <h2>Is Descript worth the subscription?</h2>
           <p>Descript's free plan includes basic recording and editing functionality with limited transcription.</p>
           <p>Its published pricing includes Creator at $12 per editor per month and Pro at $24 per editor per month on annual billing.</p>

@@ -90,14 +90,32 @@ export default function LoomAlternatives() {
                 <tr><th>Tool</th><th>Best for</th><th>Main advantage</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong><a href="/tools/clips/">Leave It to Bum Bum</a></strong></td><td>Quick, downloadable recordings</td><td>Record and keep your MP4</td></tr>
-                <tr><td><strong><a href="https://obsproject.com/" rel="noopener">OBS Studio</a></strong></td><td>Advanced recording</td><td>Powerful free recording controls</td></tr>
-                <tr><td><strong><a href="https://screenpal.com/" rel="noopener">ScreenPal</a></strong></td><td>Recording and basic editing</td><td>Accessible creator tools</td></tr>
-                <tr><td><strong><a href="https://www.descript.com/" rel="noopener">Descript</a></strong></td><td>Editing video and audio</td><td>Edit using a transcript</td></tr>
                 <tr><td><strong><a href="https://tella.tv/" rel="noopener">Tella</a></strong></td><td>Polished video presentations</td><td>Layouts and presentation-focused recording</td></tr>
+                <tr><td><strong><a href="https://www.descript.com/" rel="noopener">Descript</a></strong></td><td>Editing video and audio</td><td>Edit using a transcript</td></tr>
+                <tr><td><strong><a href="https://screenpal.com/" rel="noopener">ScreenPal</a></strong></td><td>Recording and basic editing</td><td>Accessible creator tools</td></tr>
+                <tr><td><strong><a href="https://obsproject.com/" rel="noopener">OBS Studio</a></strong></td><td>Advanced recording</td><td>Powerful free recording controls</td></tr>
+                <tr><td><strong><a href="/tools/clips/">Leave It to Bum Bum</a></strong></td><td>Quick, downloadable recordings</td><td>Record and keep your MP4</td></tr>
               </tbody>
             </table>
           </div>
+          <h2>5. Tella: Best for video presentations</h2>
+          <p>Tella emphasizes attractive recording layouts and presentation-style videos.</p>
+          <p>It's designed for people who care as much about how their recording looks as what it communicates.</p>
+          <p><strong>Best for:</strong> Product demos, tutorials, and creator-led video content.</p>
+          <h2>4. Descript: Best for people who edit recordings</h2>
+          <p>Descript offers screen recording, automatic transcription, and text-based video editing.</p>
+          <p>Instead of editing every clip on a traditional timeline, you can work from a transcript.</p>
+          <p>Its free plan includes limited transcription, while paid plans expand editing and export capabilities.</p>
+          <p><strong>Best for:</strong> Podcasters, marketers, and creators regularly editing spoken videos.</p>
+          <h2>3. ScreenPal: Best for recording and editing</h2>
+          <p>ScreenPal combines screen capture with video editing and content-sharing tools.</p>
+          <p>It's a useful middle ground between a quick recorder and a more complete production tool.</p>
+          <p><strong>Best for:</strong> Teachers, trainers, and small businesses producing instructional videos.</p>
+          <h2>2. OBS Studio: Best for advanced recording</h2>
+          <p>OBS Studio is a free, open-source recording and streaming application.</p>
+          <p>You can record multiple sources, arrange scenes, control audio inputs, and customize your output.</p>
+          <p>The downside? It's a lot of software for a five-minute walkthrough.</p>
+          <p><strong>Best for:</strong> Streamers, educators, and creators who want precise recording controls.</p>
           <h2>1. Leave It to Bum Bum: Best for simple screen recordings</h2>
           <p>Sometimes you don't need Loom. You need a recording.</p>
           <p><a href="/">Leave It to Bum Bum</a> is a collection of lightweight tools designed for people who don't want a separate software subscription for every little task.</p>
@@ -114,24 +132,6 @@ export default function LoomAlternatives() {
           <p><strong>Where Loom wins:</strong> Shared video workspaces, viewer analytics, commenting, and team collaboration.</p>
           <p><strong>Best for:</strong> Freelancers, consultants, solo founders, and anyone who needs a video file rather than a video management platform.</p>
           <p><strong><a href="/tools/clips/">Try Clips by Leave It to Bum Bum</a></strong></p>
-          <h2>2. OBS Studio: Best for advanced recording</h2>
-          <p>OBS Studio is a free, open-source recording and streaming application.</p>
-          <p>You can record multiple sources, arrange scenes, control audio inputs, and customize your output.</p>
-          <p>The downside? It's a lot of software for a five-minute walkthrough.</p>
-          <p><strong>Best for:</strong> Streamers, educators, and creators who want precise recording controls.</p>
-          <h2>3. ScreenPal: Best for recording and editing</h2>
-          <p>ScreenPal combines screen capture with video editing and content-sharing tools.</p>
-          <p>It's a useful middle ground between a quick recorder and a more complete production tool.</p>
-          <p><strong>Best for:</strong> Teachers, trainers, and small businesses producing instructional videos.</p>
-          <h2>4. Descript: Best for people who edit recordings</h2>
-          <p>Descript offers screen recording, automatic transcription, and text-based video editing.</p>
-          <p>Instead of editing every clip on a traditional timeline, you can work from a transcript.</p>
-          <p>Its free plan includes limited transcription, while paid plans expand editing and export capabilities.</p>
-          <p><strong>Best for:</strong> Podcasters, marketers, and creators regularly editing spoken videos.</p>
-          <h2>5. Tella: Best for video presentations</h2>
-          <p>Tella emphasizes attractive recording layouts and presentation-style videos.</p>
-          <p>It's designed for people who care as much about how their recording looks as what it communicates.</p>
-          <p><strong>Best for:</strong> Product demos, tutorials, and creator-led video content.</p>
           <h2>Which Loom alternative should you choose?</h2>
           <p>If you regularly share recordings with a team and want comments, analytics, and organized libraries, Loom is still a strong option.</p>
           <p>If you need a production studio, try OBS or Descript.</p>
