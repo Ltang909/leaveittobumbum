@@ -76,9 +76,9 @@ export const TOOL_DOCS: ToolDoc[] = [
     ],
     faq: [
       ["Where does my recording go?", "Nowhere, on desktop. It stays in your browser. On iPhone it is sent to our server for transcription because iPhone browsers cannot transcribe live."],
-      ["Can I download my transcripts?", "Yes, any note in your library can be copied or downloaded as text, and the audio too when you want it."],
+      ["Can I download my transcripts?", "Yes, any note in your library can be copied or downloaded as text, and the audio downloads as an MP3, converted in your browser."],
     ],
-    updated: "November 17, 2026",
+    updated: "December 3, 2026",
   },
   {
     key: "cutline",
