@@ -313,6 +313,40 @@ export const GUIDES: GuideDoc[] = [
     ],
   },
   {
+    slug: "website-build-service",
+    section: "Getting started",
+    title: "We build your website",
+    summary:
+      "If you need a website for your business, we build it. Tell us what your business does, get a flat quote before any work begins, approve it, and we build the site.",
+    updated: "December 4, 2026",
+    blocks: [
+      { h: "What the service is" },
+      { p: "The [website page](/website/) is where you ask us to build a website for your business. The site is built around what you sell: your services, your photos, and your contact details, ready for customers." },
+      { h: "How it works" },
+      { ul: [
+        "Fill in the form on the website page: your name, your business, what it does, and what the site needs.",
+        "We reply with a flat quote within one business day. No hourly billing.",
+        "You approve the quote and we build the site.",
+        "You review it, we make one round of changes, and the site goes live on your domain.",
+      ] },
+      { h: "What you get" },
+      { ul: [
+        "A website built around your business and what you sell.",
+        "Pages for your services, your photos, and your contact details.",
+        "A site that works on phones and computers.",
+        "You own the site and the domain.",
+        "One round of changes included after you review it.",
+      ] },
+      { note: "Quote before work, always. If we cannot build what you need, we say so in the quote reply and it costs you nothing." },
+      { faq: [
+        ["How much does a website cost?", "Every build starts with a flat quote based on what your business needs. You see the full price and approve it before any work begins."],
+        ["How fast do I get the quote?", "Within one business day of sending the form."],
+        ["Who owns the website?", "You do. The site and the domain are yours."],
+        ["Can I ask for changes?", "Yes. One round of changes is included after you review the finished site."],
+      ] },
+    ],
+  },
+  {
     slug: "paid-demo-offers",
     section: "Getting started",
     title: "Paid demo offers",
