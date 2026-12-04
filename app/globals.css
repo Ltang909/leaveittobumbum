@@ -599,6 +599,19 @@ h1 em { color:var(--blue); font-style:italic; font-weight:800; }
 .demo-signup .button { background:var(--yellow); color:var(--ink); }
 .demo-signup-done { font-weight:800; font-size:1.1rem; margin-top:22px; }
 .demo-signup-error { width:100%; font-weight:700; margin:4px 0 0; }
+.quote-form { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px; }
+.quote-form label { display:flex; flex-direction:column; gap:6px; font-weight:800; }
+.quote-form .quote-wide { grid-column:1 / -1; }
+.quote-form input, .quote-form textarea { border:var(--line); border-radius:7px; padding:13px 14px; background:#fff; color:var(--ink); font:inherit; font-weight:400; }
+.quote-form fieldset { border:0; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; }
+.quote-form legend { font-weight:800; padding:0; margin-bottom:2px; }
+.quote-needs { display:flex; flex-wrap:wrap; gap:10px 22px; }
+.quote-form .quote-check { flex-direction:row; align-items:center; gap:8px; font-weight:600; }
+.quote-form .quote-check input { width:18px; height:18px; padding:0; }
+.quote-form .button { background:var(--yellow); color:var(--ink); justify-self:start; }
+.quote-form-done { font-weight:800; font-size:1.1rem; margin-top:22px; }
+.quote-form-error { grid-column:1 / -1; font-weight:700; margin:0; }
+@media (max-width:600px){ .quote-form{grid-template-columns:1fr} }
 .demo-dock-spacer { height:84px; }
 .demo-dock { position:fixed; left:0; right:0; bottom:0; z-index:80; background:var(--ink); color:var(--cream); border-top:var(--line); transition:transform .3s ease; }
 .demo-dock.docked { transform:translateY(110%); pointer-events:none; }
