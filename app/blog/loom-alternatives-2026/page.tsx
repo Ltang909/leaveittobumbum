@@ -55,7 +55,7 @@ const faqLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is there a free alternative to Loom?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OBS Studio is free, and several screen recorders offer free plans. Leave It to Bum Bum also offers a lightweight recording tool; check its website for current usage limits." } },
+    { "@type": "Question", "name": "Is there a free alternative to Loom?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OBS Studio is free, and several screen recorders offer free plans. Leave It to Bum Bum also offers a lightweight recording tool that is free with no usage limits." } },
     { "@type": "Question", "name": "Can I record my screen without Loom?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can use browser-based recording tools like Clips or desktop software like OBS." } },
     { "@type": "Question", "name": "What's the best Loom alternative for freelancers?", "acceptedAnswer": { "@type": "Answer", "text": "If downloadable recordings are your priority, Clips is worth trying. If you need collaborative video sharing, compare ScreenPal or Tella." } },
     { "@type": "Question", "name": "Do I need Loom to record videos for clients?", "acceptedAnswer": { "@type": "Answer", "text": "No. You can record a video, export the file, and share it using your preferred method." } }
@@ -140,7 +140,7 @@ export default function LoomAlternatives() {
           <p><strong><a href="/tools/clips/">Record your screen with Bum Bum</a></strong></p>
           <h2>Frequently asked questions</h2>
           <h3>Is there a free alternative to Loom?</h3>
-          <p>Yes. OBS Studio is free, and several screen recorders offer free plans. Leave It to Bum Bum also offers a lightweight recording tool; check its website for current usage limits.</p>
+          <p>Yes. OBS Studio is free, and several screen recorders offer free plans. Leave It to Bum Bum also offers a lightweight recording tool that is free with no usage limits.</p>
           <h3>Can I record my screen without Loom?</h3>
           <p>Yes. You can use browser-based recording tools like Clips or desktop software like OBS.</p>
           <h3>What's the best Loom alternative for freelancers?</h3>
