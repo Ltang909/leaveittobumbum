@@ -177,7 +177,7 @@ export default function MoxieAlternatives() {
                 <tr><td><strong>HoneyBook</strong></td><td>Bookings and client experience</td><td>$29/mo annual</td><td>Proposals, contracts, payment collection</td><td>Higher annual commitment</td></tr>
                 <tr><td><strong>Dubsado</strong></td><td>Custom processes and client forms</td><td>$335/year</td><td>Contracts and invoices on Starter, public proposals on Premier</td><td>Automation needs Premier</td></tr>
                 <tr><td><strong>Bloom</strong></td><td>Visual creative businesses</td><td>Promotional $7/mo Starter for 12 months; regular shown as $14</td><td>Contracts and invoicing</td><td>Starter has 3-active-project cap and a 1.5% platform fee</td></tr>
-                <tr><td><strong>Leave It To Bum Bum</strong></td><td>Invoice chasing and lightweight follow-up</td><td>Free-access tools; check usage limits</td><td>No integrated contracts or payments</td><td>Not an all-in-one Moxie competitor</td></tr>
+                <tr><td><strong>Leave It To Bum Bum</strong></td><td>Invoice chasing and lightweight follow-up</td><td>Free tools, no usage limits</td><td>No integrated contracts or payments</td><td>Not an all-in-one Moxie competitor</td></tr>
               </tbody>
             </table>
           </div>
