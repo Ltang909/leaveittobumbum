@@ -56,9 +56,10 @@ section.panel{border:1px solid #e2d7bf;box-shadow:0 2px 10px rgba(90,72,38,.08)}
 .viewer-wrap{display:flex;flex-direction:column;gap:10px}
 .viewer-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .zoom-read{font-weight:800;font-size:13px;min-width:52px;text-align:center}
-.zoom-ctl{display:flex;align-items:center;gap:4px}
-.zoom-step{width:30px;height:30px;padding:0;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center}
-.zoom-input-wrap{display:flex;align-items:center;gap:2px;border:1px solid #ddd1b8;background:#fff;border-radius:999px;padding:4px 10px}
+.viewer-bar .mini-btn{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 12px;box-sizing:border-box}
+.zoom-ctl{display:inline-flex;align-items:center;gap:4px}
+.zoom-step{width:32px;height:32px;padding:0;font-size:16px;line-height:1}
+.zoom-input-wrap{display:inline-flex;align-items:center;gap:2px;height:32px;box-sizing:border-box;border:1px solid #ddd1b8;background:#fff;border-radius:999px;padding:0 10px}
 .zoom-input{width:52px;border:none;background:transparent;font:inherit;font-weight:800;font-size:13px;text-align:right;color:inherit;outline:none;padding:0;-moz-appearance:textfield;appearance:textfield}
 .zoom-input::-webkit-outer-spin-button,.zoom-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .zoom-pct{font-weight:800;font-size:13px}
@@ -84,7 +85,6 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <div class="viewer-wrap hidden" id="viewerWrap">
 <div class="viewer-bar">
 <button type="button" class="mini-btn" id="btnFit">Fit</button>
-<button type="button" class="mini-btn" id="btnActual">100%</button>
 <span class="zoom-ctl">
 <button type="button" class="mini-btn zoom-step" id="btnZoomOut" aria-label="Zoom out">−</button>
 <span class="zoom-input-wrap"><input class="zoom-input" id="zoomInput" type="number" inputmode="numeric" min="1" max="4000" step="1" value="100" aria-label="Zoom percent"><span class="zoom-pct">%</span></span>
@@ -142,7 +142,7 @@ bbTrack('tool_opened',{tool:'zoom-in-on-photo'});
 const dropzone=document.querySelector('#dropzone'),fileInput=document.querySelector('#fileInput'),btnPick=document.querySelector('#btnPick'),pickRow=document.querySelector('#pickRow');
 const viewError=document.querySelector('#viewError'),viewerWrap=document.querySelector('#viewerWrap'),stage=document.querySelector('#stage'),vimg=document.querySelector('#viewImg');
 const zoomInput=document.querySelector('#zoomInput'),viewerNote=document.querySelector('#viewerNote');
-const btnFit=document.querySelector('#btnFit'),btnActual=document.querySelector('#btnActual'),btnFull=document.querySelector('#btnFull'),btnCopy=document.querySelector('#btnCopy'),btnSave=document.querySelector('#btnSave'),btnNew=document.querySelector('#btnNew');
+const btnFit=document.querySelector('#btnFit'),btnFull=document.querySelector('#btnFull'),btnCopy=document.querySelector('#btnCopy'),btnSave=document.querySelector('#btnSave'),btnNew=document.querySelector('#btnNew');
 const btnZoomIn=document.querySelector('#btnZoomIn'),btnZoomOut=document.querySelector('#btnZoomOut');
 let zoomEditing=false;
 let NW=0,NH=0,S=1,TX=0,TY=0,imgUrl=null,imgName='photo';
@@ -216,7 +216,6 @@ zoomInput.addEventListener('change',()=>{
 btnZoomIn.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1.25)});
 btnZoomOut.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1/1.25)});
 btnFit.addEventListener('click',()=>{if(NW)fit()});
-btnActual.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1/S)});
 btnFull.addEventListener('click',()=>{
   if(document.fullscreenElement){document.exitFullscreen()}
   else if(viewerWrap.requestFullscreen){viewerWrap.requestFullscreen()}
