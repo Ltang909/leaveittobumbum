@@ -56,6 +56,12 @@ section.panel{border:1px solid #e2d7bf;box-shadow:0 2px 10px rgba(90,72,38,.08)}
 .viewer-wrap{display:flex;flex-direction:column;gap:10px}
 .viewer-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .zoom-read{font-weight:800;font-size:13px;min-width:52px;text-align:center}
+.zoom-ctl{display:flex;align-items:center;gap:4px}
+.zoom-step{width:30px;height:30px;padding:0;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center}
+.zoom-input-wrap{display:flex;align-items:center;gap:2px;border:1px solid #ddd1b8;background:#fff;border-radius:999px;padding:4px 10px}
+.zoom-input{width:52px;border:none;background:transparent;font:inherit;font-weight:800;font-size:13px;text-align:right;color:inherit;outline:none;padding:0;-moz-appearance:textfield;appearance:textfield}
+.zoom-input::-webkit-outer-spin-button,.zoom-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.zoom-pct{font-weight:800;font-size:13px}
 .viewer-note{font-size:13px;opacity:.7;margin:0}
 .stage{position:relative;overflow:hidden;border-radius:12px;background:#211d18;height:min(64vh,640px);touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
 .stage.dragging{cursor:grabbing}
@@ -79,14 +85,18 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <div class="viewer-bar">
 <button type="button" class="mini-btn" id="btnFit">Fit</button>
 <button type="button" class="mini-btn" id="btnActual">100%</button>
-<span class="zoom-read" id="zoomRead">100%</span>
+<span class="zoom-ctl">
+<button type="button" class="mini-btn zoom-step" id="btnZoomOut" aria-label="Zoom out">−</button>
+<span class="zoom-input-wrap"><input class="zoom-input" id="zoomInput" type="number" inputmode="numeric" min="1" max="4000" step="1" value="100" aria-label="Zoom percent"><span class="zoom-pct">%</span></span>
+<button type="button" class="mini-btn zoom-step" id="btnZoomIn" aria-label="Zoom in">+</button>
+</span>
 <button type="button" class="mini-btn" id="btnFull">Full screen</button>
 <button type="button" class="mini-btn" id="btnCopy">Copy view</button>
 <button type="button" class="mini-btn" id="btnSave">Download view</button>
 <button type="button" class="mini-btn" id="btnNew">New photo</button>
 </div>
 <div class="stage" id="stage"><img id="viewImg" alt="Your photo, ready to zoom"></div>
-<p class="viewer-note" id="viewerNote">Scroll to zoom in where your cursor sits. Drag to look around. Double-click jumps between the full photo and full size.</p>
+<p class="viewer-note" id="viewerNote">Scroll to zoom in where your cursor sits. Drag to look around. Double-click jumps between the full photo and full size. You can also type a percent up top, or use the + and − buttons.</p>
 </div>
 </section>
 <section class="panel" id="faq" aria-label="Frequently asked questions">
@@ -131,12 +141,14 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 bbTrack('tool_opened',{tool:'zoom-in-on-photo'});
 const dropzone=document.querySelector('#dropzone'),fileInput=document.querySelector('#fileInput'),btnPick=document.querySelector('#btnPick'),pickRow=document.querySelector('#pickRow');
 const viewError=document.querySelector('#viewError'),viewerWrap=document.querySelector('#viewerWrap'),stage=document.querySelector('#stage'),vimg=document.querySelector('#viewImg');
-const zoomRead=document.querySelector('#zoomRead'),viewerNote=document.querySelector('#viewerNote');
+const zoomInput=document.querySelector('#zoomInput'),viewerNote=document.querySelector('#viewerNote');
 const btnFit=document.querySelector('#btnFit'),btnActual=document.querySelector('#btnActual'),btnFull=document.querySelector('#btnFull'),btnCopy=document.querySelector('#btnCopy'),btnSave=document.querySelector('#btnSave'),btnNew=document.querySelector('#btnNew');
+const btnZoomIn=document.querySelector('#btnZoomIn'),btnZoomOut=document.querySelector('#btnZoomOut');
+let zoomEditing=false;
 let NW=0,NH=0,S=1,TX=0,TY=0,imgUrl=null,imgName='photo';
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 function fitScale(){return Math.min(stage.clientWidth/NW,stage.clientHeight/NH)}
-function apply(){vimg.style.transform='translate('+TX+'px,'+TY+'px) scale('+S+')';zoomRead.textContent=Math.round(S*100)+'%'}
+function apply(){vimg.style.transform='translate('+TX+'px,'+TY+'px) scale('+S+')';if(!zoomEditing)zoomInput.value=Math.round(S*100)}
 function clampPan(){
   const vw=stage.clientWidth,vh=stage.clientHeight,w=NW*S,h=NH*S,m=48;
   TX=w<=vw?(vw-w)/2:clamp(TX,vw-w-m,m);
@@ -184,6 +196,25 @@ stage.addEventListener('dblclick',e=>{
   const r=stage.getBoundingClientRect(),cx=e.clientX-r.left,cy=e.clientY-r.top;
   if(S>fitScale()*1.05){fit()}else{const target=Math.max(1,fitScale()*2);zoomAt(cx,cy,target/S)}
 });
+function zoomToPercent(p){
+  if(!NW)return;
+  const target=clamp(p/100,fitScale()*0.5,40);
+  zoomAt(stage.clientWidth/2,stage.clientHeight/2,target/S);
+  zoomInput.value=Math.round(S*100);
+}
+zoomInput.addEventListener('focus',()=>{zoomEditing=true;zoomInput.select()});
+zoomInput.addEventListener('blur',()=>{zoomEditing=false;apply()});
+zoomInput.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){e.preventDefault();zoomInput.blur()}
+  if(e.key==='Escape'){zoomEditing=false;zoomInput.value=Math.round(S*100);zoomInput.blur()}
+});
+zoomInput.addEventListener('change',()=>{
+  const p=parseFloat(zoomInput.value);
+  if(isFinite(p)&&p>0){zoomEditing=false;zoomToPercent(p)}
+  else{zoomInput.value=Math.round(S*100)}
+});
+btnZoomIn.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1.25)});
+btnZoomOut.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1/1.25)});
 btnFit.addEventListener('click',()=>{if(NW)fit()});
 btnActual.addEventListener('click',()=>{if(NW)zoomAt(stage.clientWidth/2,stage.clientHeight/2,1/S)});
 btnFull.addEventListener('click',()=>{

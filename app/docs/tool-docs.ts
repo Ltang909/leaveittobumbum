@@ -702,6 +702,7 @@ export const TOOL_DOCS: ToolDoc[] = [
     steps: [
       "Paste a photo with Ctrl+V or Cmd+V, drop one onto the page, or pick a file.",
       "Put your cursor over the part you want to inspect and scroll to zoom in on it.",
+      "Or set the zoom exactly: type a percent in the box up top and press Enter, or tap the + and − buttons to step in and out.",
       "Drag to look around. Double-click jumps between the full photo and full size.",
       "Use Full screen for the biggest view, or Copy view and Download view to keep the part on screen as a PNG.",
     ],
@@ -719,9 +720,10 @@ export const TOOL_DOCS: ToolDoc[] = [
     ],
     faq: [
       ["How do I zoom in on one spot?", "Put your cursor over the spot and scroll. The zoom centres on your cursor, so the detail you pointed at stays under your mouse. Drag to move around, and double-click to jump between the full photo and full size."],
+      ["Can I type an exact zoom level?", "Yes. Click the percent box in the toolbar, type the level you want, like 250, and press Enter. The view zooms to that percent around the middle of the photo. The + and − buttons beside the box step the zoom in and out."],
       ["Which photo formats work?", "Anything your browser can open, including JPG, PNG, WebP, and GIF. iPhone HEIC photos go through HEIC to JPG first, since browsers cannot open HEIC on their own."],
     ],
-    updated: "November 29, 2026",
+    updated: "December 8, 2026",
   },
   {
     key: "split-pdf",
