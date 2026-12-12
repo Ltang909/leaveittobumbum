@@ -44,9 +44,9 @@ jobs:
           port: 65002
           timeout: 120s
           source: "site.tar.gz"
-          # Hostinger's migrated server accepts the account's absolute home
-          # path but rejects a tilde in the SCP destination.
-          target: "/home/${{ secrets.SSH_USERNAME }}/"
+          # The migrated Hostinger account does not accept uploads at its home
+          # root. Put the archive in the writable site document root instead.
+          target: "/home/${{ secrets.SSH_USERNAME }}/domains/leaveittobumbum.com/public_html/"
 
       - name: Extract into the website document root
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -64,8 +64,8 @@ jobs:
               ls "$HOME/domains" || true
               exit 1
             fi
-            tar -xzf "$HOME/site.tar.gz" -C "$DOCROOT"
-            rm -f "$HOME/site.tar.gz"
+            tar -xzf "$DOCROOT/site.tar.gz" -C "$DOCROOT"
+            rm -f "$DOCROOT/site.tar.gz"
             # Safety net: the web server needs 755 on dirs and 644 on files.
             find "$DOCROOT" -type d -exec chmod 755 {} +
             find "$DOCROOT" -type f -exec chmod 644 {} +
