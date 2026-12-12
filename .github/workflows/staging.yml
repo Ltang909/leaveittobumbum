@@ -42,9 +42,10 @@ jobs:
           SSHPASS: ${{ secrets.SSH_PASSWORD }}
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq lftp
-          lftp -u "$SSH_DEPLOY_USER,$SSHPASS" -p 65002 "sftp://$SSH_DEPLOY_HOST" <<'SFTP'
+          sudo apt-get install -y -qq lftp sshpass
+          lftp -u "$SSH_DEPLOY_USER" "sftp://$SSH_DEPLOY_HOST" <<'SFTP'
           set sftp:auto-confirm yes
+          set sftp:connect-program "sshpass -e ssh -a -x -p 65002"
           set net:timeout 120
           set net:max-retries 2
           mirror --reverse --parallel=4 --verbose=1 deploy-pkg domains/leaveittobumbum.com/public_html/staging
