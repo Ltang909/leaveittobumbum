@@ -44,7 +44,8 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
           source: "site.tar.gz"
-          target: "~/"
+          # Keep staging on the same post-migration SCP path as production.
+          target: "/home/${{ secrets.SSH_USERNAME }}/"
 
       - name: Extract into the staging document root
         if: github.event_name != 'pull_request'

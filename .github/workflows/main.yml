@@ -43,7 +43,9 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
           source: "site.tar.gz"
-          target: "~/"
+          # Hostinger's migrated server accepts the account's absolute home
+          # path but rejects a tilde in the SCP destination.
+          target: "/home/${{ secrets.SSH_USERNAME }}/"
 
       - name: Extract into the website document root
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
