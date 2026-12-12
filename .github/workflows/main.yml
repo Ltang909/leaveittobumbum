@@ -42,6 +42,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
+          timeout: 120s
           source: "site.tar.gz"
           # Hostinger's migrated server accepts the account's absolute home
           # path but rejects a tilde in the SCP destination.
@@ -55,6 +56,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
+          timeout: 120s
           script: |
             DOCROOT="$HOME/domains/leaveittobumbum.com/public_html"
             if [ ! -d "$DOCROOT" ]; then

@@ -43,6 +43,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
+          timeout: 120s
           source: "site.tar.gz"
           # Keep staging on the same post-migration SCP path as production.
           target: "/home/${{ secrets.SSH_USERNAME }}/"
@@ -55,6 +56,7 @@ jobs:
           username: ${{ secrets.SSH_USERNAME }}
           password: ${{ secrets.SSH_PASSWORD }}
           port: 65002
+          timeout: 120s
           script: |
             DOCROOT="$HOME/domains/leaveittobumbum.com/public_html/staging"
             if [ ! -d "$DOCROOT" ]; then
