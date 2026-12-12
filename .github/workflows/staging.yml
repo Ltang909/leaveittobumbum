@@ -31,11 +31,10 @@ jobs:
           # Keep staging out of search engines (it is also reachable under the
           # main domain's /staging path, so block indexing on both hostnames).
           printf 'User-agent: *\nDisallow: /\n' > deploy-pkg/robots.txt
-          tar -czf site.tar.gz -C deploy-pkg .
           echo "Deploy package contents:"
-          tar -tzf site.tar.gz | head -40
+          find deploy-pkg -maxdepth 2 -type f | head -40
 
-      - name: Copy archive to server over SSH
+      - name: Upload deploy package over SFTP
         if: github.event_name != 'pull_request'
         env:
           SSH_DEPLOY_HOST: ${{ secrets.SSH_HOST }}
@@ -43,41 +42,14 @@ jobs:
           SSHPASS: ${{ secrets.SSH_PASSWORD }}
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq sshpass
-          DOCROOT="/home/$SSH_DEPLOY_USER/domains/leaveittobumbum.com/public_html/staging"
-          sshpass -e scp -O -P 65002 \
-            -o StrictHostKeyChecking=no \
-            -o ConnectTimeout=120 \
-            -o ServerAliveInterval=15 \
-            site.tar.gz "$SSH_DEPLOY_USER@$SSH_DEPLOY_HOST:$DOCROOT/site.tar.gz"
-
-      - name: Extract into the staging document root
-        if: github.event_name != 'pull_request'
-        uses: appleboy/ssh-action@v1.2.0
-        with:
-          host: ${{ secrets.SSH_HOST }}
-          username: ${{ secrets.SSH_USERNAME }}
-          password: ${{ secrets.SSH_PASSWORD }}
-          port: 65002
-          timeout: 120s
-          script: |
-            DOCROOT="$HOME/domains/leaveittobumbum.com/public_html/staging"
-            if [ ! -d "$DOCROOT" ]; then
-              echo "ERROR: staging document root not found: $DOCROOT"
-              ls "$HOME/domains" || true
-              exit 1
-            fi
-            tar -xzf "$DOCROOT/site.tar.gz" -C "$DOCROOT"
-            rm -f "$DOCROOT/site.tar.gz"
-            # Safety net: the web server needs 755 on dirs and 644 on files.
-            find "$DOCROOT" -type d -exec chmod 755 {} +
-            find "$DOCROOT" -type f -exec chmod 644 {} +
-            echo "Document root after deploy:"
-            ls "$DOCROOT"
-            echo "Key paths:"
-            for p in index.html checkout/index.php account/index.php api/usage.php app.css; do
-              if [ -e "$DOCROOT/$p" ]; then echo "OK: $p"; else echo "MISSING: $p"; fi
-            done
+          sudo apt-get install -y -qq lftp
+          lftp -u "$SSH_DEPLOY_USER,$SSHPASS" -p 65002 "sftp://$SSH_DEPLOY_HOST" <<'SFTP'
+          set sftp:auto-confirm yes
+          set net:timeout 120
+          set net:max-retries 2
+          mirror --reverse --parallel=4 --verbose=1 deploy-pkg domains/leaveittobumbum.com/public_html/staging
+          bye
+          SFTP
 
       # IndexNow: submit the staging URL set right after the new files are
       # live, so the staging wiring is proven before it ships to production.
