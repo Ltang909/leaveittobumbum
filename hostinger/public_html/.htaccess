@@ -10,5 +10,10 @@ RewriteRule ^(.*)$ https://leaveittobumbum.com/$1 [R=301,L]
 # so the same rule works on staging.
 RewriteRule ^blog/rocket-money-alternatives/?$ /blog/rocket-money-alternatives-2026/ [R=301,L]
 
+# Google discovered this old non-trailing-slash URL before the tool shipped.
+# Send it to the canonical tool URL explicitly instead of relying on LiteSpeed's
+# directory handling, which previously produced a redirect error.
+RewriteRule ^tools/day-log$ /tools/day-log/ [R=301,L]
+
 # Serve the app's 404 page for missing URLs instead of the host default.
 ErrorDocument 404 /404.html

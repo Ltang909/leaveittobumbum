@@ -13,6 +13,27 @@ const VIEW_KEY = "bum-tools-view";
 const PAGE_SIZE = 16;
 type View = "cards" | "list";
 
+// Format-specific routes intentionally stay out of the main card registry so
+// the toolbox does not become a wall of nearly identical converter cards.
+// Keep them crawlable and useful through the compact directory below.
+const FILE_SHORTCUTS = [
+  ["HEIC to PNG", "/tools/heic-to-png/"],
+  ["HEIC to PDF", "/tools/heic-to-pdf/"],
+  ["PNG to JPG", "/tools/png-to-jpg/"],
+  ["WebP to PNG", "/tools/webp-to-png/"],
+  ["WebP to JPG", "/tools/webp-to-jpg/"],
+  ["PNG to WebP", "/tools/png-to-webp/"],
+  ["JPG to WebP", "/tools/jpg-to-webp/"],
+  ["JPG to PNG", "/tools/jpg-to-png/"],
+  ["PDF to JPG", "/tools/pdf-to-jpg/"],
+  ["PDF to PNG", "/tools/pdf-to-png/"],
+  ["PNG Converter", "/tools/png-converter/"],
+  ["JPG Converter", "/tools/jpg-converter/"],
+  ["WebP Converter", "/tools/webp-converter/"],
+  ["HEIC Converter", "/tools/heic-converter/"],
+  ["PDF Converter", "/tools/pdf-converter/"],
+] as const;
+
 export default function ToolsView() {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
@@ -42,6 +63,15 @@ export default function ToolsView() {
 
   const categories = useMemo(
     () => ["All", ...Array.from(new Set(tools.map((tool) => tool.tag)))],
+    []
+  );
+
+  const toolGroups = useMemo(
+    () =>
+      Array.from(new Set(tools.map((tool) => tool.tag))).map((tag) => ({
+        tag,
+        tools: tools.filter((tool) => tool.tag === tag),
+      })),
     []
   );
 
@@ -173,6 +203,38 @@ export default function ToolsView() {
           </span>
           <span>Request a tool <Arrow /></span>
         </button>
+
+        <section className="all-tools" aria-labelledby="all-tools-heading">
+          <div className="all-tools-head">
+            <p className="kicker">The full shelf</p>
+            <h2 id="all-tools-heading">Browse every tool.</h2>
+            <p>Prefer a plain list? Pick a category and jump straight to the tool you need.</p>
+          </div>
+          <div className="all-tools-groups">
+            {toolGroups.map((group) => (
+              <section className="all-tools-group" key={group.tag} aria-labelledby={`tools-${group.tag.toLowerCase()}`}>
+                <h3 id={`tools-${group.tag.toLowerCase()}`}>{group.tag}</h3>
+                <ul>
+                  {group.tools.map((tool) => (
+                    <li key={tool.key}>
+                      <a href={tool.url}>{tool.name} <Arrow /></a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+            <section className="all-tools-group" aria-labelledby="tools-file-shortcuts">
+              <h3 id="tools-file-shortcuts">File shortcuts</h3>
+              <ul>
+                {FILE_SHORTCUTS.map(([name, url]) => (
+                  <li key={url}>
+                    <a href={url}>{name} <Arrow /></a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          </div>
+        </section>
       </div>
 
       <SiteFooter />
