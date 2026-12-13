@@ -97,6 +97,12 @@
 .rec-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 14px}
 .rec-controls p{margin:0}
 .rec-controls .rec-status{flex:1 1 220px}
+.device-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;flex:1 1 100%}
+.device-row.hidden{display:none}
+.device-field{display:inline-flex;align-items:center;gap:8px;flex:1 1 260px;min-width:0}
+.device-field label{display:inline;margin:0;font-size:14px;white-space:nowrap}
+.device-field select{flex:1;min-width:0;appearance:none;-webkit-appearance:none;font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23142015' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 14px center;border:2px solid var(--line);border-radius:999px;padding:10px 36px 10px 16px;cursor:pointer;text-overflow:ellipsis}
+.device-field select:focus{outline:none;box-shadow:3px 3px 0 var(--line);background-color:var(--cream)}
 #previewVideo,#playbackVideo{max-height:72vh;object-fit:contain;background:#000}
 </style>
 <?php require dirname(__DIR__, 2) . '/includes/analytics.php'; ?>
@@ -125,12 +131,12 @@
 <p>
 <label style="display:inline-flex;align-items:center;gap:10px;cursor:pointer"><input type="checkbox" id="mirrorToggle" checked style="width:auto;margin:0"> Mirror my preview</label>
 </p>
-<p id="devicePickers" class="hidden">
-<label for="cameraSelect">Camera</label>
-<select id="cameraSelect"></select>
-<label for="micSelect">Microphone</label>
-<select id="micSelect"></select>
-</p>
+<div id="devicePickers" class="device-row hidden">
+<span class="device-field"><label for="cameraSelect">Camera</label>
+<select id="cameraSelect"></select></span>
+<span class="device-field"><label for="micSelect">Microphone</label>
+<select id="micSelect"></select></span>
+</div>
 </div>
 <video id="previewVideo" autoplay muted playsinline class="mirrored" style="width:100%;border-radius:12px;background:#000"></video>
 <p id="liveError" class="error"></p>
