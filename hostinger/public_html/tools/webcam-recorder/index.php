@@ -94,6 +94,10 @@
 @media (max-width:860px){main.shell{display:flex;flex-direction:column}main.shell>p.lede.bb-desc{order:40}main.shell>section#faq{order:50}main.shell>section[aria-label="More tiny tools"]{order:60}main.shell>section[aria-label="Guide"]{order:70}}
 #previewVideo.mirrored{transform:scaleX(-1)}
 .rec-dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#c0392b;margin-right:8px;vertical-align:baseline}
+.rec-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 14px}
+.rec-controls p{margin:0}
+.rec-controls .rec-status{flex:1 1 220px}
+#previewVideo,#playbackVideo{max-height:72vh;object-fit:contain;background:#000}
 </style>
 <?php require dirname(__DIR__, 2) . '/includes/analytics.php'; ?>
 </head>
@@ -111,8 +115,13 @@
 <p id="setupError" class="error"></p>
 </div>
 <div id="liveView" class="hidden">
-<video id="previewVideo" autoplay muted playsinline class="mirrored" style="width:100%;border-radius:12px;background:#000"></video>
-<p id="recStatus" class="lede" aria-live="polite">Preview only. Nothing is recording yet.</p>
+<div class="rec-controls">
+<p>
+<button id="recordBtn">Record</button>
+<button id="pauseBtn" class="secondary hidden">Pause</button>
+<button id="stopBtn" class="secondary hidden">Stop</button>
+</p>
+<p id="recStatus" class="lede rec-status" aria-live="polite">Preview only. Nothing is recording yet.</p>
 <p>
 <label style="display:inline-flex;align-items:center;gap:10px;cursor:pointer"><input type="checkbox" id="mirrorToggle" checked style="width:auto;margin:0"> Mirror my preview</label>
 </p>
@@ -122,17 +131,16 @@
 <label for="micSelect">Microphone</label>
 <select id="micSelect"></select>
 </p>
-<p>
-<button id="recordBtn">Record</button>
-<button id="pauseBtn" class="secondary hidden">Pause</button>
-<button id="stopBtn" class="secondary hidden">Stop</button>
-</p>
+</div>
+<video id="previewVideo" autoplay muted playsinline class="mirrored" style="width:100%;border-radius:12px;background:#000"></video>
 <p id="liveError" class="error"></p>
 </div>
 <div id="doneView" class="hidden">
-<h2>Your recording is ready</h2>
-<video id="playbackVideo" controls playsinline style="width:100%;border-radius:12px"></video>
+<div class="rec-controls">
+<h2 style="margin:0;flex:1 1 220px">Your recording is ready</h2>
 <p><a id="downloadBtn" class="button" href="#" download>Download recording</a> <button id="againBtn" class="secondary">Record again</button></p>
+</div>
+<video id="playbackVideo" controls playsinline style="width:100%;border-radius:12px"></video>
 <p style="font-size:14px;opacity:.75">This file only exists in this tab. Download it before you close the page, or it is gone.</p>
 </div>
 </section>
