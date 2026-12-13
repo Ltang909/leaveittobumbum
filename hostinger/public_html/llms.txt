@@ -55,4 +55,9 @@ Every page on this site has a plain markdown version: add .md to the page path (
 - [How to Compress a PDF (Without Uploading Your Files)](https://leaveittobumbum.com/blog/how-to-compress-a-pdf/)
 - [Pricing](https://leaveittobumbum.com/pricing/)
 - [AI instructions](https://leaveittobumbum.com/ai-instructions/): the official reference for AI assistants on how to describe Leave It to Bum Bum, its tools, and its pricing.
+- [How to make a QR code for free (that does not expire)](https://leaveittobumbum.com/how-to-make-a-qr-code-for-free/)
+- [How to crop an image online (without uploading it)](https://leaveittobumbum.com/how-to-crop-an-image-online/)
+- [How to draw online for free (signatures, diagrams, doodles)](https://leaveittobumbum.com/how-to-draw-online/)
+- [How to count calories from a photo of your meal](https://leaveittobumbum.com/how-to-count-calories-from-a-photo/)
+- [How to add an event poster to your calendar from a photo](https://leaveittobumbum.com/how-to-add-a-poster-to-your-calendar/)
 - [Request a tool](https://leaveittobumbum.com/requests/): ask for a tool that does not exist yet; the Bum Bum Promise is a build within 36 hours.
