@@ -52,6 +52,38 @@ export const TOOL_DOCS: ToolDoc[] = [
     updated: "November 17, 2026",
   },
   {
+    key: "webcam-recorder",
+    name: "Webcam Recorder Online",
+    href: "/tools/webcam-recorder/",
+    icon: "/bum/icons/webcam-recorder.png",
+    summary:
+      "Webcam Recorder Online records you with your webcam right in your browser. Check the preview, record, pause if you need a breath, play the take back, and download the file.",
+    steps: [
+      "Open Webcam Recorder Online and press Turn on camera.",
+      "Allow camera and microphone access when your browser asks.",
+      "Check the preview. Pick a different camera or microphone if you have more than one.",
+      "Press Record, and Pause whenever you need a moment.",
+      "Press Stop, play it back, and download your recording.",
+    ],
+    goodToKnow: [
+      "Free, with no limits, and no account needed.",
+      "Your recording is made on your device, so long recordings are limited by your computer, not by us.",
+      "The file only exists in the tab until you download it. Download before you close the page.",
+    ],
+    data: "Nothing uploads anywhere. Your recording stays in your browser, and Bum Bum keeps no copy.",
+    tips: [
+      "Face a window or a lamp so the light lands on you, and raise the camera to eye level.",
+      "A five second test recording first saves you from discovering a muted microphone after the real take.",
+    ],
+    faq: [
+      ["Do I need an account?", "No. Record as a guest, free with no limits."],
+      ["Where does my recording go?", "Nowhere. It stays in your browser. Download it to keep it."],
+      ["What format does my recording download as?", "MP4 wherever your browser can record it, which covers most people. A few browsers record WebM instead, so the format follows your browser."],
+      ["Why is my camera blocked?", "Your browser needs permission first. Click the camera icon in the address bar, allow camera and microphone for this site, then reload the page."],
+    ],
+    updated: "December 13, 2026",
+  },
+  {
     key: "notes",
     name: "Voice Notes to Text",
     href: "/tools/notes/",

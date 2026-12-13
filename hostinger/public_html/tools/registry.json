@@ -13,6 +13,18 @@
       "mascot": "/bum/cat-sunglasses.png"
     },
     {
+      "cardTitle": ["Webcam", "Recorder"],
+      "cta": "Record yourself",
+      "description": "Record yourself with your webcam right in your browser. Download the clip and keep it.",
+      "icon": "◎",
+      "iconImg": "/bum/icons/webcam-recorder.png",
+      "key": "webcam-recorder",
+      "name": "Webcam Recorder Online",
+      "tag": "Video",
+      "url": "/tools/webcam-recorder/",
+      "mascot": "/bum/cat-sunglasses.png"
+    },
+    {
       "cardTitle": ["Voice Notes", "to Text"],
       "cta": "Record a note",
       "description": "Talk it out and get a live transcript you can copy or download.",

@@ -19,6 +19,7 @@ Every page on this site has a plain markdown version: add .md to the page path (
 ## Tools
 
 - [Screen Recorder](https://leaveittobumbum.com/tools/clips/): Record your screen right in your browser. Download the clip, keep it forever.
+- [Webcam Recorder Online](https://leaveittobumbum.com/tools/webcam-recorder/): Record yourself with your webcam right in your browser. Preview, pause, play it back, download. Nothing uploads.
 - [Voice Notes to Text](https://leaveittobumbum.com/tools/notes/): Talk it out and get a live transcript you can copy or download.
 - [Subscription Tracker](https://leaveittobumbum.com/tools/cutline/): Every subscription you forgot about, in one place. Renewals show up in the Monday note, your weekly email roundup.
 - [Client Follow-Up Tracker](https://leaveittobumbum.com/tools/purrsuit/): A tiny CRM that tells you who to follow up with today and what to say.
