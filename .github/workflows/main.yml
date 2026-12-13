@@ -30,26 +30,47 @@ jobs:
           # PHP backend (api/, account/, checkout/, tools/, app.css, ...)
           # lives in hostinger/public_html/ in the repo.
           cp -a hostinger/public_html/. deploy-pkg/
+          tar -czf site.tar.gz -C deploy-pkg .
           echo "Deploy package contents:"
-          find deploy-pkg -maxdepth 2 -type f | head -40
+          tar -tzf site.tar.gz | head -40
 
-      - name: Upload deploy package over SFTP
+      - name: Copy archive to server over SSH
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        env:
-          SSH_DEPLOY_HOST: ${{ secrets.SSH_HOST }}
-          SSH_DEPLOY_USER: ${{ secrets.SSH_USERNAME }}
-          SSHPASS: ${{ secrets.SSH_PASSWORD }}
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq lftp sshpass
-          lftp -u "$SSH_DEPLOY_USER" "sftp://$SSH_DEPLOY_HOST" <<'SFTP'
-          set sftp:auto-confirm yes
-          set sftp:connect-program "sshpass -e ssh -a -x -p 65002"
-          set net:timeout 120
-          set net:max-retries 2
-          mirror --reverse --parallel=4 --verbose=1 deploy-pkg domains/leaveittobumbum.com/public_html
-          bye
-          SFTP
+        uses: appleboy/scp-action@v1.0.0
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USERNAME }}
+          password: ${{ secrets.SSH_PASSWORD }}
+          port: 65002
+          source: "site.tar.gz"
+          target: "~/"
+
+      - name: Extract into the website document root
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USERNAME }}
+          password: ${{ secrets.SSH_PASSWORD }}
+          port: 65002
+          script: |
+            DOCROOT="$HOME/domains/leaveittobumbum.com/public_html"
+            if [ ! -d "$DOCROOT" ]; then
+              echo "ERROR: document root not found: $DOCROOT"
+              ls "$HOME/domains" || true
+              exit 1
+            fi
+            tar -xzf "$HOME/site.tar.gz" -C "$DOCROOT"
+            rm -f "$HOME/site.tar.gz"
+            # Safety net: the web server needs 755 on dirs and 644 on files.
+            find "$DOCROOT" -type d -exec chmod 755 {} +
+            find "$DOCROOT" -type f -exec chmod 644 {} +
+            echo "Document root after deploy:"
+            ls "$DOCROOT"
+            echo "Key paths:"
+            for p in index.html checkout/index.php account/index.php api/usage.php app.css; do
+              if [ -e "$DOCROOT/$p" ]; then echo "OK: $p"; else echo "MISSING: $p"; fi
+            done
 
       # IndexNow: tell Bing et al. the sitemap URLs changed, right after the
       # new files are live. The deploy is already done at this point, so a
