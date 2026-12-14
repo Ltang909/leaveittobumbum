@@ -4,13 +4,14 @@ import { join } from 'node:path';
 export const FIXTURES = join(__dirname, 'fixtures');
 export const fixture = (name: string) => join(FIXTURES, name);
 
-/** The 39 live tools, mirroring hostinger/public_html/tools/registry.json.
+/** The 40 live tools, mirroring hostinger/public_html/tools/registry.json.
  *  `primary` is each page's primary control (real id from the page source).
  *  Day Log is accounts-only: for a guest its primary control is the
  *  sign-in CTA, which is all a signed-out visitor ever sees. */
 export type ToolDef = { key: string; name: string; url: string; primary: string };
 export const TOOLS: ToolDef[] = [
   { key: 'clips', name: 'Screen Recorder', url: '/tools/clips/', primary: '#startBtn' },
+  { key: 'webcam-recorder', name: 'Webcam Recorder Online', url: '/tools/webcam-recorder/', primary: '#enableBtn' },
   { key: 'notes', name: 'Voice Notes to Text', url: '/tools/notes/', primary: '#notesRec' },
   { key: 'cutline', name: 'Subscription Tracker', url: '/tools/cutline/', primary: '#add-form' },
   { key: 'purrsuit', name: 'Client Follow-Up Tracker', url: '/tools/purrsuit/', primary: '#addForm' },
