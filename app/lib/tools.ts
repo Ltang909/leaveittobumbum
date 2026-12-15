@@ -11,6 +11,7 @@ export type Tool = {
   url: string;
   cta: string;
   mascot?: string;
+  popular?: boolean;
 };
 
 const data = registry as { tools: Tool[] };
