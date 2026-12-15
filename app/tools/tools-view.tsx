@@ -174,7 +174,7 @@ export default function ToolsView() {
             <a className={`tool-card card-${(((page - 1) * PAGE_SIZE + index) % 8) + 1}`} key={tool.key} href={tool.url}>
               <div className="tool-top">
                 <span className="tool-icon">{tool.icon}</span>
-                <span className="tool-tag">{tool.tag}</span>
+                <span className="tool-tag">{tool.tag}</span>{tool.popular && <span className="tool-badge">Popular</span>}
               </div>
               <h3>{tool.cardTitle ? <>{tool.cardTitle[0]}<br />{tool.cardTitle[1]}</> : tool.name}</h3>
               <p>{tool.description}</p>
