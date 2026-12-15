@@ -220,7 +220,7 @@ export default function MoxieAlternatives() {
           <p><strong>Verdict:</strong> Use it alongside an existing workflow rather than treating it as a one-to-one Moxie replacement.</p>
           <h2>Should you switch from Moxie?</h2>
           <p>Before moving, ask which problem is actually unsolved. If Moxie Starter gives you CRM, signed agreements, scheduling and invoices for <strong>$10/month on annual billing</strong>, switching to a $29 or $44 equivalent plan only makes sense if that plan improves a business-critical workflow. On the other hand, if you serve a few clients per month, Indy's free plan might eliminate a bill entirely. And if you only need reminders, a small standalone tool may be enough.</p>
-          <p>Read next: <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a> · <a href="/blog/indy-vs-bonsai-2026/">Indy vs Bonsai</a> · <a href="/tools/invoice-chaser/">Invoice Chaser</a>.</p>
+          <p>Read next: <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a> · <a href="/blog/indy-vs-bonsai-2026/">Indy vs Bonsai</a> · <a href="/tools/invoice-chaser/">Invoice Chaser</a> · <a href="/blog/indy-alternatives-2026/">Indy alternatives</a>.</p>
           <h2>Frequently asked questions</h2>
           <h3>Is Moxie free?</h3>
           <p>Moxie currently advertises a <strong>14-day free trial</strong>, not a permanent free plan. Starter is <strong>$10/month on annual billing</strong> or <strong>$12 when paying monthly</strong>.</p>
