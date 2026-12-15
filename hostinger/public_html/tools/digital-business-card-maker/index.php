@@ -608,6 +608,7 @@ $("customColor").addEventListener("input",function(){
   document.querySelectorAll(".swatch").forEach(function(s){s.classList.remove("on");});
   state.color=this.value;render();persist();
 });
+function track(event,data){if(typeof bbTrack==="function")bbTrack(event,Object.assign({tool:"digital-business-card-maker"},data||{}));}
 function dropStrip(){if(window.BBDropStrip)window.BBDropStrip.show('digital-business-card-maker');}
 function needName(){
   if(val("fName"))return false;
@@ -619,7 +620,7 @@ $("pngBtn").addEventListener("click",async function(){
   await ensureFonts();
   exportCanvas().toBlob(function(blob){
     if(!blob){setStatus("The PNG could not be built in this browser.",true);return;}
-    saveBlob(blob,"digital-business-card.png");
+    saveBlob(blob,"digital-business-card.png");track("card_downloaded",{format:"png"});
     setStatus("Your PNG is downloading: 1080 by 1920 pixels, ready to send or post.");
     dropStrip();
   },"image/png");
@@ -629,7 +630,7 @@ $("jpgBtn").addEventListener("click",async function(){
   await ensureFonts();
   exportCanvas().toBlob(function(blob){
     if(!blob){setStatus("The JPG could not be built in this browser.",true);return;}
-    saveBlob(blob,"digital-business-card.jpg");
+    saveBlob(blob,"digital-business-card.jpg");track("card_downloaded",{format:"jpg"});
     setStatus("Your JPG is downloading: 1080 by 1920 pixels, an easy size to text or email.");
     dropStrip();
   },"image/jpeg",0.92);
@@ -644,7 +645,7 @@ $("pdfBtn").addEventListener("click",async function(){
     var page=doc.addPage([288,512]);
     page.drawImage(img,{x:0,y:0,width:288,height:512});
     var bytes=await doc.save();
-    saveBlob(new Blob([bytes],{type:"application/pdf"}),"digital-business-card.pdf");
+    saveBlob(new Blob([bytes],{type:"application/pdf"}),"digital-business-card.pdf");track("card_downloaded",{format:"pdf"});
     setStatus("Your PDF is downloading: one page in the tall phone shape, QR code included.");
     dropStrip();
   }catch(e){setStatus("The PDF could not be built in this browser. The PNG and JPG downloads still work.",true);}
@@ -653,7 +654,7 @@ $("pdfBtn").addEventListener("click",async function(){
 $("vcfBtn").addEventListener("click",function(){
   if(needName())return;
   var slug=val("fName").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||"contact";
-  saveBlob(new Blob([vcard()],{type:"text/vcard;charset=utf-8"}),slug+"-contact.vcf");
+  saveBlob(new Blob([vcard()],{type:"text/vcard;charset=utf-8"}),slug+"-contact.vcf");track("card_downloaded",{format:"vcf"});
   setStatus("Your contact file is downloading. Send it by text or email and one tap adds you to their contacts.");
   dropStrip();
 });
@@ -693,7 +694,7 @@ $("shareBtn").addEventListener("click",async function(){
   if(file&&navigator.canShare&&navigator.canShare({files:[file]})){
     try{
       await navigator.share({files:[file],title:head+" \u2014 digital business card",text:head+"\n\n"+SHARE_CREDIT+"\n"+SHARE_URL});
-      setStatus("Shared. Your card is on its way.");
+      track("card_shared",{method:"native"});setStatus("Shared. Your card is on its way.");
       dropStrip();
       return;
     }catch(e){
@@ -705,7 +706,7 @@ $("shareBtn").addEventListener("click",async function(){
 $("shareEmail").addEventListener("click",function(){
   closeShareMenu();
   if(!shareBlob)return;
-  saveBlob(shareBlob,"digital-business-card.png");
+  saveBlob(shareBlob,"digital-business-card.png");track("card_shared",{method:"email"});
   var subject=encodeURIComponent(shareHead()+" \u2014 digital business card");
   var body=encodeURIComponent("Here is my digital business card.\n\nYour card image just downloaded as digital-business-card.png. Attach it to this email before sending.\n\n"+SHARE_CREDIT+"\n"+SHARE_URL);
   setStatus("Your card image is downloading. Your email app opens next; attach the image before sending.");
@@ -716,7 +717,7 @@ $("shareCopy").addEventListener("click",async function(){
   if(!shareBlob)return;
   try{
     await navigator.clipboard.write([new ClipboardItem({"image/png":shareBlob})]);
-    setStatus("Card image copied. Paste it into a message, an email, or a doc.");
+    track("card_shared",{method:"copy"});setStatus("Card image copied. Paste it into a message, an email, or a doc.");
     var b=$("shareBtn"),old=b.textContent;
     b.textContent="Copied";
     setTimeout(function(){b.textContent=old;},1600);
@@ -727,6 +728,7 @@ $("shareCopy").addEventListener("click",async function(){
 });
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(render);
 ensureFonts().then(render);
+track("tool_opened");
 syncExports();
 render();
 })();

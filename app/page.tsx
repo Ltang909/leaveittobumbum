@@ -117,8 +117,9 @@ function HeroPortrait({ party }: { party: boolean }) {
   );
 }
 
-// Homepage order: money jobs first, then the magical ones.
-const HOME_TOOL_ORDER = ["invoice-chaser", "receipt-reader", "purrsuit", "cutline", "clips", "notes", "sop-ify", "audiogram"];
+// Homepage order: Digital Business Card Maker leads (repeat direct visits
+// in PostHog, Dec 2026), then money jobs, then the magical ones.
+const HOME_TOOL_ORDER = ["digital-business-card-maker", "invoice-chaser", "receipt-reader", "purrsuit", "cutline", "clips", "notes", "sop-ify"];
 const homeTools: Tool[] = [];
 for (const key of HOME_TOOL_ORDER) {
   const tool = tools.find((t) => t.key === key);
