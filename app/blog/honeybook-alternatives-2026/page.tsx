@@ -139,6 +139,7 @@ export default function HoneyBookAlternatives() {
           <p>A standalone reminder tool. Suites gate automated follow-ups behind higher tiers, while a single-purpose invoice chaser does the one job without a clientflow subscription.</p>
           <h3>What should photographers and creative freelancers use instead of HoneyBook?</h3>
           <p>Dubsado and Moxie are the closest full-suite replacements for contracts and portals. If your main pain is unpaid invoices and forgotten follow-ups, a lightweight tool covers that slice for much less.</p>
+        <p>Read next: <a href="/blog/indy-alternatives-2026/">Indy alternatives</a> · <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a>.</p>
         </div>
       </section>
       <SiteFooter />

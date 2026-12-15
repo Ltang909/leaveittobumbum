@@ -222,7 +222,7 @@ export default function BonsaiAlternatives() {
           <p>The hidden cost comparison is often payment processing. Bonsai Payments lists <strong>2.9% + $0.30</strong> for most cards and <strong>1% ACH with a $1 minimum</strong>. In regions where Bonsai Payments is available, using its other integrated processors can also add a <strong>1% platform fee</strong>. International FX fees may apply. (Source: <a href="https://help.hellobonsai.com/en/articles/452273-understanding-online-payment-methods-and-fees-at-bonsai" rel="noopener">Bonsai payment fees, updated September 2026</a>).</p>
           <h2>Which Bonsai alternative should you choose?</h2>
           <p>If you want the closest lower-cost full suite, pick <strong>Moxie</strong>. If you want a free place to start, pick <strong>Indy</strong>. If you mainly need invoices and bookkeeping, choose <strong>Wave</strong>. If your client experience relies on bookings and automation, compare <strong>HoneyBook</strong> and <strong>Dubsado</strong>. If the rest of your process works and only invoice chasing is painful, try <strong>Bum Bum's Invoice Chaser</strong>.</p>
-          <p>Read next: <a href="/blog/moxie-alternatives-2026/">Moxie alternatives</a> · <a href="/blog/indy-vs-bonsai-2026/">Indy vs Bonsai</a>.</p>
+          <p>Read next: <a href="/blog/moxie-alternatives-2026/">Moxie alternatives</a> · <a href="/blog/indy-vs-bonsai-2026/">Indy vs Bonsai</a> · <a href="/blog/indy-alternatives-2026/">Indy alternatives</a>.</p>
           <h2>Frequently asked questions</h2>
           <h3>Does Bonsai have a free plan?</h3>
           <p>No permanent free plan is currently advertised. Bonsai offers a <strong>7-day free trial</strong> before choosing a paid subscription.</p>

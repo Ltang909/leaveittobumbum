@@ -139,6 +139,7 @@ export default function DubsadoAlternatives() {
           <p>Starter is $35 per month ($335 per year) with invoicing, forms, and contracts but no automated workflows, scheduling, or QuickBooks connection. Premier is $55 per month ($525 per year) and is the only tier with Flows. Extra brands and users cost more.</p>
           <h3>What is the best Dubsado alternative for photographers?</h3>
           <p>HoneyBook and Moxie are the closest full-suite replacements used by photographers. If your Dubsado use is mostly follow-ups and invoice chasing, a lightweight tracker covers that work without the rebuild.</p>
+        <p>Read next: <a href="/blog/indy-alternatives-2026/">Indy alternatives</a> · <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a>.</p>
         </div>
       </section>
       <SiteFooter />

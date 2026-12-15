@@ -4,8 +4,8 @@ import { SiteHeader, SiteFooter } from "../../components/chrome";
 export const metadata: Metadata = {
   alternates: { canonical: "/blog/indy-alternatives-2026/" },
   openGraph: { url: "/blog/indy-alternatives-2026/" },
-  title: "5 Best Indy Alternatives in 2026 for Freelancers | Leave It to Bum Bum",
-  description: "Looking for an Indy alternative after the price increases? Compare five options for proposals, invoicing, and follow-ups, including simpler tools that do one job well.",
+  title: "5 Best Indy Alternatives in 2026, Including Free Options | Leave It to Bum Bum",
+  description: "Indy raised prices again. Compare 5 Indy alternatives for freelancers in 2026, including free options for proposals, invoicing, and client follow-ups.",
 };
 
 const SLUG = "indy-alternatives-2026";

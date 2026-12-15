@@ -139,6 +139,7 @@ export default function WaveAlternatives() {
           <p>For full accounting, Zoho Books has a free tier for very small businesses. For invoicing follow-up specifically, a standalone chaser on a free tier covers the reminders Wave now charges for.</p>
           <h3>Wave or FreshBooks for a freelancer?</h3>
           <p>FreshBooks is more polished for invoicing-first freelancers, but its Lite plan caps you at 5 billable clients and automated late-payment reminders are a Premium-tier feature. Wave is cheaper to start; FreshBooks is nicer to use if the client cap does not bite.</p>
+        <p>Read next: <a href="/blog/indy-alternatives-2026/">Indy alternatives</a> · <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a>.</p>
         </div>
       </section>
       <SiteFooter />
