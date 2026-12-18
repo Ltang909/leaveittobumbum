@@ -14,7 +14,7 @@ const postingLd = {
   "headline": "14 Best Free CRM Software for Small Businesses in 2026 (Real Free Plans)",
   "description": "Compare 14 free CRM tools for small businesses by user limits, contact caps, features and upgrade traps. Includes HubSpot, Zoho, Salesforce, Attio and LeaveItToBumBum.",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-16",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -161,7 +161,7 @@ export default function BestFreeCrmSmallBusiness() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>14 Best Free CRM Software for Small Businesses in 2026</h1>
-        <p className="lede">Updated November 16, 2026 · 14 products compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 14 products compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">

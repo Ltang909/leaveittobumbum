@@ -18,7 +18,7 @@ const postingLd = {
   "headline": "Indy vs Bonsai (2026): Which Is Better for Freelancers?",
   "description": "Indy vs Bonsai in 2026: compare free plans, annual prices, proposals, contracts, invoicing, payment processing fees, time tracking and tax features.",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-11-10",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -133,7 +133,7 @@ export default function IndyVsBonsai() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>Indy vs Bonsai (2026): Which Is Better for Freelancers?</h1>
-        <p className="lede">Updated November 10, 2026 · Head-to-head comparison · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · Head-to-head comparison · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">

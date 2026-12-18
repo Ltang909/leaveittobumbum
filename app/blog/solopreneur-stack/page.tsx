@@ -14,7 +14,7 @@ const postingLd = {
   "headline": "The Solopreneur Stack: A Working Setup Built on Free Plans",
   "description": "A working one-person business setup built on free plans: tools for getting clients, doing the work, getting paid, and staying organized, with each free plan's real limits stated plainly. Prices checked November 23, 2026.",
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",

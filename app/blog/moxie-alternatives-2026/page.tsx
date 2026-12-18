@@ -18,7 +18,7 @@ const postingLd = {
   "headline": "6 Best Moxie Alternatives in 2026 for Freelancers",
   "description": "Compare Moxie alternatives including Bonsai, Indy, HoneyBook, Dubsado, Bloom and Leave It To Bum Bum. See real pricing, contracts, portals and payment trade-offs.",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-11-10",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -157,7 +157,7 @@ export default function MoxieAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>6 Best Moxie Alternatives in 2026 for Freelancers</h1>
-        <p className="lede">Updated November 10, 2026 · 6 options compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 6 options compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
