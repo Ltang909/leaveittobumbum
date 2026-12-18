@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -58,7 +58,7 @@ const faqLd = {
     { "@type": "Question", "name": "Is Wave still free in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Wave's Starter plan is still free for invoicing and accounting, with payments charged at 2.9% plus $0.60 per transaction. The Pro plan ($19 per month) now holds features that used to be free, including bank auto-import, receipt scanning, and unrestricted automatic payment reminders." } },
     { "@type": "Question", "name": "Why are Wave users looking for alternatives?", "acceptedAnswer": { "@type": "Answer", "text": "Mostly the paywall drift: features users already had for free moved behind the $19 per month Pro plan during 2024 and 2025, and automatic reminders on the free plan only work if you take payments online through Wave." } },
     { "@type": "Question", "name": "Does Leave It to Bum Bum do accounting?", "acceptedAnswer": { "@type": "Answer", "text": "No. Bum Bum is not accounting software and does not replace your books. Its invoice chaser covers the follow-up layer: tracking who owes you and drafting the reminder emails, while your invoicing stays wherever it already lives." } },
-    { "@type": "Question", "name": "What is the best free Wave alternative?", "acceptedAnswer": { "@type": "Answer", "text": "For full accounting, Zoho Books has a free tier for very small businesses. For invoicing follow-up specifically, a standalone chaser on a free tier covers the reminders Wave now charges for." } },
+    { "@type": "Question", "name": "What is the best free Wave alternative?", "acceptedAnswer": { "@type": "Answer", "text": "For full accounting, Zoho Books has a free tier for very small businesses. For invoicing follow-up specifically, a standalone chaser that is free with no limits covers the reminders Wave now charges for." } },
     { "@type": "Question", "name": "Wave or FreshBooks for a freelancer?", "acceptedAnswer": { "@type": "Answer", "text": "FreshBooks is more polished for invoicing-first freelancers, but its Lite plan caps you at 5 billable clients and automated late-payment reminders are a Premium-tier feature. Wave is cheaper to start; FreshBooks is nicer to use if the client cap does not bite." } }
   ]
 };
@@ -74,7 +74,7 @@ export default function WaveAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best Wave Alternatives in 2026 for Freelancers</h1>
-        <p className="lede">Updated November 2, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -116,7 +116,7 @@ export default function WaveAlternatives() {
           <ul>
             <li>Automatic follow-up tracking without an accounting upgrade</li>
             <li>Reminder drafts written for you, in your voice</li>
-            <li>Free to start, one flat plan when you outgrow it</li>
+            <li>Free, with no usage limits and no paid plan to outgrow</li>
             <li>Works alongside whatever invoicing you already use</li>
             <li>No features held hostage to a higher tier</li>
           </ul>
@@ -136,7 +136,7 @@ export default function WaveAlternatives() {
           <h3>Does Leave It to Bum Bum do accounting?</h3>
           <p>No. Bum Bum is not accounting software and does not replace your books. Its invoice chaser covers the follow-up layer: tracking who owes you and drafting the reminder emails, while your invoicing stays wherever it already lives.</p>
           <h3>What is the best free Wave alternative?</h3>
-          <p>For full accounting, Zoho Books has a free tier for very small businesses. For invoicing follow-up specifically, a standalone chaser on a free tier covers the reminders Wave now charges for.</p>
+          <p>For full accounting, Zoho Books has a free tier for very small businesses. For invoicing follow-up specifically, a standalone chaser that is free with no limits covers the reminders Wave now charges for.</p>
           <h3>Wave or FreshBooks for a freelancer?</h3>
           <p>FreshBooks is more polished for invoicing-first freelancers, but its Lite plan caps you at 5 billable clients and automated late-payment reminders are a Premium-tier feature. Wave is cheaper to start; FreshBooks is nicer to use if the client cap does not bite.</p>
         <p>Read next: <a href="/blog/indy-alternatives-2026/">Indy alternatives</a> · <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a>.</p>

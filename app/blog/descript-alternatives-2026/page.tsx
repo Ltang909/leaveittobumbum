@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-10-30",
-  "dateModified": "2026-10-30",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -74,7 +74,7 @@ export default function DescriptAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best Descript Alternatives in 2026 (Free &amp; Simple Options)</h1>
-        <p className="lede">Updated October 30, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">

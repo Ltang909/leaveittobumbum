@@ -6,17 +6,51 @@ export const metadata: Metadata = {
   alternates: { canonical: "/what-to-use-after-remove-bg/" },
   openGraph: { url: "/what-to-use-after-remove-bg/" },
   title: "What to use after remove.bg | Leave It to Bum Bum",
-  description: "remove.bg ends on December 1, 2026 and its background removal moves into Canva. What to check on your account before then, the free pick for most photos, and the right option for product photos, batches, and the API.",
+  description: "remove.bg ended on December 1, 2026 and its background removal moved into Canva. What to check on your account now, the free pick for most photos, and the right option for product photos, batches, and the API.",
+};
+
+const postingLd = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "What to use after remove.bg",
+  "description": "remove.bg ended on December 1, 2026 and its background removal moved into Canva. What to check on your account now, the free pick for most photos, and the right option for product photos, batches, and the API.",
+  "datePublished": "2026-11-21",
+  "dateModified": "2026-12-18",
+  "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LeaveItToBumBum",
+    "url": "https://leaveittobumbum.com/",
+    "logo": { "@type": "ImageObject", "url": "https://leaveittobumbum.com/bum/favicon-cat.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://leaveittobumbum.com/what-to-use-after-remove-bg/" }
+};
+
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "When did remove.bg shut down?", "acceptedAnswer": { "@type": "Answer", "text": "The standalone service ended on December 1, 2026. remove.bg's background removal now lives inside Canva." } },
+    { "@type": "Question", "name": "What happens to my remove.bg subscription and credits?", "acceptedAnswer": { "@type": "Answer", "text": "Canva answers that on its migration help page, split by subscriptions, pay-as-you-go credits, account data, bulk removal, the desktop app, and API users. The details depend on your plan, so check the migration page against your account rather than relying on a summary." } },
+    { "@type": "Question", "name": "What is the best free remove.bg alternative?", "acceptedAnswer": { "@type": "Answer", "text": "For most single photos, our Background Remover: it is free with no usage limits, runs in your browser, and never uploads your photo. Adobe Express is another free option to test, and Pixelcut's free plan covers about three uses a day." } },
+    { "@type": "Question", "name": "Does the Background Remover upload my photos?", "acceptedAnswer": { "@type": "Answer", "text": "No. The removal model runs on your device, in your browser. Your photo is never uploaded, stored, or sent anywhere. The only download is the model and its runtime on your first visit." } },
+    { "@type": "Question", "name": "Why is the first photo slower in the Background Remover?", "acceptedAnswer": { "@type": "Answer", "text": "Your first visit downloads about 56 MB (the removal model plus the code that runs it), and your browser caches it for later visits. After that, a photo takes a few seconds on a laptop and longer on a phone." } },
+    { "@type": "Question", "name": "What should I use for product photos and batches?", "acceptedAnswer": { "@type": "Answer", "text": "Photoroom. Its workflow is built for product images, with batch editing and a free plan that includes background removal and 250 watermark-free exports per month." } },
+    { "@type": "Question", "name": "What replaces the remove.bg API?", "acceptedAnswer": { "@type": "Answer", "text": "Leonardo.Ai is remove.bg's stated API transition path. Its migration guide walks through the changes, and it is an integration update rather than a drop-in swap." } },
+    { "@type": "Question", "name": "Can I keep using remove.bg inside Canva instead?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, that is the official route. Background removal continues as a Canva feature, and Canva places it on paid plans." } }
+  ]
 };
 
 export default function WhatToUseAfterRemoveBgGuide() {
   return (
     <main>
       <SiteHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(postingLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <section className="page-head shell blog-head">
         <p className="kicker">Guide</p>
         <h1>What to use after remove.bg</h1>
-        <p className="lede">The standalone remove.bg service ends on December 1, 2026, and its background removal moves into Canva. Here is what to sort out before the deadline, and the replacement that fits the way you actually work.</p>
+        <p className="lede">The standalone remove.bg service ended on December 1, 2026, and its background removal now lives inside Canva. The standalone service has ended, so check what happened to your subscription, credits, and uploads, then pick your replacement below.</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -32,15 +66,15 @@ export default function WhatToUseAfterRemoveBgGuide() {
           <h2>What to do</h2>
 
           <h3>First, check your remove.bg account</h3>
-          <p>Before you pick a replacement, check the details on the account you already have. <a href="https://www.remove.bg/faq/">remove.bg&apos;s FAQ</a> covers each of these for your specific plan:</p>
+          <p>Before you pick a replacement, check what the shutdown did to the account you already had. <a href="https://www.canva.com/help/removebg-migrated-to-canva/">Canva&apos;s migration help page</a> covers each of these for your specific plan:</p>
           <ul>
-          <li><strong>Your subscription.</strong> What happens to it when the standalone service ends, and whether anything carries over to Canva.</li>
-          <li><strong>Pay-as-you-go credits.</strong> Whether unused credits survive the move, and by when you would need to use them.</li>
-          <li><strong>Your account data.</strong> What happens to your uploads, history, and account details after December 1.</li>
-          <li><strong>Bulk removal and the desktop app.</strong> Where those workflows point now, since the standalone versions end with the service.</li>
+          <li><strong>Your subscription.</strong> What happened to it when the standalone service ended, and whether anything carried over to Canva.</li>
+          <li><strong>Pay-as-you-go credits.</strong> Whether unused credits survived the move, and by when you would have needed to use them.</li>
+          <li><strong>Your account data.</strong> What happened to your uploads, history, and account details after December 1.</li>
+          <li><strong>Bulk removal and the desktop app.</strong> Where those workflows point now, since the standalone versions ended with the service.</li>
           <li><strong>API usage.</strong> remove.bg&apos;s stated migration path for API users is Leonardo.Ai, covered below.</li>
           </ul>
-          <p>Read the FAQ answers against your own plan rather than assuming. Credit and subscription handling depends on how you paid, and a two-minute check now beats a surprise on December 1.</p>
+          <p>Read the migration answers against your own plan rather than assuming. Credit and subscription handling depended on how you paid.</p>
 
           <h3>For most photos, use our free Background Remover</h3>
           <p>Full disclosure, since this is our guide: Leave It To Bum Bum has a <a href="/tools/background-remover/">Background Remover</a>, and for the everyday job remove.bg handled, it is the free pick. Drop in a JPG, PNG, or WebP and you get a transparent PNG back at the full size of your photo. There is no sign-up, no watermark, and no usage limit.</p>
@@ -90,10 +124,10 @@ export default function WhatToUseAfterRemoveBgGuide() {
           </ul>
 
           <h2>FAQs</h2>
-          <h3>When does remove.bg shut down?</h3>
-          <p>The standalone service ends on December 1, 2026 at 9:00 a.m. CET. remove.bg is moving its background removal into Canva.</p>
+          <h3>When did remove.bg shut down?</h3>
+          <p>The standalone service ended on December 1, 2026. remove.bg&apos;s background removal now lives inside Canva.</p>
           <h3>What happens to my remove.bg subscription and credits?</h3>
-          <p>remove.bg answers that in its own FAQ, split by subscriptions, pay-as-you-go credits, account data, bulk removal, the desktop app, and API users. The details depend on your plan, so check the FAQ against your account before December 1 rather than relying on a summary.</p>
+          <p>Canva answers that on its migration help page, split by subscriptions, pay-as-you-go credits, account data, bulk removal, the desktop app, and API users. The details depend on your plan, so check the migration page against your account rather than relying on a summary.</p>
           <h3>What is the best free remove.bg alternative?</h3>
           <p>For most single photos, our Background Remover: it is free with no usage limits, runs in your browser, and never uploads your photo. Adobe Express is another free option to test, and Pixelcut&apos;s free plan covers about three uses a day.</p>
           <h3>Does the Background Remover upload my photos?</h3>

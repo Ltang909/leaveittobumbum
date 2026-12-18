@@ -18,7 +18,7 @@ const postingLd = {
   "headline": "5 Best Toggl Track Alternatives in 2026 (Including Staying on Toggl)",
   "description": "Compare Clockify, Harvest, Everhour and Time Doctor against Toggl Track in 2026. See free limits, annual pricing, billable hours, integrations and reports.",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-11-10",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -165,7 +165,7 @@ export default function TogglAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best Toggl Track Alternatives in 2026 (Including Staying on Toggl)</h1>
-        <p className="lede">Updated November 10, 2026 · 5 time-tracking choices compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 time-tracking choices compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -182,7 +182,7 @@ export default function TogglAlternatives() {
                 <tr><td><strong>Clockify</strong></td><td>Free time tracking and timesheets</td><td>Yes, up to 5 users</td><td>Basic $3.99/seat/mo; Standard $5.49/seat/mo</td><td>Invoicing requires Standard</td></tr>
                 <tr><td><strong>Harvest</strong></td><td>Tracking time and billing clients</td><td>Yes, 1 seat and 2 projects</td><td>Teams starts at $9/seat/mo</td><td>Additional usage-based charges may apply</td></tr>
                 <tr><td><strong>Everhour</strong></td><td>Time tracking inside project tools</td><td>Yes, up to 5 seats, limited features</td><td>Team $8.50/seat/mo</td><td>Paid plan has 5-seat minimum, or $42.50/mo equivalent</td></tr>
-                <tr><td><strong>Time Doctor</strong></td><td>Team productivity monitoring</td><td>No permanent free tier; 14-day trial</td><td>Basic $6.67/user/mo</td><td>Screen/activity monitoring may be unnecessary or unwelcome</td></tr>
+                <tr><td><strong>Time Doctor</strong></td><td>Team productivity monitoring</td><td>No permanent free tier; 14-day trial</td><td>One plan, $12/user/mo billed annually</td><td>Screen/activity monitoring may be unnecessary or unwelcome</td></tr>
                 <tr><td><strong>Toggl Track</strong></td><td>Keeping a familiar simple tracker</td><td>Yes</td><td>Starter $9/user/mo; Premium $16/user/mo on current public pricing page</td><td>Billable rates and team reports require paid tiers</td></tr>
               </tbody>
             </table>
@@ -207,7 +207,7 @@ export default function TogglAlternatives() {
           <p><strong>Verdict:</strong> Good for a real project team. A poor value for a solo freelancer looking for a budget paid time tracker.</p>
           <h2>4. Time Doctor: best for active team monitoring</h2>
           <p><strong>Best for:</strong> Managers overseeing remote or distributed workers who explicitly need activity and attendance data.</p>
-          <p><a href="https://www.timedoctor.com/pricing" rel="noopener">Time Doctor</a> offers <strong>Basic at $6.67 per user/month on annual billing</strong>, <strong>Standard at $11.67</strong>, and <strong>Premium at $16.70</strong>. A <strong>14-day trial</strong> is available without a credit card. Basic includes automatic tracking, screenshots and activity timelines; Standard adds attendance, payroll, schedules, app and website usage reports and 60-plus integrations. Premium adds deeper analytics, AI features and video screen recording. (Source: <a href="https://support.timedoctor.com/knowledge/time-doctor-pricing-plans-and-features" rel="noopener">Time Doctor official 2026 plan details</a>).</p>
+          <p><a href="https://www.timedoctor.com/pricing" rel="noopener">Time Doctor</a> now sells <strong>one plan at $12 per user/month on annual billing</strong> ($14 billed monthly), with every feature included: automatic tracking, screenshots and activity timelines, attendance, payroll, schedules, app and website usage reports, 60-plus integrations, AI features and video screen recording. An optional Data &amp; Security add-on costs $3 per user/month. A <strong>14-day trial</strong> is available without a credit card. (Source: <a href="https://www.timedoctor.com/pricing" rel="noopener">Time Doctor pricing page</a>).</p>
           <p><strong>Where it wins:</strong> Attendance and workforce analytics can be more useful than a simple manual timer when teams need operational oversight.</p>
           <p><strong>What to know:</strong> Activity monitoring and screenshots are a different proposition from Toggl's lighter, trust-oriented approach. Decide whether that is truly needed, disclose monitoring practices appropriately and consider employee privacy expectations.</p>
           <p><strong>Verdict:</strong> Choose it for team management. Do not choose it just because you want a cheaper Toggl.</p>

@@ -9,6 +9,23 @@ export const metadata: Metadata = {
   description: "Could you vibe-code it yourself? Honestly, yeah. Here is what that actually costs once you count building, QA, and maintenance, and why the 36-hour promise exists.",
 };
 
+const postingLd = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Build vs. Buy: The Honest Math",
+  "description": "Could you vibe-code it yourself? Honestly, yeah. Here is what that actually costs once you count building, QA, and maintenance, and why the 36-hour promise exists.",
+  "datePublished": "2026-09-24",
+  "dateModified": "2026-12-18",
+  "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LeaveItToBumBum",
+    "url": "https://leaveittobumbum.com/",
+    "logo": { "@type": "ImageObject", "url": "https://leaveittobumbum.com/bum/favicon-cat.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://leaveittobumbum.com/build-vs-buy/" }
+};
+
 const DIY_WORK = [
   ["The happy path", "The fun 20%. The part you picture when you say \u201cI could build that in a weekend\u201d."],
   ["QA on devices you don't own", "Your laptop is not your users. Old phones, weird browsers, spotty wifi: they all get a vote."],
@@ -24,6 +41,7 @@ export default function BuildVsBuy() {
   return (
     <main>
       <SiteHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(postingLd) }} />
       <section className="page-head shell">
         <p className="kicker">Build vs. buy</p>
         <h1>Sure, you could<br />build it yourself.</h1>
@@ -71,7 +89,7 @@ export default function BuildVsBuy() {
           <details><summary>But I genuinely enjoy building things? <span>+</span></summary><p>Then build! Seriously, the weekend project is a joy and we are not here to take that from you. And if you get stuck halfway, or the QA grind eats your third weekend, the request form will be right here. That is a normal place to end up, and we are happy to take it from there.</p></details>
           <details><summary>What does the $49 actually cover? <span>+</span></summary><p>One scoped tool request, built within 36 hours of agreed scope, plus the hosting, fixes, and maintenance after it lands. Every other tool in the box is free anyway. The maintenance is the part of DIY nobody budgets for.</p></details>
           <details><summary>What if my idea is too big for 36 hours? <span>+</span></summary><p>We carve out the most useful slice and tell you honestly what the rest would take. A smaller tool that ships this month will help you sooner than a larger system that is still being built.</p></details>
-          <details><summary>Do I own the tool? <span>+</span></summary><p>It lives in your Bum Bum toolbox as long as your subscription does, maintained and working. Cancel anytime and your data comes with you. The 11pm bug reports stay with us either way.</p></details>
+          <details><summary>Do I own the tool? <span>+</span></summary><p>It lives in your Bum Bum toolbox, maintained and working. The Promise is a one-time $49, there is no subscription, and your data comes with you if you ever stop using it. The 11pm bug reports stay with us either way.</p></details>
         </div>
       </section>
       <SiteFooter />
