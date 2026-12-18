@@ -14,7 +14,7 @@ const postingLd = {
   "headline": "Best Free Client Follow-Up Trackers in 2026: 9 Tools Compared",
   "description": "Compare 9 free client follow-up trackers for freelancers and solopreneurs: LeaveItToBumBum Purrsuit, ClientPlot, Bigin, HubSpot, Zoho CRM, Capsule, Trello, FWD Tools and Google Sheets, by free plan, limits and best fit.",
   "datePublished": "2026-10-29",
-  "dateModified": "2026-10-29",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -124,7 +124,7 @@ export default function BestFreeClientFollowUpTracker() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>Best Free Client Follow-Up Trackers in 2026: 9 Tools Compared</h1>
-        <p className="lede">Updated October 29, 2026 · 9 products compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 9 products compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">

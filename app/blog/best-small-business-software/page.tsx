@@ -14,7 +14,7 @@ const postingLd = {
   "headline": "13 Best Small Business Software Tools in 2026 (Free and Paid)",
   "description": "The 13 best small business software tools for everyday work: invoicing, CRM, email, projects, design, automation, payroll and selling. Find the right tool without subscription bloat.",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-16",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -155,7 +155,7 @@ export default function BestSmallBusinessSoftware() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>13 Best Small Business Software Tools in 2026 (Free and Paid)</h1>
-        <p className="lede">Updated November 16, 2026 · 13 products compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 13 products compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">

@@ -14,7 +14,7 @@ const postingLd = {
   "headline": "12 Best Business Account Software for Small Businesses in 2026",
   "description": "Compare 12 small-business accounting and money-management tools, including QuickBooks, Xero, Wave, Zoho Books and free lightweight tools from LeaveItToBumBum.",
   "datePublished": "2026-10-26",
-  "dateModified": "2026-11-12",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -149,7 +149,7 @@ export default function BestBusinessAccountSoftware() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>12 Best Business Account Software for Small Businesses in 2026</h1>
-        <p className="lede">Updated November 12, 2026 · 12 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 12 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
