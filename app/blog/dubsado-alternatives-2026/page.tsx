@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -74,7 +74,7 @@ export default function DubsadoAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best Dubsado Alternatives in 2026 (Simpler Client Follow-Ups)</h1>
-        <p className="lede">Updated November 2, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -116,7 +116,7 @@ export default function DubsadoAlternatives() {
           <ul>
             <li>Follow-up tracking that starts in minutes</li>
             <li>Invoice chasing in the same account</li>
-            <li>Free to start, one flat plan when you outgrow it</li>
+            <li>Free, with no usage limits and no paid plan to outgrow</li>
             <li>Nothing sends without you, so no scary automation moments</li>
             <li>No per-brand or per-user add-on fees</li>
           </ul>

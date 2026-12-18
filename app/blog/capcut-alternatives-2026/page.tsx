@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -74,7 +74,7 @@ export default function CapCutAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best CapCut Alternatives in 2026 for Quick Video Edits</h1>
-        <p className="lede">Updated November 2, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -118,7 +118,7 @@ export default function CapCutAlternatives() {
             <li>Convert between formats without a desktop app</li>
             <li>Exports without watermarks</li>
             <li>Your files are not licensed to anyone</li>
-            <li>Free to start, alongside your other everyday tools</li>
+            <li>Free with no usage limits, alongside your other everyday tools</li>
           </ul>
           <p><strong>Where CapCut wins:</strong> A real timeline editor with effects, transitions, templates, and mobile apps. If you produce edited content daily, CapCut is still a serious tool. The question is whether your edits use it.</p>
           <p><strong>Best for:</strong> Creators and solopreneurs whose video work is mostly cutting and converting.</p>

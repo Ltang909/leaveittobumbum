@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-12",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -55,7 +55,7 @@ const faqLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is there a free alternative to Indy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wave's Starter plan is free for invoicing and accounting, and Leave It to Bum Bum has a free tier for invoice chasing, follow-up tracking, and subscription tracking. Indy's own free plan caps you at 3 proposals, 3 contracts, and 3 invoices a month." } },
+    { "@type": "Question", "name": "Is there a free alternative to Indy?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wave's Starter plan is free for invoicing and accounting, and Leave It to Bum Bum is free, with no usage limits, for invoice chasing, follow-up tracking, and subscription tracking. Indy's own free plan caps you at 3 proposals, 3 contracts, and 3 invoices a month." } },
     { "@type": "Question", "name": "Why are freelancers leaving Indy?", "acceptedAnswer": { "@type": "Answer", "text": "Price. Long-time users on Trustpilot trace Indy's price from $5.99 a month to $12, then $25, and some report promotional rates not being honoured at renewal. Indy scores around 2 out of 5 on Trustpilot, with billing and support the dominant complaints." } },
     { "@type": "Question", "name": "Does Leave It to Bum Bum replace Indy?", "acceptedAnswer": { "@type": "Answer", "text": "Not fully. Bum Bum does not write proposals or contracts. It covers chasing invoices, tracking follow-ups, and tracking your subscriptions, which for many freelancers is the work they actually do weekly." } },
     { "@type": "Question", "name": "How much does Indy cost in 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Indy Pro is $25 per month billed monthly, $225 per year on the annual plan, or $12.50 per month if you prepay two years up front ($300)." } },
@@ -74,7 +74,7 @@ export default function IndyAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best Indy Alternatives in 2026 for Freelancers</h1>
-        <p className="lede">Updated November 12, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -93,7 +93,7 @@ export default function IndyAlternatives() {
                 <tr><td><strong><a href="https://www.dubsado.com/" rel="noopener">Dubsado</a></strong></td><td>Contracts and client portals</td><td>Deep workflows for studios</td></tr>
                 <tr><td><strong><a href="https://www.waveapps.com/" rel="noopener">Wave</a></strong></td><td>Invoicing and accounting</td><td>Free starter plan</td></tr>
                 <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Proposals, contracts, invoicing</td><td>Closest like-for-like workspace</td></tr>
-                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free to start</td></tr>
+                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free with no usage limits</td></tr>
               </tbody>
             </table>
           </div>
@@ -113,12 +113,12 @@ export default function IndyAlternatives() {
           <p><strong>Best for:</strong> Freelancers who want what Indy offers, from a bigger, more established vendor.</p>
           <h2>1. Leave It to Bum Bum: Best for the weekly jobs</h2>
           <p><a href="/">Leave It to Bum Bum</a> splits the freelancer admin stack into small tools that each do one job: the <a href="/tools/invoice-generator/">Invoice Generator</a> for making the invoice itself, the <a href="/tools/invoice-chaser/">Invoice Chaser</a> for late payments, the <a href="/tools/purrsuit/">Client Follow-Up Tracker</a> for promised follow-ups, and <a href="/tools/cutline/">Cutline</a> for tracking your own subscriptions, so the next surprise price hike is one you see coming.</p>
-          <p>No per-seat pricing, no two-year prepay to unlock a fair rate, and a free tier that is not capped at three of anything per month.</p>
+          <p>No per-seat pricing, no two-year prepay to unlock a fair rate, and no caps at three of anything per month, because the tools are free with no limits.</p>
           <p><strong>Why consider it?</strong></p>
           <ul>
             <li>Chase invoices and track follow-ups as standalone tools</li>
             <li>Track your own subscriptions and renewal dates</li>
-            <li>Free to start, one flat plan when you outgrow it</li>
+            <li>Free, with no usage limits and no paid plan to outgrow</li>
             <li>No client accounts forced on the people you invoice</li>
             <li>Cancel without losing a whole workspace</li>
           </ul>
@@ -133,7 +133,7 @@ export default function IndyAlternatives() {
           <p><strong>Read next:</strong> Comparing Indy head-to-head with Bonsai? See <a href="/blog/indy-vs-bonsai-2026/">Indy vs Bonsai</a> for the plan-by-plan breakdown, or the wider <a href="/blog/bonsai-alternatives-2026/">Bonsai alternatives</a> list.</p>
           <h2>Frequently asked questions</h2>
           <h3>Is there a free alternative to Indy?</h3>
-          <p>Yes. Wave's Starter plan is free for invoicing and accounting, and Leave It to Bum Bum has a free tier for invoice chasing, follow-up tracking, and subscription tracking. Indy's own free plan caps you at 3 proposals, 3 contracts, and 3 invoices a month.</p>
+          <p>Yes. Wave's Starter plan is free for invoicing and accounting, and Leave It to Bum Bum is free, with no usage limits, for invoice chasing, follow-up tracking, and subscription tracking. Indy's own free plan caps you at 3 proposals, 3 contracts, and 3 invoices a month.</p>
           <h3>Why are freelancers leaving Indy?</h3>
           <p>Price. Long-time users on Trustpilot trace Indy's price from $5.99 a month to $12, then $25, and some report promotional rates not being honoured at renewal. Indy scores around 2 out of 5 on Trustpilot, with billing and support the dominant complaints.</p>
           <h3>Does Leave It to Bum Bum replace Indy?</h3>

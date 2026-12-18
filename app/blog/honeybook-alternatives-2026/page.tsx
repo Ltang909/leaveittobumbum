@@ -18,7 +18,7 @@ const postingLd = {
   "headline": HEADLINE,
   "description": DESC,
   "datePublished": "2026-11-02",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-18",
   "author": { "@type": "Organization", "name": "LeaveItToBumBum", "url": "https://leaveittobumbum.com/" },
   "publisher": {
     "@type": "Organization",
@@ -55,7 +55,7 @@ const faqLd = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Is there a free alternative to HoneyBook?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wave has a free starter plan for invoicing and accounting, and Leave It to Bum Bum has a free tier for tools like invoice chasing and client follow-up tracking. Full clientflow suites like Dubsado and Bonsai offer trials rather than free plans." } },
+    { "@type": "Question", "name": "Is there a free alternative to HoneyBook?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Wave has a free starter plan for invoicing and accounting, and Leave It to Bum Bum is free, with no usage limits, for tools like invoice chasing and client follow-up tracking. Full clientflow suites like Dubsado and Bonsai offer trials rather than free plans." } },
     { "@type": "Question", "name": "Why are people leaving HoneyBook?", "acceptedAnswer": { "@type": "Answer", "text": "HoneyBook raised prices in February 2025: Starter went from $19 to $36 per month, Essentials from $39 to $59, and Premium from $79 to $129. A temporary 20% discount for existing members expired in February 2026, so long-time members felt a second increase on renewal." } },
     { "@type": "Question", "name": "Does Leave It to Bum Bum replace HoneyBook?", "acceptedAnswer": { "@type": "Answer", "text": "No. Bum Bum does not do contracts, proposals, or client portals. It covers the follow-up layer: chasing late invoices and tracking client follow-ups. If that is most of what you open HoneyBook for, you may not need the full suite." } },
     { "@type": "Question", "name": "What is the cheapest way to chase late invoices?", "acceptedAnswer": { "@type": "Answer", "text": "A standalone reminder tool. Suites gate automated follow-ups behind higher tiers, while a single-purpose invoice chaser does the one job without a clientflow subscription." } },
@@ -74,7 +74,7 @@ export default function HoneyBookAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>5 Best HoneyBook Alternatives in 2026 for Solopreneurs</h1>
-        <p className="lede">Updated November 2, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 5 tools compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -93,7 +93,7 @@ export default function HoneyBookAlternatives() {
                 <tr><td><strong><a href="https://www.withmoxie.com/" rel="noopener">Moxie</a></strong></td><td>Client management</td><td>Lower starting price, well reviewed</td></tr>
                 <tr><td><strong><a href="https://www.hellobonsai.com/" rel="noopener">Bonsai</a></strong></td><td>Proposals, contracts, invoicing</td><td>Simple all-in-one for freelancers</td></tr>
                 <tr><td><strong><a href="https://www.dubsado.com/" rel="noopener">Dubsado</a></strong></td><td>Contracts and client portals</td><td>Full clientflow, lower entry price</td></tr>
-                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free to start</td></tr>
+                <tr><td><strong><a href="/tools/invoice-chaser/">Leave It to Bum Bum</a></strong></td><td>Invoice chasing and follow-ups</td><td>One job per tool, free with no usage limits</td></tr>
               </tbody>
             </table>
           </div>
@@ -116,7 +116,7 @@ export default function HoneyBookAlternatives() {
           <ul>
             <li>Chase late invoices without a suite subscription</li>
             <li>Track client follow-ups so none slip</li>
-            <li>Free to start, one flat plan when you outgrow it</li>
+            <li>Free, with no usage limits and no paid plan to outgrow</li>
             <li>No setup project: each tool does one job</li>
             <li>The same account covers your other everyday tools</li>
           </ul>
@@ -130,7 +130,7 @@ export default function HoneyBookAlternatives() {
           <p><strong><a href="/tools/invoice-chaser/">Chase the invoice, skip the suite</a></strong></p>
           <h2>Frequently asked questions</h2>
           <h3>Is there a free alternative to HoneyBook?</h3>
-          <p>Yes. Wave has a free starter plan for invoicing and accounting, and Leave It to Bum Bum has a free tier for tools like invoice chasing and client follow-up tracking. Full clientflow suites like Dubsado and Bonsai offer trials rather than free plans.</p>
+          <p>Yes. Wave has a free starter plan for invoicing and accounting, and Leave It to Bum Bum is free, with no usage limits, for tools like invoice chasing and client follow-up tracking. Full clientflow suites like Dubsado and Bonsai offer trials rather than free plans.</p>
           <h3>Why are people leaving HoneyBook?</h3>
           <p>HoneyBook raised prices in February 2025: Starter went from $19 to $36 per month, Essentials from $39 to $59, and Premium from $79 to $129. A temporary 20% discount for existing members expired in February 2026, so long-time members felt a second increase on renewal.</p>
           <h3>Does Leave It to Bum Bum replace HoneyBook?</h3>

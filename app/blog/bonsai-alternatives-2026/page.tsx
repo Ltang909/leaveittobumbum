@@ -18,7 +18,7 @@ const postingLd = {
   "headline": "6 Best Bonsai Alternatives for Freelancers in 2026",
   "description": "Looking beyond Bonsai? Compare Indy, Moxie, HoneyBook, Dubsado, Wave and Leave It To Bum Bum by price, contracts, invoicing, payment fees and fit.",
   "datePublished": "2026-11-10",
-  "dateModified": "2026-11-10",
+  "dateModified": "2026-12-18",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -157,7 +157,7 @@ export default function BonsaiAlternatives() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>6 Best Bonsai Alternatives for Freelancers in 2026</h1>
-        <p className="lede">Updated November 10, 2026 · 6 alternatives compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 18, 2026 · 6 alternatives compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -176,7 +176,7 @@ export default function BonsaiAlternatives() {
                 <tr><td><strong>HoneyBook</strong></td><td>Client experience and booking workflows</td><td>$29/mo billed yearly</td><td>Yes</td><td>More expensive; processing fees apply</td></tr>
                 <tr><td><strong>Dubsado</strong></td><td>Structured forms, contracts and automation</td><td>$335/year ($27.92/mo equivalent)</td><td>Contracts on Starter; public proposals on Premier</td><td>Workflow automation requires Premier</td></tr>
                 <tr><td><strong>Wave</strong></td><td>Invoices, estimates and bookkeeping</td><td>Free; Pro $190/year</td><td>Estimates, but not contract e-signing</td><td>Not a replacement for a full client CRM</td></tr>
-                <tr><td><strong>Leave It To Bum Bum</strong></td><td>Invoice reminders and simple admin</td><td>Free-access microtools; check current limits</td><td>No</td><td>Does not generate contracts or process payments</td></tr>
+                <tr><td><strong>Leave It To Bum Bum</strong></td><td>Invoice reminders and simple admin</td><td>Free microtools, no usage limits</td><td>No</td><td>Does not generate contracts or process payments</td></tr>
               </tbody>
             </table>
           </div>
