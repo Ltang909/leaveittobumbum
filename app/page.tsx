@@ -179,6 +179,10 @@ export default function Home() {
             </div>
             <HeroPortrait party={party} />
           </div>
+          <div className="hero-promise">
+            <h2>Pick the thing you don’t want to do.</h2>
+            <p>Free tiny tools for the small business jobs you keep putting off. You run the business. Bum Bum handles the rest.</p>
+          </div>
           <CaptureBar />
         </DeskFaceProvider>
       </section>
@@ -186,7 +190,7 @@ export default function Home() {
       <section className={`ticker${napZoom ? " zoomies" : ""}`} aria-label="Examples"><div className="ticker-track">{[0, 1].map((copy) => (<div className="ticker-chunk" key={copy} aria-hidden={copy === 1 || undefined}>{["READ MY RECEIPTS", "CHASE THAT INVOICE", "CLIP THE GOOD PART", "FILE THE VOICE NOTE", "POSTER IN, EVENTS OUT", "LEAVE IT TO BUM BUM"].map((t) => (<span key={t} className="ticker-item">{t}<i>✦</i></span>))}</div>))}</div></section>
 
       <section className="toolbox shell" id="toolbox">
-        <div className="section-heading"><div><p className="kicker">Bum Bum’s toolbox</p><h2>Pick the thing you<br />don’t want to do.</h2></div></div>
+        <div className="section-heading"><div><p className="kicker">Bum Bum’s toolbox</p><h2>Browse the whole toolbox.</h2></div></div>
         <div className="tool-grid">{homeTools.map((tool, index) => <a className={`tool-card card-${(index % 8) + 1}`} key={tool.key} href={tool.url}><div className="tool-top"><span className="tool-icon">{tool.icon}</span><span className="tool-tag">{tool.tag}</span>{tool.popular && <span className="tool-badge">Popular</span>}</div><h3>{tool.cardTitle ? <>{tool.cardTitle[0]}<br />{tool.cardTitle[1]}</> : tool.name}</h3><p>{tool.description}</p><span className="tool-cta">{tool.cta} <Arrow /></span></a>)}</div>
         <div className="toolbox-more"><a className="button" href="/tools/">Browse the full toolbox <Arrow /></a></div>
         <p className="section-more section-more-left"><a href="#guarantee">Missing something? Bum Bum builds it in 36 hours <Arrow /></a></p>

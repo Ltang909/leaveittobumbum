@@ -112,6 +112,14 @@ const PIN_PLACEHOLDERS: Record<string, string> = {
   "video-mp3-overlay": "Hit Do it! to open it, then add your video and the MP3 there…",
 };
 
+// The one-tap sample: a cold visitor should see a finished result
+// before handing over anything of their own. One tap pins Voice
+// Notes to Text and files this ready-made line through the exact
+// pinned submit path a real entry takes, so the success (or the
+// honest failure) in the result slot is the real thing, not a mock.
+const SAMPLE_TOOL_KEY = "notes";
+const SAMPLE_TEXT = "Idea: a loyalty card, but for dog groomers";
+
 // The task chips under the desk: a pool of chips, one per tool. When a
 // session starts, four are drawn at random and kept for the whole session
 // (persisted in sessionStorage), so different visitors meet different
@@ -697,7 +705,7 @@ export default function CaptureBar() {
       return;
     }
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
-      setResult({ kind: "error", text: "Voice input is not supported in this browser. Type it instead." });
+      setResult({ kind: "message", text: "This browser cannot do voice input. No problem, type it instead." });
       return;
     }
     // The AudioContext is born inside the click, while the browser
@@ -759,7 +767,9 @@ export default function CaptureBar() {
         if (actx) {
           void actx.close().catch(() => {});
         }
-        setResult({ kind: "error", text: "Microphone access was blocked. Type it instead." });
+        // A blocked mic is not an error, it is a shrug: the calm
+        // "message" kind (neutral note styling), never the red error.
+        setResult({ kind: "message", text: "No mic? No problem. Type it instead." });
       });
   }
 
@@ -1032,8 +1042,8 @@ export default function CaptureBar() {
   // router's own tool choice never get a say. If the server flatly
   // declines (a task, not a log entry), the @ call wins and the tool
   // simply opens.
-  async function pinnedNativeSubmit(tool: Tool) {
-    const value = text.trim();
+  async function pinnedNativeSubmit(tool: Tool, valueOverride?: string) {
+    const value = (valueOverride !== undefined ? valueOverride : text).trim();
     if (!value || busy) return;
     setBusy(true);
     setAmbiguous(null);
@@ -1065,6 +1075,33 @@ export default function CaptureBar() {
       setBusy(false);
       setResult({ kind: "error", text: "Could not reach Bum Bum. Check your connection and try again." });
     }
+  }
+
+  // The "See it work" tap: pin the sample tool, drop the ready-made
+  // line in the box so the visitor sees what got filed, and run it
+  // through the pinned submit path. A visitor's own words in the box
+  // are never overwritten; the sample waits until the box is clear.
+  function runSample() {
+    if (busy) return;
+    const tool = tools.find((t) => t.key === SAMPLE_TOOL_KEY);
+    if (!tool) return;
+    bbTrack("desk_sample", { tool: tool.key });
+    if (text.trim() && text.trim() !== SAMPLE_TEXT) {
+      setResult({
+        kind: "message",
+        text: "Those are your words in the box. Hit Do it! and Bum Bum files them for real. Clear the box and the sample is all yours.",
+      });
+      return;
+    }
+    setAmbiguous(null);
+    setOtherOpen(false);
+    setOtherNote("");
+    setMention(null);
+    setPickerOpen(false);
+    clearHat();
+    setPinned(tool);
+    setText(SAMPLE_TEXT);
+    void pinnedNativeSubmit(tool, SAMPLE_TEXT);
   }
 
   // The ambiguous state's "Request it" path. /requests/ takes no
@@ -1635,6 +1672,9 @@ export default function CaptureBar() {
       </div>
         <div className="desk-chips-row">
           <div className="desk-try-group">
+          <button type="button" className="capture-home-chip desk-sample-chip" onClick={runSample} disabled={busy}>
+            <span aria-hidden="true">▶</span> See it work
+          </button>
           <div className="capture-home-chips desk-task-chips">
             {chipKeys.map((k) => {
               const def = CHIP_POOL.find((c) => c.key === k);
