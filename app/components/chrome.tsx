@@ -65,6 +65,7 @@ export function SiteFooter() {
         <a href="https://dang.ai/" target="_blank" rel="noopener">Dang.ai</a>
         <a href="https://fazier.com/" target="_blank" rel="noopener" aria-label="Launched on Fazier"><img className="footer-badge" src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" alt="Launched on Fazier" /></a>
         <a href="https://www.toolpilot.ai/" target="_blank" rel="noopener" aria-label="Featured on ToolPilot"><img className="footer-badge" src="/badges/toolpilot-featured-white.png" alt="Featured on ToolPilot" /></a>
+        <a href="https://alternativebiz.com/launch/leave-it-to-bum-bum" target="_blank" rel="noopener" aria-label="#1 Launch of the Week on Alternative Biz"><img className="footer-badge" src="https://alternativebiz.com/badges/leave-it-to-bum-bum/lotw1-2026-12-14.svg" alt="Alternative Biz · #1 Launch of the Week (1st place) · Week 51, 2026" width="250" height="54" /></a>
       </nav>
       <div className="footer-bottom">
         <p>© {new Date().getFullYear()} Leave It to Bum Bum</p>
