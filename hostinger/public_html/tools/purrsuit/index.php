@@ -406,7 +406,7 @@ refresh();
 </details>
 <details>
 <summary>How is Client Follow-Up Tracker different from a big CRM?</summary>
-<p>It does one job: it tells you who to follow up with every morning and what to say. There are no pipelines to configure and no custom fields to set up, and it needs no training to use.</p>
+<p>It does one job: it tells you who to follow up with every morning and what to say. There are no pipelines to configure and no custom fields to set up, and it needs no training to use. We lined it up against the big names in our guide to <a href="/blog/best-free-crm-small-business/">free CRM software for small businesses</a>, caps and all, so you can see exactly where a tool like this one fits.</p>
 </details>
 <details>
 <summary>What does the morning follow-up tell me?</summary>

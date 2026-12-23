@@ -5,16 +5,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/best-free-client-follow-up-tracker/" },
   openGraph: { url: "/blog/best-free-client-follow-up-tracker/" },
   title: "Best Free Client Follow-Up Trackers in 2026: 9 Tools Compared | Leave It to Bum Bum",
-  description: "Compare 9 free client follow-up trackers for freelancers and solopreneurs: LeaveItToBumBum Purrsuit, ClientPlot, Bigin, HubSpot, Zoho CRM, Capsule, Trello, FWD Tools and Google Sheets, by free plan, limits and best fit.",
+  description: "9 free client follow-up trackers compared for freelancers and solopreneurs: free plans, contact limits and reminder features. Purrsuit is free with no limits; Bigin, HubSpot, Zoho and Capsule cap theirs. A DIY Google Sheets option is in here too.",
 };
 
 const postingLd = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Best Free Client Follow-Up Trackers in 2026: 9 Tools Compared",
-  "description": "Compare 9 free client follow-up trackers for freelancers and solopreneurs: LeaveItToBumBum Purrsuit, ClientPlot, Bigin, HubSpot, Zoho CRM, Capsule, Trello, FWD Tools and Google Sheets, by free plan, limits and best fit.",
+  "description": "9 free client follow-up trackers compared for freelancers and solopreneurs: free plans, contact limits and reminder features. Purrsuit is free with no limits; Bigin, HubSpot, Zoho and Capsule cap theirs. A DIY Google Sheets option is in here too.",
   "datePublished": "2026-10-29",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-23",
   "author": {
     "@type": "Organization",
     "name": "LeaveItToBumBum",
@@ -124,7 +124,7 @@ export default function BestFreeClientFollowUpTracker() {
       <section className="page-head shell blog-head">
         <p className="kicker">Blog</p>
         <h1>Best Free Client Follow-Up Trackers in 2026: 9 Tools Compared</h1>
-        <p className="lede">Updated December 18, 2026 · 9 products compared · By the LeaveItToBumBum team</p>
+        <p className="lede">Updated December 23, 2026 · 9 products compared · By the LeaveItToBumBum team</p>
       </section>
       <section className="shell">
         <div className="prose blog-wide">
@@ -343,6 +343,16 @@ export default function BestFreeClientFollowUpTracker() {
           <p>Your message could be as simple as:</p>
           <p>"Hey Jordan, just wanted to check whether you've had a chance to look through the proposal. Happy to walk through anything that needs clarification!"</p>
           <p>You don't need a complicated sales process to send that message. You just need to remember to send it.</p>
+          <h2>A follow-up cadence that works for most client work</h2>
+          <p>Whatever tool you pick, the rhythm matters more than the feature list. This is the cadence we hear from freelancers who rarely lose a thread:</p>
+          <ul>
+            <li><strong>Day 0:</strong> Send the thing. Proposal, invoice, draft, quote. Log it the same day, while the details are still fresh.</li>
+            <li><strong>Day 2 or 3:</strong> A short check-in. One line is plenty: did it land, any questions. Most replies come from this message.</li>
+            <li><strong>Day 7:</strong> The helpful nudge. Add something small: a relevant link, a deadline reminder, an easier next step.</li>
+            <li><strong>Day 14:</strong> The polite closer. Say you will assume the timing is off and will check back next month. Giving people an easy no earns a surprising number of yeses.</li>
+            <li><strong>Monthly after that:</strong> Past clients get a light touch every month or two. Old clients are the cheapest source of new work there is.</li>
+          </ul>
+          <p>Set the next follow-up date before you close the tab, every time. A tracker like <a href="/tools/purrsuit/">Purrsuit</a> turns that habit into a morning list, so the cadence mostly runs itself.</p>
           <h2>Frequently asked questions</h2>
           <h3>What is the best free client follow-up tracker?</h3>
           <p>For a solo business focused on remembering who to contact and what to say, LeaveItToBumBum's <a href="/tools/purrsuit/">Client Follow-Up Tracker</a> is our editorial pick.</p>
