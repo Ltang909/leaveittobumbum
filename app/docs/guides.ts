@@ -28,11 +28,10 @@ export const GUIDES: GuideDoc[] = [
     title: "How Bum Bum works",
     summary:
       "Leave It to Bum Bum is a toolbox of tiny tools that each do one annoying business task well. Tell the front desk what you need, or pick a tool yourself, hand over the messy input, and get back a finished result.",
-    updated: "December 21, 2026",
+    updated: "November 17, 2026",
     blocks: [
       { h: "Two ways in" },
       { p: "The front door is **the desk** on the [homepage](/). Describe the task in your own words, drop in a file or a photo, and Bum Bum routes it to the right tool. If you already know the tool, pin it with an @-mention and your words go straight there, no routing involved." },
-      { p: "New here and just want to see it work first? Tap **See it work** under the desk and Bum Bum files a ready-made example note for you, start to finish, so you can watch a real result land before handing over anything of your own." },
       { p: "The second way is the [toolbox](/tools/): every tool on its own page, each doing exactly one job. Most people start at the desk and end up with two or three favorite tools they visit directly." },
       { h: "What happens to your input" },
       { p: "Most tools run **right in your browser**: your video, images, and receipts never leave your device. Tools that think with AI (a poster read, a content pack) send just that input to be processed and discard it after. Every tool's docs page says plainly which kind it is, under Your data." },
