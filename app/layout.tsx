@@ -68,6 +68,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${display.variable} ${body.variable}`}>
+        {/* Impact.com site ownership verification. Must stay a raw meta
+            element with a `value` attribute exactly as Impact issued it;
+            the Next metadata API would rewrite it to `content`. React
+            hoists this into the served <head>. */}
+        <meta
+          name="impact-site-verification"
+          {...{ value: "39379fd0-b86f-42b1-9712-d81dd620b1b0" }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationLd) }}
