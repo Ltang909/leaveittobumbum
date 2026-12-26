@@ -1262,4 +1262,297 @@ export const TOOL_DOCS: ToolDoc[] = [
     ],
     updated: "November 21, 2026",
   },
+  {
+    key: "image-compressor",
+    name: "Image Compressor",
+    href: "/tools/image-compressor/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "Image Compressor shrinks JPG, PNG, and WebP files right in your browser. Set a quality slider, cap the width, or use the preset pages that compress to a named size like 100KB or 1MB for upload forms.",
+    steps: [
+      "Open Image Compressor and drop in your images.",
+      "Pick the output format and set the quality slider.",
+      "Optionally cap the width for oversized images.",
+      "Compress, check the before-and-after size on each file, and download."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "PNG has no quality dial; its size comes down through dimensions and clean re-encoding, and the Compress PNG page says so plainly.",
+      "The target-size pages adjust quality first and dimensions second, and land just under the named limit."
+    ],
+    data: "Nothing uploads anywhere. Compression happens on your device, and Bum Bum keeps no copy of your images.",
+    tips: [
+      "Keep the original as your master and compress fresh copies from it.",
+      "For photos, 85 percent quality is the sweet spot: about half the file, no visible change."
+    ],
+    faq: [
+      ["Do my images upload anywhere?", "No. Compression happens right in your browser and your files never leave your device."],
+      ["How do the target-size pages work?", "They try quality settings, then smaller dimensions, until the file fits the named size, and hand back a JPG just under the limit."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "resize-image",
+    name: "Resize Image",
+    href: "/tools/resize-image/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "Resize Image changes image dimensions in your browser: exact pixels, a percent scale, or platform presets through the Instagram and YouTube sibling pages. Fit keeps the whole picture, cover fills the frame, and nothing uploads.",
+    steps: [
+      "Open Resize Image and drop in your images.",
+      "Type the new width or height, or pick a percent scale.",
+      "Choose fit, cover, or exact, and pick the output format.",
+      "Resize and download."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "The aspect lock is on by default, so one number is enough and nothing stretches.",
+      "Enlarging spreads the same pixels thinner and looks soft; the guide on the page says so."
+    ],
+    data: "Nothing uploads anywhere. Resizing happens on your device, and Bum Bum keeps no copy of your images.",
+    tips: [
+      "Resize to the slot the image will actually fill; extra pixels are pure weight.",
+      "Shrink heavy results further with Image Compressor."
+    ],
+    faq: [
+      ["What sizes does Instagram use?", "Square posts are 1080 by 1080, portraits 1080 by 1350, landscapes 1080 by 566, and stories 1080 by 1920. The Resize Image for Instagram page loads them for you."],
+      ["What size is a YouTube thumbnail?", "1280 by 720. The Resize Image for YouTube page covers thumbnails, banners, and profile pictures."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "rotate-image",
+    name: "Rotate Image",
+    href: "/tools/rotate-image/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "Rotate Image turns photos in your browser: 90 degrees left or right, 180, or a fine tilt slider for straightening horizons by a degree or two. The direction gets baked into the pixels, so the photo looks right everywhere.",
+    steps: [
+      "Open Rotate Image and drop in your images.",
+      "Tap the turn buttons, or set the fine tilt.",
+      "Pick corner fill and output format.",
+      "Apply and download."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Phone photos that look sideways elsewhere carry their direction in a note some apps ignore; rotating here bakes it into the pixels."
+    ],
+    data: "Nothing uploads anywhere. Rotating happens on your device, and Bum Bum keeps no copy of your images.",
+    tips: [
+      "A degree or two of tilt fixes most crooked horizons.",
+      "Mirroring instead of turning lives in Flip Image."
+    ],
+    faq: [
+      ["Can I rotate a batch?", "Yes, up to 20 images at a time, all with the same turn."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "flip-image",
+    name: "Flip Image",
+    href: "/tools/flip-image/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "Flip Image mirrors photos horizontally or vertically in your browser. Handy for selfies that saved unmirrored, scans that came out backwards, and designs that need the other direction.",
+    steps: [
+      "Open Flip Image and drop in your images.",
+      "Choose horizontal, vertical, or both.",
+      "Pick the output format.",
+      "Apply and download."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Flipped text reads backwards, which is the quickest way to tell a flip from a rotation."
+    ],
+    data: "Nothing uploads anywhere. Flipping happens on your device, and Bum Bum keeps no copy of your images.",
+    tips: [
+      "One horizontal flip restores the selfie your front camera preview showed you."
+    ],
+    faq: [
+      ["What is the difference between flip and rotate?", "Flipping mirrors the image, like a mirror. Rotating turns it, like spinning a printed photo. Rotate Image handles the turning."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "svg-to-png",
+    name: "SVG to PNG",
+    href: "/tools/svg-to-png/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "SVG to PNG turns vector SVG files into PNG images at any width, right in your browser, with transparency kept. Sibling pages cover SVG to JPG (on white) and SVG to WebP.",
+    steps: [
+      "Open SVG to PNG and drop in your SVG files.",
+      "Pick the output width; the height follows the artwork.",
+      "Convert and download."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "An SVG has no fixed pixel size, which is why the converter asks for a width.",
+      "SVGs that pull in outside images or web fonts can fail to draw in a browser; self-contained files work."
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Export at twice the display size for retina-crisp logos.",
+      "Need the other formats? The same artwork converts on the SVG to JPG and SVG to WebP pages."
+    ],
+    faq: [
+      ["Does transparency survive?", "Yes in PNG and WebP. JPG has no transparency, so SVG to JPG places the artwork on white."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "gif-to-mp4",
+    name: "GIF to MP4 Converter",
+    href: "/tools/gif-to-mp4/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "GIF to MP4 Converter turns an animated GIF into an MP4 video in your browser. The same animation lands at a fraction of the file size and plays in every app and chat.",
+    steps: [
+      "Open GIF to MP4 Converter and drop in your GIF.",
+      "Convert; the MP4 is encoded right in your browser.",
+      "Download your MP4."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB; a GIF that size is a long one.",
+      "The MP4 holds the same frames as the GIF; most players loop short MP4s automatically."
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "When the GIF is headed anywhere modern, MP4 is the better envelope: about a tenth of the size."
+    ],
+    faq: [
+      ["Why convert a GIF to MP4 at all?", "MP4 stores the differences between frames, so the same clip weighs far less, loads faster, and plays everywhere."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "webm-to-mp4",
+    name: "WebM to MP4 Converter",
+    href: "/tools/webm-to-mp4/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "WebM to MP4 Converter turns WebM videos, the format browsers record in, into MP4s that play and upload everywhere. If the video inside is already MP4-friendly, it repacks without re-encoding.",
+    steps: [
+      "Open WebM to MP4 Converter and drop in your WebM.",
+      "Convert; it happens right in your browser.",
+      "Download your MP4."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "Screen Recorder in this toolbox saves WebM, so this is its natural second step."
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "MP4 is the format editors, decks, and upload forms accept, which is the whole point of the trip."
+    ],
+    faq: [
+      ["Why does my screen recording come out as WebM?", "Browsers record in WebM by default. It is a fine web format; everywhere else prefers MP4."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "mov-to-mp4",
+    name: "MOV to MP4 Converter",
+    href: "/tools/mov-to-mp4/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MOV to MP4 Converter turns iPhone and QuickTime MOV videos into MP4s in your browser. Most MOVs already hold MP4-friendly video, so those repack in seconds with no quality change.",
+    steps: [
+      "Open MOV to MP4 Converter and drop in your MOV.",
+      "Convert; it happens right in your browser.",
+      "Download your MP4."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB; a minute of 4K phone video can pass that, so trim first when needed."
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Trim long phone videos with Video Trimmer before converting to stay under the cap."
+    ],
+    faq: [
+      ["Will the quality change?", "MOVs with MP4-friendly video inside are repacked without re-encoding, so quality is untouched. The rest are re-encoded at a high quality setting."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "webm-to-gif",
+    name: "WebM to GIF Converter",
+    href: "/tools/webm-to-gif/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "WebM to GIF Converter turns the first 15 seconds of a WebM clip into an animated GIF in your browser, sized for chats, docs, and READMEs.",
+    steps: [
+      "Open WebM to GIF Converter and drop in your WebM.",
+      "Convert; the first 15 seconds become the GIF.",
+      "Download your GIF."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "GIFs cap at 15 seconds because they get chunky fast.",
+      "For a moment later in the video, trim it to the front with Video Trimmer first."
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "A tight four-second GIF beats a wandering fifteen-second one."
+    ],
+    faq: [
+      ["Which part of the video becomes the GIF?", "The first 15 seconds. Trim the moment to the front first when the good part starts late."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "mp4-to-mp3",
+    name: "MP4 to MP3 Converter",
+    href: "/tools/mp4-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP4 to MP3 Converter pulls the audio track out of an MP4 video as a high-quality MP3, right in your browser. Handy for turning video interviews into podcast files and recordings into transcription-ready audio.",
+    steps: [
+      "Open MP4 to MP3 Converter and drop in your MP4.",
+      "Convert; the audio is encoded right in your browser.",
+      "Download your MP3."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB; WebM files work here too.",
+      "The MP3 is encoded at a high-quality variable setting, around 190 kbps."
+    ],
+    data: "Nothing uploads anywhere. Extraction happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Trim the video first when you only need part of the audio."
+    ],
+    faq: [
+      ["MP3 or WAV?", "MP3 for listening and sharing. WAV, on the MP4 to WAV page, keeps every bit for editing and archives."]
+    ],
+    updated: "December 26, 2026",
+  },
+  {
+    key: "mp4-to-wav",
+    name: "MP4 to WAV Converter",
+    href: "/tools/mp4-to-wav/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP4 to WAV Converter pulls the audio track out of an MP4 video as an uncompressed WAV, right in your browser, ready for editing suites, transcription tools, and archives.",
+    steps: [
+      "Open MP4 to WAV Converter and drop in your MP4.",
+      "Convert; the audio is extracted right in your browser.",
+      "Download your WAV."
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB; WebM files work here too.",
+      "WAV runs about 10 MB per minute at CD quality, since nothing is thrown away."
+    ],
+    data: "Nothing uploads anywhere. Extraction happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Keep the WAV as the master and make MP3s from it for sharing."
+    ],
+    faq: [
+      ["Why pick WAV over MP3?", "WAV is uncompressed, which editors and transcription tools prefer. MP4 to MP3 makes the smaller, friendlier file for listening."]
+    ],
+    updated: "December 26, 2026",
+  },
 ];

@@ -26,7 +26,7 @@ $bbModes = [
       ['How it works here', 'Each page of your PDF is drawn in your browser at the resolution you pick, then saved as an image in the format you chose. Your file never leaves your device: there is no upload, no server copy, and nothing to delete afterwards. Multi-page PDFs come out as one image per page, in order, with a zip when you want them all at once.'],
       ['Picking a format', 'JPG is the safe default: every form, platform, and email client accepts it, and the files stay small. PNG keeps text and sharp lines perfectly crisp, which suits pages people will read closely, at a bigger file size. WebP makes the smallest files of the three and is the pick for putting pages on a website that accepts it.'],
       ['Resolution, in plain terms', 'Standard is plenty when the destination is an upload form or a quick share. High is the pick for anything printed or read closely. Extra high is for pages with small print, like terms sheets and scanned forms. Because a PDF page is drawn fresh at the size you pick, text stays sharp instead of being stretched from a small image.'],
-      ['Popular conversions', 'Preset pages for the common outputs: <a href="/tools/pdf-to-jpg/">PDF to JPG</a> and <a href="/tools/pdf-to-png/">PDF to PNG</a>. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every way in and out of PDF on a single page.'],
+      ['Popular conversions', 'Preset pages for the common outputs: <a href="/tools/pdf-to-jpg/">PDF to JPG</a>, <a href="/tools/pdf-to-png/">PDF to PNG</a>, and <a href="/tools/pdf-to-webp/">PDF to WebP</a>. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every way in and out of PDF on a single page.'],
     ],
   ],
   'pdf-to-jpg' => [
@@ -85,10 +85,39 @@ $bbModes = [
       ['The rest of the family', '<a href="/tools/pdf-to-image/">PDF to Image</a> makes JPG, PNG, or WebP from the same PDF with a format picker. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every PDF conversion in one place, and <a href="/tools/jpg-to-pdf/">JPG to PDF</a> runs the trip in reverse.'],
     ],
   ],
+  'pdf-to-webp' => [
+    'name' => 'PDF to WebP Converter',
+    'title' => 'PDF to WebP Converter | Turn PDF Pages Into WebP Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Turn every page of a PDF into a small WebP image, right in your browser. One image per page, sized for websites. Files never leave your device. Free, no account needed.',
+    'h1' => 'PDF to WebP Converter',
+    'lede' => 'Every page of your PDF, as a small WebP image. Converted in your browser, no uploads.',
+    'dropBold' => 'Drop PDFs here',
+    'dropTail' => 'Every page becomes a WebP.',
+    'dstName' => 'WebP', 'mime' => 'image/webp', 'ext' => 'webp',
+    'dstNote' => 'This page makes WebPs. <a href="/tools/pdf-to-image/">PDF to Image</a> also makes JPG and PNG.',
+    'howtoName' => 'How to convert PDF to WebP',
+    'howtoDesc' => 'Turn every page of a PDF into a WebP image.',
+    'howtoSteps' => ['Drop a PDF into the converter.', 'Pick a resolution and quality.', 'Bum Bum converts every page right in your browser; your file never leaves your device.', 'Download each page, or grab them all in a zip.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my PDFs upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['What do I get from a multi-page PDF?', 'One WebP per page, in order. Download each page on its own, or grab them all together in a zip file.', 'One WebP per page, in order. Download each page on its own, or grab them all together in a zip file.'],
+      ['Why WebP?', 'WebP makes the smallest image files of the three, which is why websites use it. A document page headed for a web page, a help article, or a listing loads faster as WebP. For forms and email, JPG is the safer pick.', 'WebP makes the smallest image files of the three, which is why websites use it. A document page headed for a web page, a help article, or a listing loads faster as WebP. For forms and email, <a href="/tools/pdf-to-jpg/">JPG</a> is the safer pick.'],
+      ['Which resolution should I pick?', 'Standard is plenty for forms and uploads. High is the pick for anything printed or read closely, and Extra high is for pages with small print. Bigger means bigger files.', 'Standard is plenty for forms and uploads. High is the pick for anything printed or read closely, and Extra high is for pages with small print. Bigger means bigger files.'],
+      ['Why did my PDF fail?', 'Usually because it is password-protected or damaged. Unlock it with the password in your usual PDF app, save an unprotected copy, and drop that in.', 'Usually because it is password-protected or damaged. Unlock it with the password in your usual PDF app, save an unprotected copy, and drop that in.'],
+    ],
+    'guideTitle' => 'PDF to WebP, the short guide',
+    'guide' => [
+      ['How it works here', 'Each page of your PDF is drawn in your browser at the resolution you pick, then saved as a WebP. Your file never leaves your device: there is no upload, no server copy, and nothing to delete afterwards. Multi-page PDFs come out as one WebP per page, in order, with a zip when you want them all at once.'],
+      ['When WebP is the right call', 'Pick WebP when the pages are headed for a website: a scanned menu, a price sheet, a document preview in an article. The files stay small and the text stays readable. When the page is headed for a form, an email, or someone else\'s computer, JPG is accepted in more places.'],
+      ['The rest of the family', '<a href="/tools/pdf-to-image/">PDF to Image</a> makes JPG, PNG, or WebP from the same PDF with a format picker. Sibling pages: <a href="/tools/pdf-to-jpg/">PDF to JPG</a> and <a href="/tools/pdf-to-png/">PDF to PNG</a>. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every PDF conversion in one place, and <a href="/tools/jpg-to-pdf/">JPG to PDF</a> runs the trip in reverse.'],
+    ],
+  ],
 ];
 $bbSlug = 'pdf-to-image';
 if (isset($bbPdfMode) && $bbPdfMode === 'jpg') $bbSlug = 'pdf-to-jpg';
 if (isset($bbPdfMode) && $bbPdfMode === 'png') $bbSlug = 'pdf-to-png';
+if (isset($bbPdfMode) && $bbPdfMode === 'webp') $bbSlug = 'pdf-to-webp';
 $bbM = $bbModes[$bbSlug];
 $bbLocked = $bbSlug !== 'pdf-to-image';
 $bbUrl = 'https://leaveittobumbum.com/tools/' . $bbSlug . '/';
