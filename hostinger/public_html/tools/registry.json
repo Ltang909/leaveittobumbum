@@ -483,6 +483,138 @@
       "cardTitle": ["MP4 to", "GIF"],
       "cta": "Make a GIF",
       "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "image-compressor",
+      "name": "Image Compressor",
+      "tag": "Files",
+      "icon": "🗜️",
+      "iconImg": "/bum/icons/image-converter.png",
+      "description": "Shrink JPG, PNG, and WebP files right in your browser, with a quality slider and target sizes.",
+      "url": "/tools/image-compressor/",
+      "cardTitle": ["Image", "Compressor"],
+      "cta": "Compress images",
+      "mascot": "/bum/cat-curious.png"
+    },
+    {
+      "key": "resize-image",
+      "name": "Resize Image",
+      "tag": "Files",
+      "icon": "📐",
+      "iconImg": "/bum/icons/image-converter.png",
+      "description": "Change image dimensions in pixels or percent, right in your browser. Presets for social sizes.",
+      "url": "/tools/resize-image/",
+      "cardTitle": ["Resize", "Image"],
+      "cta": "Resize an image",
+      "mascot": "/bum/cat-curious.png"
+    },
+    {
+      "key": "rotate-image",
+      "name": "Rotate Image",
+      "tag": "Files",
+      "icon": "🔄",
+      "iconImg": "/bum/icons/image-converter.png",
+      "description": "Turn a photo 90 or 180 degrees, or straighten it with a fine tilt, right in your browser.",
+      "url": "/tools/rotate-image/",
+      "cardTitle": ["Rotate", "Image"],
+      "cta": "Rotate an image",
+      "mascot": "/bum/cat-curious.png"
+    },
+    {
+      "key": "flip-image",
+      "name": "Flip Image",
+      "tag": "Files",
+      "icon": "🪞",
+      "iconImg": "/bum/icons/image-converter.png",
+      "description": "Mirror a photo horizontally or vertically, right in your browser.",
+      "url": "/tools/flip-image/",
+      "cardTitle": ["Flip", "Image"],
+      "cta": "Flip an image",
+      "mascot": "/bum/cat-curious.png"
+    },
+    {
+      "key": "svg-to-png",
+      "name": "SVG to PNG",
+      "tag": "Files",
+      "icon": "✒️",
+      "iconImg": "/bum/icons/image-converter.png",
+      "description": "Turn vector SVG files into PNG, JPG, or WebP at any size, right in your browser.",
+      "url": "/tools/svg-to-png/",
+      "cardTitle": ["SVG to", "PNG"],
+      "cta": "Convert an SVG",
+      "mascot": "/bum/cat-curious.png"
+    },
+    {
+      "key": "gif-to-mp4",
+      "name": "GIF to MP4 Converter",
+      "tag": "Video",
+      "icon": "🎬",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Turn an animated GIF into an MP4 video, right in your browser. The format is already set.",
+      "url": "/tools/gif-to-mp4/",
+      "cardTitle": ["GIF to", "MP4"],
+      "cta": "Make an MP4",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "webm-to-mp4",
+      "name": "WebM to MP4 Converter",
+      "tag": "Video",
+      "icon": "🎬",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Turn a WebM recording into an MP4, right in your browser. The format is already set.",
+      "url": "/tools/webm-to-mp4/",
+      "cardTitle": ["WebM to", "MP4"],
+      "cta": "Make an MP4",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "mov-to-mp4",
+      "name": "MOV to MP4 Converter",
+      "tag": "Video",
+      "icon": "🎬",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Turn an iPhone MOV video into an MP4, right in your browser. The format is already set.",
+      "url": "/tools/mov-to-mp4/",
+      "cardTitle": ["MOV to", "MP4"],
+      "cta": "Make an MP4",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "webm-to-gif",
+      "name": "WebM to GIF Converter",
+      "tag": "Video",
+      "icon": "🎬",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Turn the first 15 seconds of a WebM clip into an animated GIF, right in your browser.",
+      "url": "/tools/webm-to-gif/",
+      "cardTitle": ["WebM to", "GIF"],
+      "cta": "Make a GIF",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "mp4-to-mp3",
+      "name": "MP4 to MP3 Converter",
+      "tag": "Video",
+      "icon": "🎵",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Pull the audio out of an MP4 as a high-quality MP3, right in your browser.",
+      "url": "/tools/mp4-to-mp3/",
+      "cardTitle": ["MP4 to", "MP3"],
+      "cta": "Extract audio",
+      "mascot": "/bum/cat-laptop.png"
+    },
+    {
+      "key": "mp4-to-wav",
+      "name": "MP4 to WAV Converter",
+      "tag": "Video",
+      "icon": "🎵",
+      "iconImg": "/bum/icons/video-converter.png",
+      "description": "Pull the audio out of an MP4 as an uncompressed WAV, right in your browser.",
+      "url": "/tools/mp4-to-wav/",
+      "cardTitle": ["MP4 to", "WAV"],
+      "cta": "Extract audio",
+      "mascot": "/bum/cat-laptop.png"
     }
   ]
 }

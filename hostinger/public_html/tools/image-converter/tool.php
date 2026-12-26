@@ -18,7 +18,7 @@ $bbModes = [
     'faq' => [
       ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
       ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
-      ['Which formats are supported?', 'WebP, PNG, and JPG, in any direction.', 'WebP, PNG, and JPG, in any direction.'],
+      ['Which formats are supported?', 'WebP, PNG, JPG, and AVIF, in any direction. Chrome writes AVIF in the browser; where a browser cannot, the converter says so and WebP is the fallback.', 'WebP, PNG, JPG, and AVIF, in any direction. Chrome writes AVIF in the browser; where a browser cannot, the converter says so and WebP is the fallback.'],
       ['Is there a size limit?', 'If your browser can open it, Image Converter can convert it.', 'If your browser can open it, Image Converter can convert it.'],
     ],
     'guideTitle' => 'Converting images, the short guide',
@@ -26,7 +26,7 @@ $bbModes = [
       ['How it works here', 'WebP to PNG, JPG to WebP, PNG to JPG, whatever to whatever, converted right in your browser and handed back in the format you wanted. Your files never leave your device. It is batch friendly: line up several images and convert them all the same way. Picking and previewing are free.'],
       ['The two directions', 'Convert to WebP to shrink images for your website while keeping them sharp. Convert from WebP when some upload form refuses it: a screenshot stuck as a WebP becomes a friendly PNG here, which is the format every other tool and form on the internet accepts.'],
       ['Which format when', 'PNG is the safe default almost everything accepts. JPG suits photos and keeps files small. WebP is the pick for your own website, where the smaller file loads faster and modern browsers all support it.'],
-      ['Popular conversions', 'Preset pages for the common directions: <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, and <a href="/tools/png-to-jpg/">PNG to JPG</a>. The <a href="/tools/png-converter/">PNG Converter</a>, <a href="/tools/jpg-converter/">JPG Converter</a>, and <a href="/tools/webp-converter/">WebP Converter</a> pages list every direction for one format on a single page.'],
+      ['Popular conversions', 'Preset pages for the common directions: <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, and <a href="/tools/png-to-jpg/">PNG to JPG</a>. AVIF has its own family too: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, and the <a href="/tools/avif-converter/">AVIF Converter</a> hub. The <a href="/tools/png-converter/">PNG Converter</a>, <a href="/tools/jpg-converter/">JPG Converter</a>, and <a href="/tools/webp-converter/">WebP Converter</a> pages list every direction for one format on a single page.'],
     ],
   ],
   'webp-to-png' => [
@@ -170,6 +170,345 @@ $bbModes = [
       ['The rest of the family', 'More JPG directions live on the <a href="/tools/jpg-converter/">JPG Converter</a> page, and every PNG option is on the <a href="/tools/png-converter/">PNG Converter</a> page. The <a href="/tools/image-converter/">Image Converter</a> runs all three formats with a picker, for anything outside the preset pages.'],
     ],
   ],
+  'avif-to-jpg' => [
+    'name' => 'AVIF to JPG Converter',
+    'title' => 'AVIF to JPG Converter | Convert AVIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert AVIF images to JPG in your browser. The format everything opens, from the format plenty of apps still refuse. Files never leave your device. Free, no account needed.',
+    'h1' => 'AVIF to JPG Converter',
+    'lede' => 'Turn AVIF images into JPGs that open anywhere, right in your browser. No uploads, ever.',
+    'panel' => 'Pick some AVIFs',
+    'dropBold' => 'Drop AVIF images here',
+    'dropMeta' => 'AVIFs come in, JPGs go out. Other image types work too and also come out as JPG.',
+    'srcName' => 'AVIF', 'dstName' => 'JPG', 'mime' => 'image/jpeg', 'ext' => 'jpg',
+    'dstNote' => 'Want PNG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert AVIF to JPG',
+    'howtoDesc' => 'Turn an AVIF image into a JPG in your browser.',
+    'howtoSteps' => ['Drop an AVIF image into the converter.', 'Set the quality slider. The default suits most photos and screenshots.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the JPG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn an AVIF into a JPG?', 'AVIF is a newer format that plenty of apps, upload forms, and older devices still cannot open. JPG opens everywhere, so converting ends the argument.', 'AVIF is a newer format that plenty of apps, upload forms, and older devices still cannot open. JPG opens everywhere, so converting ends the argument.'],
+      ['What happens to transparent parts of an AVIF?', 'JPG has no transparency, so see-through areas come out white. If you need the transparency kept, convert to PNG instead.', 'JPG has no transparency, so see-through areas come out white. If you need the transparency kept, convert to <a href="/tools/avif-to-png/">PNG</a> instead.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'AVIF to JPG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'AVIF squeezes photos smaller than JPG can, which is why newer phones and websites use it. The catch is everything else: editors, forms, marketplaces, and older computers that shrug at the file. JPG is the format the whole internet agrees on, so converting is the fastest way to make the picture usable.'],
+      ['Picking a quality', 'The default 90% suits photos and screenshots: visibly the same picture, a fraction of the fuss. Drop toward 70% when the file only needs to be looked at once. Push toward 100% for images headed to print or further editing.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, <a href="/tools/png-to-avif/">PNG to AVIF</a>, <a href="/tools/webp-to-avif/">WebP to AVIF</a>, <a href="/tools/heic-to-jpg/">HEIC to JPG</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, <a href="/tools/png-to-jpg/">PNG to JPG</a>, and the <a href="/tools/jpg-converter/">JPG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'avif-to-png' => [
+    'name' => 'AVIF to PNG Converter',
+    'title' => 'AVIF to PNG Converter | Convert AVIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert AVIF images to PNG in your browser. Every pixel kept, transparency kept, and a format every editor accepts. Files never leave your device. Free, no account needed.',
+    'h1' => 'AVIF to PNG Converter',
+    'lede' => 'Turn AVIF images into PNGs that keep every pixel, right in your browser.',
+    'panel' => 'Pick some AVIFs',
+    'dropBold' => 'Drop AVIF images here',
+    'dropMeta' => 'AVIFs come in, PNGs go out. Other image types work too and also come out as PNG.',
+    'srcName' => 'AVIF', 'dstName' => 'PNG', 'mime' => 'image/png', 'ext' => 'png',
+    'dstNote' => 'Want JPG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert AVIF to PNG',
+    'howtoDesc' => 'Turn an AVIF image into a PNG in your browser.',
+    'howtoSteps' => ['Drop an AVIF image into the converter.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the PNG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn an AVIF into a PNG?', 'PNG is the format editors and design tools prefer, and it keeps every pixel plus any see-through areas. AVIF is newer than many apps, so converting makes the image welcome everywhere.', 'PNG is the format editors and design tools prefer, and it keeps every pixel plus any see-through areas. AVIF is newer than many apps, so converting makes the image welcome everywhere.'],
+      ['Will the file get bigger?', 'Usually, yes. PNG keeps every pixel, so it weighs more than the AVIF it came from. That is the trade for a format everything accepts and edits cleanly.', 'Usually, yes. PNG keeps every pixel, so it weighs more than the AVIF it came from. That is the trade for a format everything accepts and edits cleanly.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'AVIF to PNG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'AVIF is efficient and new, and new is exactly the problem when an editor or an upload form refuses it. PNG is the safe working format: every pixel preserved, transparency preserved, and accepted by every tool you will ever open. Convert once and the format argument is over.'],
+      ['What to expect', 'The picture looks exactly the same and the file usually grows, because PNG stores more and compresses less. Keep the AVIF as the small archive copy if space matters, and work from the PNG.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, <a href="/tools/png-to-avif/">PNG to AVIF</a>, <a href="/tools/webp-to-avif/">WebP to AVIF</a>, <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, <a href="/tools/heic-to-png/">HEIC to PNG</a>, and the <a href="/tools/png-converter/">PNG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'avif-to-webp' => [
+    'name' => 'AVIF to WebP Converter',
+    'title' => 'AVIF to WebP Converter | Convert AVIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert AVIF images to WebP in your browser. Small files for your website, in the format every modern browser and most site builders accept. Files never leave your device. Free, no account needed.',
+    'h1' => 'AVIF to WebP Converter',
+    'lede' => 'Turn AVIF images into WebP files your website stack already accepts, right in your browser.',
+    'panel' => 'Pick some AVIFs',
+    'dropBold' => 'Drop AVIF images here',
+    'dropMeta' => 'AVIFs come in, WebPs go out. Other image types work too and also come out as WebP.',
+    'srcName' => 'AVIF', 'dstName' => 'WebP', 'mime' => 'image/webp', 'ext' => 'webp',
+    'dstNote' => 'Want JPG or PNG out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert AVIF to WebP',
+    'howtoDesc' => 'Turn an AVIF image into a WebP in your browser.',
+    'howtoSteps' => ['Drop an AVIF image into the converter.', 'Set the quality slider. The default keeps images looking the same.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the WebP.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn an AVIF into a WebP?', 'WebP is the website image format every modern browser and nearly every site builder, marketplace, and CMS already accepts. AVIF is newer, and plenty of upload pipelines still refuse it.', 'WebP is the website image format every modern browser and nearly every site builder, marketplace, and CMS already accepts. AVIF is newer, and plenty of upload pipelines still refuse it.'],
+      ['Does WebP keep transparency?', 'Yes. See-through areas stay see-through in WebP, and the quality slider controls how much detail is kept.', 'Yes. See-through areas stay see-through in WebP, and the quality slider controls how much detail is kept.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'AVIF to WebP, the short guide',
+    'guide' => [
+      ['Why make the switch', 'AVIF compresses a touch better than WebP, and then the real world gets a vote: site builders, ad platforms, and content tools that happily take WebP still balk at AVIF. Converting keeps the file small and makes it welcome in the places you actually publish.'],
+      ['What to check after converting', 'Open the WebP next to the AVIF once and look at edges and text. At the default quality they should match. If a graphic has fine lines, push the slider up a notch.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, <a href="/tools/png-to-avif/">PNG to AVIF</a>, <a href="/tools/webp-to-avif/">WebP to AVIF</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, and the <a href="/tools/webp-converter/">WebP Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'jpg-to-avif' => [
+    'name' => 'JPG to AVIF Converter',
+    'title' => 'JPG to AVIF Converter | Convert JPG Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert JPG images to AVIF in your browser. The smallest files modern browsers can show, for websites that accept AVIF. Files never leave your device. Free, no account needed.',
+    'h1' => 'JPG to AVIF Converter',
+    'lede' => 'Shrink JPGs hard. Turn them into AVIF files, right in your browser.',
+    'panel' => 'Pick some JPGs',
+    'dropBold' => 'Drop JPG images here',
+    'dropMeta' => 'JPGs come in, AVIFs go out. Other image types work too and also come out as AVIF.',
+    'srcName' => 'JPG', 'dstName' => 'AVIF', 'mime' => 'image/avif', 'ext' => 'avif',
+    'dstNote' => 'Want JPG, PNG, or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert JPG to AVIF',
+    'howtoDesc' => 'Turn a JPG image into an AVIF in your browser.',
+    'howtoSteps' => ['Drop a JPG image into the converter.', 'Set the quality slider. The default keeps photos looking the same.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the AVIF.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why turn a JPG into an AVIF?', 'AVIF makes a much smaller file than JPG at the same visible quality, so pages load faster. It is the pick for your own website when your hosting and tools accept AVIF.', 'AVIF makes a much smaller file than JPG at the same visible quality, so pages load faster. It is the pick for your own website when your hosting and tools accept AVIF.'],
+      ['Which browsers can make AVIF files?', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; WebP is the fallback that every browser writes.', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; <a href="/tools/jpg-to-webp/">WebP</a> is the fallback that every browser writes.'],
+      ['Will my photo look different?', 'At the default quality, no. The slider trades size for detail: lower for a smaller file, higher to keep faces and fine detail crisp.', 'At the default quality, no. The slider trades size for detail: lower for a smaller file, higher to keep faces and fine detail crisp.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'JPG to AVIF, the short guide',
+    'guide' => [
+      ['Why make the switch', 'AVIF is the newest of the web image formats and the stingiest with bytes: the same photo at the same visible quality lands well under the JPG size, and often under WebP too. For a photo-heavy page, that is real loading time back.'],
+      ['One honest caution', 'AVIF support is still spreading. Every current browser displays it, but plenty of apps, forms, and older tools refuse it, and some browsers cannot write it yet. Keep the JPG as your master copy, and publish the AVIF where you know it is welcome.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, <a href="/tools/png-to-avif/">PNG to AVIF</a>, <a href="/tools/webp-to-avif/">WebP to AVIF</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, and the <a href="/tools/jpg-converter/">JPG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'png-to-avif' => [
+    'name' => 'PNG to AVIF Converter',
+    'title' => 'PNG to AVIF Converter | Convert PNG Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert PNG images to AVIF in your browser. Heavy PNGs become small AVIF files for websites that accept them, with transparency kept. Files never leave your device. Free, no account needed.',
+    'h1' => 'PNG to AVIF Converter',
+    'lede' => 'Shrink heavy PNGs. Turn them into AVIF files, right in your browser.',
+    'panel' => 'Pick some PNGs',
+    'dropBold' => 'Drop PNG images here',
+    'dropMeta' => 'PNGs come in, AVIFs go out. Other image types work too and also come out as AVIF.',
+    'srcName' => 'PNG', 'dstName' => 'AVIF', 'mime' => 'image/avif', 'ext' => 'avif',
+    'dstNote' => 'Want PNG, JPG, or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert PNG to AVIF',
+    'howtoDesc' => 'Turn a PNG image into an AVIF in your browser.',
+    'howtoSteps' => ['Drop a PNG image into the converter.', 'Set the quality slider. The default keeps images looking the same.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the AVIF.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why turn a PNG into an AVIF?', 'PNG files are heavy, and AVIF carries the same picture at a fraction of the size. For images headed to a website that accepts AVIF, the page loads faster and the folder weighs less.', 'PNG files are heavy, and AVIF carries the same picture at a fraction of the size. For images headed to a website that accepts AVIF, the page loads faster and the folder weighs less.'],
+      ['Does AVIF keep transparency?', 'Yes. See-through areas stay see-through in AVIF, and the quality slider controls how much detail is kept.', 'Yes. See-through areas stay see-through in AVIF, and the quality slider controls how much detail is kept.'],
+      ['Which browsers can make AVIF files?', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; WebP is the fallback that every browser writes.', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; <a href="/tools/png-to-webp/">WebP</a> is the fallback that every browser writes.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'PNG to AVIF, the short guide',
+    'guide' => [
+      ['Why make the switch', 'PNG keeps every pixel, and product photos and screenshots can weigh megabytes each. AVIF was built to carry that same picture in far fewer bytes, transparency included. On a website that accepts it, the swap is close to free speed.'],
+      ['Set expectations first', 'AVIF is still the new kid: browsers display it, but plenty of apps and upload pipelines refuse it, and some browsers cannot write it yet. Keep the PNG as your master for editing, and publish the AVIF.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, <a href="/tools/webp-to-avif/">WebP to AVIF</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/png-to-jpg/">PNG to JPG</a>, and the <a href="/tools/png-converter/">PNG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'webp-to-avif' => [
+    'name' => 'WebP to AVIF Converter',
+    'title' => 'WebP to AVIF Converter | Convert WebP Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert WebP images to AVIF in your browser. Even smaller files for websites that accept AVIF, with transparency kept. Files never leave your device. Free, no account needed.',
+    'h1' => 'WebP to AVIF Converter',
+    'lede' => 'Squeeze WebP files further. Turn them into AVIF files, right in your browser.',
+    'panel' => 'Pick some WebPs',
+    'dropBold' => 'Drop WebP images here',
+    'dropMeta' => 'WebPs come in, AVIFs go out. Other image types work too and also come out as AVIF.',
+    'srcName' => 'WebP', 'dstName' => 'AVIF', 'mime' => 'image/avif', 'ext' => 'avif',
+    'dstNote' => 'Want WebP, PNG, or JPG out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert WebP to AVIF',
+    'howtoDesc' => 'Turn a WebP image into an AVIF in your browser.',
+    'howtoSteps' => ['Drop a WebP image into the converter.', 'Set the quality slider. The default keeps images looking the same.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the AVIF.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why turn a WebP into an AVIF?', 'AVIF usually squeezes the same picture smaller than WebP does. If your website stack accepts AVIF, the pages get lighter still.', 'AVIF usually squeezes the same picture smaller than WebP does. If your website stack accepts AVIF, the pages get lighter still.'],
+      ['Does AVIF keep transparency?', 'Yes. See-through areas stay see-through in AVIF, and the quality slider controls how much detail is kept.', 'Yes. See-through areas stay see-through in AVIF, and the quality slider controls how much detail is kept.'],
+      ['Which browsers can make AVIF files?', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so, and the WebP you started with is already a fine web format.', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so, and the WebP you started with is already a fine web format.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'WebP to AVIF, the short guide',
+    'guide' => [
+      ['Why make the switch', 'WebP already made your images small; AVIF is the next squeeze. At the same visible quality it usually lands smaller again, which adds up across a photo-heavy site. The trade is reach: WebP is accepted in more places today.'],
+      ['One honest caution', 'Converting from one compressed format to another cannot add detail back. Start from the best WebP you have, keep it as the master, and publish the AVIF only where you know it is welcome.'],
+      ['More converters', 'The <a href="/tools/avif-converter/">AVIF Converter</a> page lists every AVIF direction. Sibling pages: <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, <a href="/tools/jpg-to-avif/">JPG to AVIF</a>, <a href="/tools/png-to-avif/">PNG to AVIF</a>, <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, and the <a href="/tools/webp-converter/">WebP Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'gif-to-jpg' => [
+    'name' => 'GIF to JPG Converter',
+    'title' => 'GIF to JPG Converter | Convert GIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert GIF images to JPG in your browser. A still JPG from any GIF, in the format everything opens. Files never leave your device. Free, no account needed.',
+    'h1' => 'GIF to JPG Converter',
+    'lede' => 'Turn GIFs into JPG stills that open anywhere, right in your browser.',
+    'panel' => 'Pick some GIFs',
+    'dropBold' => 'Drop GIF images here',
+    'dropMeta' => 'GIFs come in, JPGs go out. Other image types work too and also come out as JPG.',
+    'srcName' => 'GIF', 'dstName' => 'JPG', 'mime' => 'image/jpeg', 'ext' => 'jpg',
+    'dstNote' => 'Want PNG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert GIF to JPG',
+    'howtoDesc' => 'Turn a GIF image into a JPG still in your browser.',
+    'howtoSteps' => ['Drop a GIF image into the converter.', 'Set the quality slider. The default suits most images.', 'Bum Bum converts the first frame right in your browser; your file never leaves your device.', 'Download the JPG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['What happens to an animated GIF?', 'You get a JPG of the first frame. JPG is a still format, so the animation stays behind in the GIF. For a moving result, the GIF to MP4 Converter keeps the motion as video.', 'You get a JPG of the first frame. JPG is a still format, so the animation stays behind in the GIF. For a moving result, the <a href="/tools/gif-to-mp4/">GIF to MP4 Converter</a> keeps the motion as video.'],
+      ['What happens to transparent parts of a GIF?', 'JPG has no transparency, so see-through areas come out white. If you need the transparency kept, convert to PNG instead.', 'JPG has no transparency, so see-through areas come out white. If you need the transparency kept, convert to <a href="/tools/gif-to-png/">PNG</a> instead.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'GIF to JPG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'Sometimes the job is a still: a thumbnail, a product shot, a frame for a document or a listing that refuses GIF outright. JPG opens everywhere and stays small, so pulling the first frame into a JPG ends the format argument.'],
+      ['Know what you are getting', 'An animated GIF becomes a still of its first frame. If the first frame is a fade-in or a title card, that is the picture you get. When the motion is the point, convert the GIF to MP4 instead and keep every frame.'],
+      ['More converters', 'The <a href="/tools/gif-converter/">GIF Converter</a> page lists every GIF direction. Sibling pages: <a href="/tools/gif-to-png/">GIF to PNG</a>, <a href="/tools/gif-to-webp/">GIF to WebP</a>, <a href="/tools/gif-to-mp4/">GIF to MP4</a>, <a href="/tools/mp4-to-gif/">MP4 to GIF</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, <a href="/tools/png-to-jpg/">PNG to JPG</a>, <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, and the <a href="/tools/jpg-converter/">JPG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'gif-to-png' => [
+    'name' => 'GIF to PNG Converter',
+    'title' => 'GIF to PNG Converter | Convert GIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert GIF images to PNG in your browser. A crisp still with transparency kept, in the format editors prefer. Files never leave your device. Free, no account needed.',
+    'h1' => 'GIF to PNG Converter',
+    'lede' => 'Turn GIFs into PNG stills that keep every pixel, right in your browser.',
+    'panel' => 'Pick some GIFs',
+    'dropBold' => 'Drop GIF images here',
+    'dropMeta' => 'GIFs come in, PNGs go out. Other image types work too and also come out as PNG.',
+    'srcName' => 'GIF', 'dstName' => 'PNG', 'mime' => 'image/png', 'ext' => 'png',
+    'dstNote' => 'Want JPG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert GIF to PNG',
+    'howtoDesc' => 'Turn a GIF image into a PNG still in your browser.',
+    'howtoSteps' => ['Drop a GIF image into the converter.', 'Bum Bum converts the first frame right in your browser; your file never leaves your device.', 'Download the PNG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['What happens to an animated GIF?', 'You get a PNG of the first frame. PNG is a still format, so the animation stays behind in the GIF. For a moving result, the GIF to MP4 Converter keeps the motion as video.', 'You get a PNG of the first frame. PNG is a still format, so the animation stays behind in the GIF. For a moving result, the <a href="/tools/gif-to-mp4/">GIF to MP4 Converter</a> keeps the motion as video.'],
+      ['Does PNG keep the GIF transparency?', 'Yes. See-through areas stay see-through in PNG, which is one of the main reasons to pick it over JPG.', 'Yes. See-through areas stay see-through in PNG, which is one of the main reasons to pick it over JPG.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'GIF to PNG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'GIF is an old format with a small color palette, and plenty of editors and design tools would rather have a PNG. Converting gives you a still that keeps its transparency, edits cleanly, and can be saved again and again with nothing more thrown away.'],
+      ['Know what you are getting', 'An animated GIF becomes a still of its first frame. If the first frame is a fade-in or a title card, that is the picture you get. When the motion is the point, convert the GIF to MP4 instead and keep every frame.'],
+      ['More converters', 'The <a href="/tools/gif-converter/">GIF Converter</a> page lists every GIF direction. Sibling pages: <a href="/tools/gif-to-jpg/">GIF to JPG</a>, <a href="/tools/gif-to-webp/">GIF to WebP</a>, <a href="/tools/gif-to-mp4/">GIF to MP4</a>, <a href="/tools/mp4-to-gif/">MP4 to GIF</a>, <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, and the <a href="/tools/png-converter/">PNG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'gif-to-webp' => [
+    'name' => 'GIF to WebP Converter',
+    'title' => 'GIF to WebP Converter | Convert GIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert GIF images to WebP in your browser. A much smaller still for your website, with transparency kept. Files never leave your device. Free, no account needed.',
+    'h1' => 'GIF to WebP Converter',
+    'lede' => 'Turn GIFs into small WebP stills for your website, right in your browser.',
+    'panel' => 'Pick some GIFs',
+    'dropBold' => 'Drop GIF images here',
+    'dropMeta' => 'GIFs come in, WebPs go out. Other image types work too and also come out as WebP.',
+    'srcName' => 'GIF', 'dstName' => 'WebP', 'mime' => 'image/webp', 'ext' => 'webp',
+    'dstNote' => 'Want JPG or PNG out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert GIF to WebP',
+    'howtoDesc' => 'Turn a GIF image into a WebP still in your browser.',
+    'howtoSteps' => ['Drop a GIF image into the converter.', 'Set the quality slider. The default keeps images looking the same.', 'Bum Bum converts the first frame right in your browser; your file never leaves your device.', 'Download the WebP.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['What happens to an animated GIF?', 'You get a WebP of the first frame, as a still. This page makes stills; for a moving result, the GIF to MP4 Converter keeps the motion as video.', 'You get a WebP of the first frame, as a still. This page makes stills; for a moving result, the <a href="/tools/gif-to-mp4/">GIF to MP4 Converter</a> keeps the motion as video.'],
+      ['Does WebP keep the GIF transparency?', 'Yes. See-through areas stay see-through in WebP, and the quality slider controls how much detail is kept.', 'Yes. See-through areas stay see-through in WebP, and the quality slider controls how much detail is kept.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'GIF to WebP, the short guide',
+    'guide' => [
+      ['Why make the switch', 'A GIF used as a still image is carrying a heavy old format for a light job. WebP holds the same picture at a fraction of the size, transparency included, which is why websites use it. Same picture, much lighter page.'],
+      ['Know what you are getting', 'An animated GIF becomes a still of its first frame on this page. If the first frame is a fade-in or a title card, that is the picture you get. When the motion is the point, convert the GIF to MP4 instead and keep every frame.'],
+      ['More converters', 'The <a href="/tools/gif-converter/">GIF Converter</a> page lists every GIF direction. Sibling pages: <a href="/tools/gif-to-jpg/">GIF to JPG</a>, <a href="/tools/gif-to-png/">GIF to PNG</a>, <a href="/tools/gif-to-mp4/">GIF to MP4</a>, <a href="/tools/mp4-to-gif/">MP4 to GIF</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, and the <a href="/tools/webp-converter/">WebP Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'bmp-to-jpg' => [
+    'name' => 'BMP to JPG Converter',
+    'title' => 'BMP to JPG Converter | Convert BMP Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert BMP images to JPG in your browser. Huge old bitmap files become small JPGs that open and send anywhere. Files never leave your device. Free, no account needed.',
+    'h1' => 'BMP to JPG Converter',
+    'lede' => 'Turn heavy BMP bitmaps into small JPGs, right in your browser.',
+    'panel' => 'Pick some BMPs',
+    'dropBold' => 'Drop BMP images here',
+    'dropMeta' => 'BMPs come in, JPGs go out. Other image types work too and also come out as JPG.',
+    'srcName' => 'BMP', 'dstName' => 'JPG', 'mime' => 'image/jpeg', 'ext' => 'jpg',
+    'dstNote' => 'Want PNG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert BMP to JPG',
+    'howtoDesc' => 'Turn a BMP image into a JPG in your browser.',
+    'howtoSteps' => ['Drop a BMP image into the converter.', 'Set the quality slider. The default suits most images.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the JPG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn a BMP into a JPG?', 'BMP files are enormous, because the format barely compresses anything, and many upload forms refuse them. A JPG carries the same picture at a small fraction of the size and opens everywhere.', 'BMP files are enormous, because the format barely compresses anything, and many upload forms refuse them. A JPG carries the same picture at a small fraction of the size and opens everywhere.'],
+      ['How much smaller will the JPG be?', 'A lot. BMP screenshots and scans often shrink to a twentieth of their size or less at the default quality, and they look the same on screen.', 'A lot. BMP screenshots and scans often shrink to a twentieth of their size or less at the default quality, and they look the same on screen.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'BMP to JPG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'BMP is the bitmap format Windows grew up with: honest pixels and almost no compression, which means a simple screenshot can weigh ten megabytes. Email, forms, and listings all push back on files like that. JPG keeps the picture and drops the weight.'],
+      ['Picking a quality', 'The default 90% suits screenshots and scans: visibly the same picture, a fraction of the size. Push toward 100% if the image is headed for further editing, and keep the BMP as the master copy.'],
+      ['More converters', 'Sibling pages: <a href="/tools/bmp-to-png/">BMP to PNG</a>, <a href="/tools/bmp-to-webp/">BMP to WebP</a>, <a href="/tools/png-to-jpg/">PNG to JPG</a>, <a href="/tools/webp-to-jpg/">WebP to JPG</a>, <a href="/tools/gif-to-jpg/">GIF to JPG</a>, <a href="/tools/avif-to-jpg/">AVIF to JPG</a>, <a href="/tools/heic-to-jpg/">HEIC to JPG</a>, and the <a href="/tools/jpg-converter/">JPG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'bmp-to-png' => [
+    'name' => 'BMP to PNG Converter',
+    'title' => 'BMP to PNG Converter | Convert BMP Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert BMP images to PNG in your browser. Every pixel kept, in the format modern editors and forms accept. Files never leave your device. Free, no account needed.',
+    'h1' => 'BMP to PNG Converter',
+    'lede' => 'Turn BMP bitmaps into PNGs that keep every pixel, right in your browser.',
+    'panel' => 'Pick some BMPs',
+    'dropBold' => 'Drop BMP images here',
+    'dropMeta' => 'BMPs come in, PNGs go out. Other image types work too and also come out as PNG.',
+    'srcName' => 'BMP', 'dstName' => 'PNG', 'mime' => 'image/png', 'ext' => 'png',
+    'dstNote' => 'Want JPG or WebP out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert BMP to PNG',
+    'howtoDesc' => 'Turn a BMP image into a PNG in your browser.',
+    'howtoSteps' => ['Drop a BMP image into the converter.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the PNG.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn a BMP into a PNG?', 'PNG is the modern home for pixel-perfect images: editors, forms, and websites accept it, and it compresses honestly, so the file shrinks while every pixel survives. BMP barely compresses and plenty of tools refuse it.', 'PNG is the modern home for pixel-perfect images: editors, forms, and websites accept it, and it compresses honestly, so the file shrinks while every pixel survives. BMP barely compresses and plenty of tools refuse it.'],
+      ['Will the picture change?', 'No. Both formats keep every pixel, so the PNG looks exactly like the BMP. It will usually be much smaller, because PNG compresses and BMP mostly does not.', 'No. Both formats keep every pixel, so the PNG looks exactly like the BMP. It will usually be much smaller, because PNG compresses and BMP mostly does not.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'BMP to PNG, the short guide',
+    'guide' => [
+      ['Why make the switch', 'BMP and PNG both keep every pixel; PNG just stores them far more cleverly and is accepted everywhere modern. Converting is the rare upgrade with no downside: same picture, smaller file, wider welcome.'],
+      ['When to pick JPG instead', 'If the image is a photo and the destination is email or an upload form, JPG shrinks it much further and nobody can tell the difference on screen. PNG is the pick when the pixels themselves matter: screenshots with text, diagrams, and anything headed for editing.'],
+      ['More converters', 'Sibling pages: <a href="/tools/bmp-to-jpg/">BMP to JPG</a>, <a href="/tools/bmp-to-webp/">BMP to WebP</a>, <a href="/tools/webp-to-png/">WebP to PNG</a>, <a href="/tools/jpg-to-png/">JPG to PNG</a>, <a href="/tools/gif-to-png/">GIF to PNG</a>, <a href="/tools/avif-to-png/">AVIF to PNG</a>, <a href="/tools/heic-to-png/">HEIC to PNG</a>, and the <a href="/tools/png-converter/">PNG Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
+  'bmp-to-webp' => [
+    'name' => 'BMP to WebP Converter',
+    'title' => 'BMP to WebP Converter | Convert BMP Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert BMP images to WebP in your browser. Giant bitmap files become small WebP images for your website. Files never leave your device. Free, no account needed.',
+    'h1' => 'BMP to WebP Converter',
+    'lede' => 'Turn giant BMP bitmaps into small WebP files for your website, right in your browser.',
+    'panel' => 'Pick some BMPs',
+    'dropBold' => 'Drop BMP images here',
+    'dropMeta' => 'BMPs come in, WebPs go out. Other image types work too and also come out as WebP.',
+    'srcName' => 'BMP', 'dstName' => 'WebP', 'mime' => 'image/webp', 'ext' => 'webp',
+    'dstNote' => 'Want JPG or PNG out instead? The <a href="/tools/image-converter/">Image Converter</a> runs every direction.',
+    'howtoName' => 'How to convert BMP to WebP',
+    'howtoDesc' => 'Turn a BMP image into a WebP in your browser.',
+    'howtoSteps' => ['Drop a BMP image into the converter.', 'Set the quality slider. The default keeps images looking the same.', 'Bum Bum converts it right in your browser; your file never leaves your device.', 'Download the WebP.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my images upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['Why would I turn a BMP into a WebP?', 'BMP files are far too heavy for a website. WebP carries the same picture at a small fraction of the size, so pages load faster and image folders stay light.', 'BMP files are far too heavy for a website. WebP carries the same picture at a small fraction of the size, so pages load faster and image folders stay light.'],
+      ['How much smaller will the WebP be?', 'Often a tenth of the BMP size or less at the default quality. BMP barely compresses at all, so almost any modern format is a dramatic shrink.', 'Often a tenth of the BMP size or less at the default quality. BMP barely compresses at all, so almost any modern format is a dramatic shrink.'],
+      ['Can I convert a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'BMP to WebP, the short guide',
+    'guide' => [
+      ['Why make the switch', 'A BMP on a website is a brick in the page: megabytes where kilobytes would do. WebP was built for exactly this rescue, holding the picture at a size browsers love. If the BMPs came from an old scanner or an old Windows app, this is the fastest way to make them web-ready.'],
+      ['What to check after converting', 'Open the WebP next to the BMP once and look at edges and text. At the default quality they should match. Keep the BMP as the master copy if you ever need the original pixels back.'],
+      ['More converters', 'Sibling pages: <a href="/tools/bmp-to-jpg/">BMP to JPG</a>, <a href="/tools/bmp-to-png/">BMP to PNG</a>, <a href="/tools/png-to-webp/">PNG to WebP</a>, <a href="/tools/jpg-to-webp/">JPG to WebP</a>, <a href="/tools/gif-to-webp/">GIF to WebP</a>, <a href="/tools/avif-to-webp/">AVIF to WebP</a>, and the <a href="/tools/webp-converter/">WebP Converter</a> hub. The <a href="/tools/image-converter/">Image Converter</a> runs every direction with a picker.'],
+    ],
+  ],
 ];
 $bbSlug = isset($bbImageMode) && isset($bbModes[$bbImageMode]) ? $bbImageMode : 'image-converter';
 $bbM = $bbModes[$bbSlug];
@@ -248,7 +587,7 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <input type="file" id="fileInput" accept="image/*" multiple class="hidden">
 <div class="btnrow"><button type="button" class="button secondary" id="btnPick">Choose images</button></div>
 <div class="controls">
-<?php if (!$bbLocked): ?><div><label>Convert to<select id="formatSel"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></label></div>
+<?php if (!$bbLocked): ?><div><label>Convert to<select id="formatSel"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option><option value="image/avif">AVIF</option></select></label></div>
 <div id="qualityWrap"><label>Quality: <span id="qualityVal">90</span>%<input type="range" id="qualityRange" min="10" max="100" step="5" value="90"></label><p class="time-hint">PNG is always lossless, so quality only applies to JPG and WebP.</p></div>
 <?php else: ?><div><label>Convert to</label><p style="margin:6px 0 0;font-weight:800"><?= htmlspecialchars($bbM['dstName']) ?></p><p class="time-hint"><?= $bbM['dstNote'] ?></p></div>
 <?php if ($bbM['mime'] === 'image/png'): ?><div><label>Quality</label><p class="time-hint" style="margin-top:6px">PNG is lossless, so there is no quality setting. What goes in is what comes out, pixel for pixel.</p></div>
@@ -289,7 +628,7 @@ const formatSel=document.querySelector('#formatSel'),qualityRange=document.query
 const convertBtn=document.querySelector('#convertBtn'),clearBtn=document.querySelector('#clearBtn'),resultList=document.querySelector('#resultList');
 const convProgress=document.querySelector('#convProgress'),barFill=document.querySelector('#barFill'),progText=document.querySelector('#progText');
 let files=[],convKey=0;
-const EXT={'image/png':'png','image/jpeg':'jpg','image/webp':'webp'};
+const EXT={'image/png':'png','image/jpeg':'jpg','image/webp':'webp','image/avif':'avif'};
 const LOCKED=BB_LOCKED_MIME?{mime:BB_LOCKED_MIME,ext:BB_LOCKED_EXT}:null;
 
 function refreshButtons(){convertBtn.classList.toggle('hidden',!files.length);clearBtn.classList.toggle('hidden',!files.length && !resultList.children.length);convertBtn.textContent=files.length>1?('Convert '+files.length+' images'):('Convert this image')}
@@ -312,7 +651,7 @@ window.__bbCaptureHandoff=function(f){addFiles([f]);};
 clearBtn.addEventListener('click',()=>{files=[];resultList.innerHTML='';convError.textContent='';refreshButtons()});
 
 function loadImage(f){return new Promise((res,rej)=>{const url=URL.createObjectURL(f);const img=new Image();img.onload=()=>{URL.revokeObjectURL(url);res(img)};img.onerror=()=>{URL.revokeObjectURL(url);rej(new Error('decode'))};img.src=url})}
-function convertOne(img,mime,quality){return new Promise((res,rej)=>{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const ctx=c.getContext('2d');if(mime==='image/jpeg'){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height)}ctx.drawImage(img,0,0);c.toBlob(b=>{b?res(b):rej(new Error('encode'))},mime,quality)})}
+function convertOne(img,mime,quality){return new Promise((res,rej)=>{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const ctx=c.getContext('2d');if(mime==='image/jpeg'){ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height)}ctx.drawImage(img,0,0);c.toBlob(b=>{if(!b||(b.type&&b.type!==mime))rej(new Error('encode'));else res(b)},mime,quality)})}
 
 convertBtn.addEventListener('click',async()=>{
   if(!files.length)return;
@@ -339,7 +678,7 @@ convertBtn.addEventListener('click',async()=>{
       okCount++;
     }catch(e){
       if(e.message==='actions'){blocked=true;row.innerHTML='<div class="grow"><b>'+esc(f.name)+'</b><br><span class="meta">Something stopped that job. Try again?</span></div>';resultList.appendChild(row);break}
-      row.innerHTML='<div class="grow"><b>'+esc(f.name)+'</b><br><span class="meta">Bum Bum could not read that file. Try a PNG or JPG?</span></div>';resultList.appendChild(row);
+      row.innerHTML='<div class="grow"><b>'+esc(f.name)+'</b><br><span class="meta">'+(LOCKED&&LOCKED.ext==='avif'?'Your browser cannot write AVIF files. Chrome can, or use the Image Converter and pick WebP instead.':'Bum Bum could not read that file. Try a PNG or JPG?')+'</span></div>';resultList.appendChild(row);
     }
   }
   barFill.style.width='100%';progText.textContent=blocked?'Stopped.':'Done.';
