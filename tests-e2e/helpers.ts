@@ -4,7 +4,7 @@ import { join } from 'node:path';
 export const FIXTURES = join(__dirname, 'fixtures');
 export const fixture = (name: string) => join(FIXTURES, name);
 
-/** The 40 live tools, mirroring hostinger/public_html/tools/registry.json.
+/** The 51 live tools, mirroring hostinger/public_html/tools/registry.json.
  *  `primary` is each page's primary control (real id from the page source).
  *  Day Log is accounts-only: for a guest its primary control is the
  *  sign-in CTA, which is all a signed-out visitor ever sees. */
@@ -50,6 +50,17 @@ export const TOOLS: ToolDef[] = [
   { key: 'mp4-to-gif', name: 'MP4 to GIF Converter', url: '/tools/mp4-to-gif/', primary: '#vcDrop' },
   { key: 'zoom-in-on-photo', name: 'Zoom In On Photo', url: '/tools/zoom-in-on-photo/', primary: '#dropzone' },
   { key: 'mp3-tag-editor', name: 'MP3 Tag Editor', url: '/tools/mp3-tag-editor/', primary: '#dropzone' },
+  { key: 'image-compressor', name: 'Image Compressor', url: '/tools/image-compressor/', primary: '#dropzone' },
+  { key: 'resize-image', name: 'Resize Image', url: '/tools/resize-image/', primary: '#dropzone' },
+  { key: 'rotate-image', name: 'Rotate Image', url: '/tools/rotate-image/', primary: '#dropzone' },
+  { key: 'flip-image', name: 'Flip Image', url: '/tools/flip-image/', primary: '#dropzone' },
+  { key: 'svg-to-png', name: 'SVG to PNG', url: '/tools/svg-to-png/', primary: '#dropzone' },
+  { key: 'gif-to-mp4', name: 'GIF to MP4 Converter', url: '/tools/gif-to-mp4/', primary: '#vcDrop' },
+  { key: 'webm-to-mp4', name: 'WebM to MP4 Converter', url: '/tools/webm-to-mp4/', primary: '#vcDrop' },
+  { key: 'mov-to-mp4', name: 'MOV to MP4 Converter', url: '/tools/mov-to-mp4/', primary: '#vcDrop' },
+  { key: 'webm-to-gif', name: 'WebM to GIF Converter', url: '/tools/webm-to-gif/', primary: '#vcDrop' },
+  { key: 'mp4-to-mp3', name: 'MP4 to MP3 Converter', url: '/tools/mp4-to-mp3/', primary: '#vcDrop' },
+  { key: 'mp4-to-wav', name: 'MP4 to WAV Converter', url: '/tools/mp4-to-wav/', primary: '#vcDrop' },
 ];
 
 /** Social links every footer (Next chrome AND the PHP tool-page footer)
