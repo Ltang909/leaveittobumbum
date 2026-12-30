@@ -58,6 +58,42 @@ $bbImgPdfModes = [
       'Working through this converter\'s family: <a href="/tools/jpg-to-pdf/">JPG to PDF</a> and <a href="/tools/png-to-pdf/">PNG to PDF</a> are the same tool preset for other formats, <a href="/tools/image-to-pdf/">Image to PDF</a> takes any mix, and <a href="/tools/pdf-to-image/">PDF to Image</a> runs the trip in reverse. Your files stay on your device in all of them.',
     ],
   ],
+  'avif' => [
+    'name' => 'AVIF to PDF',
+    'title' => 'AVIF to PDF Converter | Turn AVIF Images into One PDF in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Free AVIF to PDF converter that runs in your browser. Drop in AVIF images, set the order, pick a page size, and download one PDF. No sign-up, and your images never leave your device.',
+    'h1' => 'Free AVIF to PDF Converter',
+    'lede' => 'Your AVIF images, gathered into one PDF. Bum Bum builds it right in your browser. Free, no sign-up needed.',
+    'dropBold' => 'Drop your AVIF images here',
+    'accept' => 'image/avif,image/png,image/jpeg,.avif,.png,.jpg,.jpeg',
+    'faq' => [
+      ['Which image types can I use?', 'AVIF first of all. PNG and JPG images work too and are placed in the same PDF. iPhone HEIC photos need the <a href="/tools/heic-to-jpg/">HEIC to JPG converter</a> first, since browsers cannot open HEIC on their own.'],
+      ['How are AVIF images placed in the PDF?', 'PDF cannot hold AVIF data directly, so each AVIF is decoded in your browser and placed losslessly, pixel for pixel, at full quality. The PDF looks exactly like the images you dropped in.'],
+    ],
+    'guide' => [
+      'AVIF is the newest image format going, and plenty of forms, clients, and older tools still refuse it outright. When the ask is one PDF, this converter gathers your AVIF images into a single file, in the order you set, without sending any of it to a server.',
+      'Picking a page size: choose Fit to image when the PDF is headed for a screen, since every page matches its picture and nothing gets padded. Choose A4 or Letter when the file will be printed or attached to a form, since uniform pages print cleanly and wide images turn sideways instead of shrinking into a corner.',
+      'Working through this converter\'s family: <a href="/tools/jpg-to-pdf/">JPG to PDF</a> and <a href="/tools/png-to-pdf/">PNG to PDF</a> are the same tool preset for other formats, <a href="/tools/image-to-pdf/">Image to PDF</a> takes any mix, and <a href="/tools/pdf-to-image/">PDF to Image</a> runs the trip in reverse. Your files stay on your device in all of them.',
+    ],
+  ],
+  'bmp' => [
+    'name' => 'BMP to PDF',
+    'title' => 'BMP to PDF Converter | Turn BMP Images into One PDF in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Free BMP to PDF converter that runs in your browser. Drop in BMP images, set the order, pick a page size, and download one PDF. No sign-up, and your images never leave your device.',
+    'h1' => 'Free BMP to PDF Converter',
+    'lede' => 'Your BMP images, gathered into one PDF. Bum Bum builds it right in your browser. Free, no sign-up needed.',
+    'dropBold' => 'Drop your BMP images here',
+    'accept' => 'image/bmp,image/x-ms-bmp,image/png,image/jpeg,.bmp,.png,.jpg,.jpeg',
+    'faq' => [
+      ['Which image types can I use?', 'BMP first of all. PNG and JPG images work too and are placed in the same PDF. iPhone HEIC photos need the <a href="/tools/heic-to-jpg/">HEIC to JPG converter</a> first, since browsers cannot open HEIC on their own.'],
+      ['How are BMP images placed in the PDF?', 'PDF cannot hold BMP data directly, so each BMP is decoded in your browser and placed losslessly, pixel for pixel, at full quality. The PDF looks exactly like the images you dropped in, and usually weighs far less than the BMPs did.'],
+    ],
+    'guide' => [
+      'BMP files pile up from scanners, screenshots, and older Windows apps, and each one weighs a ton. When a form, a client, or an application asks for one PDF, this converter gathers the pile into a single file, in the order you set, without sending any of it to a server.',
+      'Picking a page size: choose Fit to image when the PDF is headed for a screen, since every page matches its picture and nothing gets padded. Choose A4 or Letter when the file will be printed or attached to a form, since uniform pages print cleanly and wide images turn sideways instead of shrinking into a corner.',
+      'Working through this converter\'s family: <a href="/tools/jpg-to-pdf/">JPG to PDF</a> and <a href="/tools/png-to-pdf/">PNG to PDF</a> are the same tool preset for other formats, <a href="/tools/image-to-pdf/">Image to PDF</a> takes any mix, and <a href="/tools/pdf-to-image/">PDF to Image</a> runs the trip in reverse. Your files stay on your device in all of them.',
+    ],
+  ],
 ];
 $bbImgPdfMode = isset($bbImgPdfMode) && isset($bbImgPdfModes[$bbImgPdfMode]) ? $bbImgPdfMode : 'png';
 $bbM = $bbImgPdfModes[$bbImgPdfMode];

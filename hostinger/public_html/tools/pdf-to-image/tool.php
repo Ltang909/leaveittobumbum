@@ -113,11 +113,41 @@ $bbModes = [
       ['The rest of the family', '<a href="/tools/pdf-to-image/">PDF to Image</a> makes JPG, PNG, or WebP from the same PDF with a format picker. Sibling pages: <a href="/tools/pdf-to-jpg/">PDF to JPG</a> and <a href="/tools/pdf-to-png/">PDF to PNG</a>. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every PDF conversion in one place, and <a href="/tools/jpg-to-pdf/">JPG to PDF</a> runs the trip in reverse.'],
     ],
   ],
+  'pdf-to-avif' => [
+    'name' => 'PDF to AVIF Converter',
+    'title' => 'PDF to AVIF Converter | Turn PDF Pages Into AVIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Turn every page of a PDF into a tiny AVIF image, right in your browser. One image per page, the smallest files going. Files never leave your device. Free, no account needed.',
+    'h1' => 'PDF to AVIF Converter',
+    'lede' => 'Every page of your PDF, as a tiny AVIF image. Converted in your browser, no uploads.',
+    'dropBold' => 'Drop PDFs here',
+    'dropTail' => 'Every page becomes an AVIF.',
+    'dstName' => 'AVIF', 'mime' => 'image/avif', 'ext' => 'avif',
+    'dstNote' => 'This page makes AVIFs. <a href="/tools/pdf-to-image/">PDF to Image</a> also makes JPG, PNG, and WebP.',
+    'howtoName' => 'How to convert PDF to AVIF',
+    'howtoDesc' => 'Turn every page of a PDF into an AVIF image.',
+    'howtoSteps' => ['Drop a PDF into the converter.', 'Pick a resolution and quality.', 'Bum Bum converts every page right in your browser; your file never leaves your device.', 'Download each page, or grab them all in a zip.'],
+    'faq' => [
+      ['Do I need an account?', 'No. Convert as a guest. It is free, with no limits. See pricing: https://leaveittobumbum.com/pricing/.', 'No. Convert as a guest. It is free, with no limits. <a href="/pricing/">See pricing</a>.'],
+      ['Do my PDFs upload anywhere?', 'No. Your files never leave your device. Conversion happens right in your browser.', 'No. Your files never leave your device. Conversion happens right in your browser.'],
+      ['What do I get from a multi-page PDF?', 'One AVIF per page, in order. Download each page on its own, or grab them all together in a zip file.', 'One AVIF per page, in order. Download each page on its own, or grab them all together in a zip file.'],
+      ['Why AVIF?', 'AVIF makes the smallest image files of the four, which suits document pages headed for a website. Every current browser displays AVIF, but plenty of apps and forms still refuse it; for those, JPG is the safer pick.', 'Why AVIF? AVIF makes the smallest image files of the four, which suits document pages headed for a website. Every current browser displays AVIF, but plenty of apps and forms still refuse it; for those, <a href="/tools/pdf-to-jpg/">JPG</a> is the safer pick.'],
+      ['Which browsers can make AVIF files?', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; the PDF to WebP page is the fallback every browser can write.', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the converter will say so; the <a href="/tools/pdf-to-webp/">PDF to WebP</a> page is the fallback every browser can write.'],
+      ['Which resolution should I pick?', 'Standard is plenty for forms and uploads. High is the pick for anything printed or read closely, and Extra high is for pages with small print. Bigger means bigger files.', 'Standard is plenty for forms and uploads. High is the pick for anything printed or read closely, and Extra high is for pages with small print. Bigger means bigger files.'],
+      ['Why did my PDF fail?', 'Usually because it is password-protected or damaged. Unlock it with the password in your usual PDF app, save an unprotected copy, and drop that in.', 'Usually because it is password-protected or damaged. Unlock it with the password in your usual PDF app, save an unprotected copy, and drop that in.'],
+    ],
+    'guideTitle' => 'PDF to AVIF, the short guide',
+    'guide' => [
+      ['How it works here', 'Each page of your PDF is drawn in your browser at the resolution you pick, then saved as an AVIF. Your file never leaves your device: there is no upload, no server copy, and nothing to delete afterwards. Multi-page PDFs come out as one AVIF per page, in order, with a zip when you want them all at once.'],
+      ['When AVIF is the right call', 'Pick AVIF when the pages are headed for your own website and every kilobyte counts: a scanned menu, a price sheet, a document preview in an article. When the page is headed for a form, an email, or someone else\'s older app, JPG is accepted in more places.'],
+      ['The rest of the family', '<a href="/tools/pdf-to-image/">PDF to Image</a> makes JPG, PNG, or WebP from the same PDF with a format picker. Sibling pages: <a href="/tools/pdf-to-jpg/">PDF to JPG</a>, <a href="/tools/pdf-to-png/">PDF to PNG</a>, and <a href="/tools/pdf-to-webp/">PDF to WebP</a>. The <a href="/tools/pdf-converter/">PDF Converter</a> page lists every PDF conversion in one place, and <a href="/tools/jpg-to-pdf/">JPG to PDF</a> runs the trip in reverse.'],
+    ],
+  ],
 ];
 $bbSlug = 'pdf-to-image';
 if (isset($bbPdfMode) && $bbPdfMode === 'jpg') $bbSlug = 'pdf-to-jpg';
 if (isset($bbPdfMode) && $bbPdfMode === 'png') $bbSlug = 'pdf-to-png';
 if (isset($bbPdfMode) && $bbPdfMode === 'webp') $bbSlug = 'pdf-to-webp';
+if (isset($bbPdfMode) && $bbPdfMode === 'avif') $bbSlug = 'pdf-to-avif';
 $bbM = $bbModes[$bbSlug];
 $bbLocked = $bbSlug !== 'pdf-to-image';
 $bbUrl = 'https://leaveittobumbum.com/tools/' . $bbSlug . '/';
@@ -237,7 +267,7 @@ const formatSel=document.querySelector('#formatSel'),scaleSel=document.querySele
 const convertBtn=document.querySelector('#convertBtn'),clearBtn=document.querySelector('#clearBtn'),resultList=document.querySelector('#resultList');
 const convProgress=document.querySelector('#convProgress'),barFill=document.querySelector('#barFill'),progText=document.querySelector('#progText');
 let files=[],convKey=0;
-const EXT={'image/jpeg':'jpg','image/png':'png','image/webp':'webp'};
+const EXT={'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/avif':'avif'};
 if(BB_LOCKED_MIME==='image/png'&&qualityWrap)qualityWrap.style.opacity='0.45';
 
 function refreshButtons(){convertBtn.classList.toggle('hidden',!files.length);clearBtn.classList.toggle('hidden',!files.length && !resultList.children.length);convertBtn.textContent=files.length>1?('Convert '+files.length+' PDFs'):('Convert this PDF')}

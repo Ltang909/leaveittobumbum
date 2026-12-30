@@ -24,6 +24,7 @@ $bbHubs = [
         ['/tools/avif-to-png/', 'AVIF to PNG Converter', 'Turn AVIF images into PNGs that keep every pixel.'],
         ['/tools/gif-to-png/', 'GIF to PNG Converter', 'Turn GIF images into PNG stills that keep transparency.'],
         ['/tools/bmp-to-png/', 'BMP to PNG Converter', 'Turn BMP bitmaps into PNGs that keep every pixel.'],
+        ['/tools/ico-to-png/', 'ICO to PNG Converter', 'Pull the picture out of a Windows icon or favicon.'],
       ]],
       ['The full tool', [
         ['/tools/image-converter/', 'Image Converter', 'Any image in, PNG, JPG, or WebP out, with a format picker for anything outside the preset pages.'],
@@ -53,6 +54,7 @@ $bbHubs = [
         ['/tools/jpg-to-webp/', 'JPG to WebP Converter', 'Turn JPG photos into smaller WebP files for your website.'],
         ['/tools/avif-to-webp/', 'AVIF to WebP Converter', 'Turn AVIF images into WebP files your website stack accepts.'],
         ['/tools/gif-to-webp/', 'GIF to WebP Converter', 'Turn GIF images into small WebP stills for your website.'],
+        ['/tools/gif-to-avif/', 'GIF to AVIF Converter', 'Turn GIF images into tiny AVIF stills, transparency kept.'],
         ['/tools/bmp-to-webp/', 'BMP to WebP Converter', 'Turn giant BMP bitmaps into small WebP files.'],
         ['/tools/jpg-to-pdf/', 'JPG to PDF', 'Gather JPG images into one tidy PDF, in your order.'],
         ['/tools/jpg-to-avif/', 'JPG to AVIF Converter', 'Turn JPG photos into small AVIF files for websites that accept them.'],
@@ -95,6 +97,7 @@ $bbHubs = [
       ['Convert to WebP', [
         ['/tools/png-to-webp/', 'PNG to WebP Converter', 'Turn PNG images into much smaller WebP files for your website.'],
         ['/tools/jpg-to-webp/', 'JPG to WebP Converter', 'Turn JPG photos into smaller WebP files for your website.'],
+        ['/tools/heic-to-webp/', 'HEIC to WebP Converter', 'Turn iPhone HEIC photos into small WebP files for your website.'],
       ]],
       ['The full tool', [
         ['/tools/image-converter/', 'Image Converter', 'Any image in, PNG, JPG, or WebP out, with a format picker for anything outside the preset pages.'],
@@ -122,6 +125,7 @@ $bbHubs = [
         ['/tools/heic-to-jpg/', 'HEIC to JPG Converter', 'Turn iPhone HEIC photos into JPGs that open anywhere.'],
         ['/tools/heic-to-png/', 'HEIC to PNG Converter', 'Turn iPhone HEIC photos into PNGs that keep every pixel.'],
         ['/tools/heic-to-pdf/', 'HEIC to PDF Converter', 'Turn a set of iPhone HEIC photos into one tidy PDF.'],
+        ['/tools/heic-to-webp/', 'HEIC to WebP Converter', 'Turn iPhone HEIC photos into small WebP files for your website.'],
         ['/tools/png-to-pdf/', 'PNG to PDF Converter', 'Gather PNG images into one tidy PDF, in your order.'],
         ['/tools/webp-to-pdf/', 'WebP to PDF Converter', 'Gather WebP images into one tidy PDF, in your order.'],
         ['/tools/gif-to-pdf/', 'GIF to PDF Converter', 'Gather GIF images into one tidy PDF, in your order.'],
@@ -153,17 +157,23 @@ $bbHubs = [
         ['/tools/pdf-to-jpg/', 'PDF to JPG Converter', 'Turn PDF pages into JPG images, one per page.'],
         ['/tools/pdf-to-png/', 'PDF to PNG Converter', 'Turn PDF pages into crisp PNG images, one per page.'],
         ['/tools/pdf-to-webp/', 'PDF to WebP Converter', 'Turn PDF pages into small WebP images, one per page.'],
+        ['/tools/pdf-to-avif/', 'PDF to AVIF Converter', 'Turn PDF pages into tiny AVIF images, one per page.'],
       ]],
       ['Convert to PDF', [
         ['/tools/image-to-pdf/', 'Image to PDF', 'Gather JPG, PNG, WebP, GIF, or BMP images into one tidy PDF, in your order.'],
         ['/tools/jpg-to-pdf/', 'JPG to PDF', 'Gather JPG and PNG images into one tidy PDF, in your order.'],
         ['/tools/heic-to-pdf/', 'HEIC to PDF Converter', 'Turn a set of iPhone HEIC photos into one tidy PDF.'],
+        ['/tools/avif-to-pdf/', 'AVIF to PDF Converter', 'Gather AVIF images into one tidy PDF, in your order.'],
+        ['/tools/bmp-to-pdf/', 'BMP to PDF Converter', 'Gather BMP images into one tidy PDF, in your order.'],
+        ['/tools/heic-to-webp/', 'HEIC to WebP Converter', 'Turn iPhone HEIC photos into small WebP files for your website.'],
       ]],
       ['More PDF tools', [
         ['/tools/pdf-to-image/', 'PDF to Image', 'PDF pages to JPG, PNG, or WebP with a format and resolution picker.'],
         ['/tools/pdf-merger/', 'Merge PDF', 'Stitch several PDFs into one, in your order.'],
         ['/tools/pdf-compressor/', 'PDF Compressor', 'Shrink a PDF until it fits the email or upload limit.'],
         ['/tools/split-pdf/', 'Split PDF', 'Pull the pages you need out of a PDF, or split it into separate files.'],
+        ['/tools/rotate-pdf/', 'Rotate PDF', 'Turn sideways or upside-down pages the right way up, permanently.'],
+        ['/tools/pdf-to-text/', 'PDF to Text', 'Pull the words out of a PDF into plain text you can copy or save.'],
       ]],
     ],
     'faq' => [
@@ -188,11 +198,14 @@ $bbHubs = [
         ['/tools/avif-to-jpg/', 'AVIF to JPG Converter', 'Turn AVIF images into JPGs that open anywhere.'],
         ['/tools/avif-to-png/', 'AVIF to PNG Converter', 'Turn AVIF images into PNGs that keep every pixel.'],
         ['/tools/avif-to-webp/', 'AVIF to WebP Converter', 'Turn AVIF images into WebP files your website stack accepts.'],
+        ['/tools/avif-to-pdf/', 'AVIF to PDF Converter', 'Gather AVIF images into one tidy PDF, in your order.'],
       ]],
       ['Convert to AVIF', [
         ['/tools/jpg-to-avif/', 'JPG to AVIF Converter', 'Turn JPG photos into small AVIF files for websites that accept them.'],
         ['/tools/png-to-avif/', 'PNG to AVIF Converter', 'Turn PNG images into small AVIF files, transparency kept.'],
         ['/tools/webp-to-avif/', 'WebP to AVIF Converter', 'Turn WebP images into even smaller AVIF files.'],
+        ['/tools/gif-to-avif/', 'GIF to AVIF Converter', 'Turn GIF images into tiny AVIF stills, transparency kept.'],
+        ['/tools/bmp-to-avif/', 'BMP to AVIF Converter', 'Turn BMP bitmaps into tiny AVIF files.'],
       ]],
       ['The full tool', [
         ['/tools/image-converter/', 'Image Converter', 'Any image in, PNG, JPG, WebP, or AVIF out, with a format picker for anything outside the preset pages.'],
@@ -222,11 +235,13 @@ $bbHubs = [
         ['/tools/gif-to-jpg/', 'GIF to JPG Converter', 'Turn GIF images into JPG stills that open anywhere.'],
         ['/tools/gif-to-png/', 'GIF to PNG Converter', 'Turn GIF images into PNG stills that keep transparency.'],
         ['/tools/gif-to-webp/', 'GIF to WebP Converter', 'Turn GIF images into small WebP stills for your website.'],
+        ['/tools/gif-to-avif/', 'GIF to AVIF Converter', 'Turn GIF images into tiny AVIF stills, transparency kept.'],
         ['/tools/gif-to-pdf/', 'GIF to PDF Converter', 'Gather GIF images into one tidy PDF, in your order.'],
       ]],
       ['Convert to GIF', [
         ['/tools/mp4-to-gif/', 'MP4 to GIF Converter', 'Turn MP4 clips into animated GIFs.'],
         ['/tools/webm-to-gif/', 'WebM to GIF Converter', 'Turn WebM clips into animated GIFs.'],
+        ['/tools/mov-to-gif/', 'MOV to GIF Converter', 'Turn MOV clips into animated GIFs.'],
       ]],
       ['The full tools', [
         ['/tools/video-converter/', 'Video Converter', 'Convert video to MP4, WebM, or GIF with a format picker.'],
@@ -242,6 +257,65 @@ $bbHubs = [
     'guide' => [
       ['How these pages work', 'Each converter above is preset: the page you land on already knows the input and output formats, so the job is drop, convert, download. Nothing to configure, and nothing uploads.'],
       ['GIF, in one paragraph', 'GIF is the format the internet grew up with: it animates, it loops, and it weighs a ton for what it carries. Conversions out of GIF are usually about weight (MP4 for motion, WebP for stills) or about welcome (JPG and PNG open everywhere). Conversions into GIF are for the places that still ask for one by name.'],
+    ],
+  ],
+  'bmp' => [
+    'name' => 'BMP Converter',
+    'title' => 'BMP Converter | Convert BMP Images To and From Other Formats | Leave It to Bum Bum',
+    'desc' => 'Every BMP conversion in one place: BMP to JPG, PNG, WebP, AVIF, or PDF. Each converter runs in your browser; files never leave your device.',
+    'h1' => 'BMP Converter',
+    'lede' => 'Every BMP conversion in one place. Pick the direction; the format is already set.',
+    'icon' => '/bum/icons/image-converter.png',
+    'groups' => [
+      ['Convert BMP to', [
+        ['/tools/bmp-to-jpg/', 'BMP to JPG Converter', 'Turn BMP bitmaps into JPGs that open anywhere, at a fraction of the size.'],
+        ['/tools/bmp-to-png/', 'BMP to PNG Converter', 'Turn BMP bitmaps into PNGs that keep every pixel.'],
+        ['/tools/bmp-to-webp/', 'BMP to WebP Converter', 'Turn BMP bitmaps into small WebP files for your website.'],
+        ['/tools/bmp-to-avif/', 'BMP to AVIF Converter', 'Turn BMP bitmaps into tiny AVIF files for websites that accept them.'],
+        ['/tools/bmp-to-pdf/', 'BMP to PDF Converter', 'Gather BMP images into one tidy PDF, in your order.'],
+      ]],
+      ['The full tool', [
+        ['/tools/image-converter/', 'Image Converter', 'Any image in, PNG, JPG, WebP, or AVIF out, with a format picker for anything outside the preset pages.'],
+        ['/tools/image-to-pdf/', 'Image to PDF', 'Gather BMP images (and other formats) into one tidy PDF, in your order.'],
+      ]],
+    ],
+    'faq' => [
+      ['Do the converters upload my files?', 'No. Every converter on this page runs in your browser, on your device. Your files are never sent to Bum Bum or anyone else.'],
+      ['Which BMP conversion do most people need?', 'BMP to JPG, for sending and uploading: a BMP barely compresses at all, so the JPG lands at a small fraction of the size and opens everywhere. BMP to PNG is the pick when every pixel matters.'],
+      ['Does converting cost anything?', 'Nothing. Conversions are free, with no limits and no account needed.'],
+    ],
+    'guide' => [
+      ['How these pages work', 'Each converter above is preset: the page you land on already knows the input and output formats, so the job is drop, convert, download. Nothing to configure, and nothing uploads. If your direction is not listed, the Image Converter at the bottom runs every format with a picker.'],
+      ['BMP, in one paragraph', 'BMP is the old Windows bitmap: honest pixels and enormous files, saved by scanners and older apps long after the rest of the world moved on. Almost every BMP conversion is an escape: to JPG for sharing, to PNG for editing, to WebP or AVIF for a website, where the same picture weighs a twentieth as much.'],
+    ],
+  ],
+  'svg' => [
+    'name' => 'SVG Converter',
+    'title' => 'SVG Converter | Convert SVG Files To PNG, JPG, WebP, and AVIF | Leave It to Bum Bum',
+    'desc' => 'Every SVG conversion in one place: SVG to PNG, JPG, WebP, or AVIF, at the width you pick. Each converter runs in your browser; files never leave your device.',
+    'h1' => 'SVG Converter',
+    'lede' => 'Every SVG conversion in one place. Pick the format; the size is yours to choose.',
+    'icon' => '/bum/icons/image-converter.png',
+    'groups' => [
+      ['Convert SVG to', [
+        ['/tools/svg-to-png/', 'SVG to PNG Converter', 'Turn vector files into crisp PNGs at any width, transparency kept.'],
+        ['/tools/svg-to-jpg/', 'SVG to JPG Converter', 'Turn vector files into JPGs on a clean white background.'],
+        ['/tools/svg-to-webp/', 'SVG to WebP Converter', 'Turn vector files into small WebP files for your website.'],
+        ['/tools/svg-to-avif/', 'SVG to AVIF Converter', 'Turn vector files into tiny AVIF files, transparency kept.'],
+      ]],
+      ['The full tool', [
+        ['/tools/image-converter/', 'Image Converter', 'Raster pictures in every direction: PNG, JPG, WebP, and AVIF, with a format picker.'],
+        ['/tools/png-to-ico/', 'PNG to ICO Converter', 'Once your SVG is a PNG, pack it into a Windows icon or favicon.'],
+      ]],
+    ],
+    'faq' => [
+      ['Do the converters upload my files?', 'No. Every converter on this page runs in your browser, on your device. Your files are never sent to Bum Bum or anyone else.'],
+      ['Why do I pick a width?', 'An SVG is drawing instructions with no fixed pixel size, so the converter asks how wide the picture should be. The height follows the artwork proportions, and the output stays crisp at any size you pick.'],
+      ['Does converting cost anything?', 'Nothing. Conversions are free, with no limits and no account needed.'],
+    ],
+    'guide' => [
+      ['How these pages work', 'Each converter above is preset on the output format: the job is drop, pick a width, download. Because the source is vector, a 4096-pixel export of a logo is as sharp as the 512. Nothing uploads while any of that happens.'],
+      ['SVG, in one paragraph', 'SVG is the format of logos, icons, and illustrations: tiny files that scale forever. The trouble starts when a form, a slide deck, or an app refuses it. Converting to PNG keeps transparency and works everywhere; WebP and AVIF shrink the result for websites; JPG suits previews and documents.'],
     ],
   ],
 ];

@@ -1,14 +1,15 @@
 <?php require dirname(__DIR__, 2) . '/api/_bootstrap.php'; $subject = pageSubject(); $user = $subject['kind'] === 'user' ? $subject['user'] : null; $isGuest = $subject['kind'] === 'guest'; $guestId = $isGuest ? $subject['guest_id'] : null; $usage = $subject['kind'] === 'none' ? null : subjectUsage($subject);
-$bbHeicMode = isset($bbHeicMode) && in_array($bbHeicMode, ['jpg','png','pdf'], true) ? $bbHeicMode : 'jpg';
+$bbHeicMode = isset($bbHeicMode) && in_array($bbHeicMode, ['jpg','png','pdf','webp'], true) ? $bbHeicMode : 'jpg';
 $bbModes = [
   'jpg' => ['name' => 'HEIC to JPG', 'h1' => 'Free HEIC to JPG Converter', 'tag' => 'Your iPhone photos, as JPGs.', 'title' => 'HEIC to JPG Converter | Convert iPhone Photos in Your Browser | Leave It to Bum Bum'],
   'png' => ['name' => 'HEIC to PNG', 'h1' => 'Free HEIC to PNG Converter', 'tag' => 'Your iPhone photos, as PNGs.', 'title' => 'HEIC to PNG Converter | Convert iPhone Photos in Your Browser | Leave It to Bum Bum'],
   'pdf' => ['name' => 'HEIC to PDF', 'h1' => 'Free HEIC to PDF Converter', 'tag' => 'Your iPhone photos, in one PDF.', 'title' => 'HEIC to PDF Converter | Convert iPhone Photos in Your Browser | Leave It to Bum Bum'],
+  'webp' => ['name' => 'HEIC to WebP', 'h1' => 'Free HEIC to WebP Converter', 'tag' => 'Your iPhone photos, as WebPs.', 'title' => 'HEIC to WebP Converter | Convert iPhone Photos in Your Browser | Leave It to Bum Bum'],
 ];
 $bbM = $bbModes[$bbHeicMode];
 $bbName = $bbM['name'];
 $bbSlug = 'heic-to-' . $bbHeicMode;
-$bbDesc = 'Convert HEIC photos from your iPhone to JPG, PNG, or PDF right in your browser. Free, no sign-up, and your photos never leave your device.';
+$bbDesc = 'Convert HEIC photos from your iPhone to JPG, PNG, PDF, or WebP right in your browser. Free, no sign-up, and your photos never leave your device.';
 ?>
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no"><title><?= htmlspecialchars($bbM['title']) ?></title>
 <meta name="description" content="<?= htmlspecialchars($bbDesc) ?>">
@@ -91,6 +92,7 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <option value="jpg"<?= $bbHeicMode === 'jpg' ? ' selected' : '' ?>>JPG, opens everywhere</option>
 <option value="png"<?= $bbHeicMode === 'png' ? ' selected' : '' ?>>PNG, keeps every pixel</option>
 <option value="pdf"<?= $bbHeicMode === 'pdf' ? ' selected' : '' ?>>PDF, one file for the set</option>
+<option value="webp"<?= $bbHeicMode === 'webp' ? ' selected' : '' ?>>WebP, smallest files for websites</option>
 </select></div>
 <div id="qualityWrap"><label for="qualityRange">JPG quality: <span id="qualityVal">92%</span></label><input type="range" id="qualityRange" min="70" max="100" step="1" value="92"></div>
 </div>
@@ -107,15 +109,15 @@ details{border-top:1px solid var(--line);padding:10px 0}details:last-child{borde
 <details><summary>Do I need an account?</summary><p>No. This converter is free and needs no sign-up. Drop your photos in and download the converted files.</p></details>
 <details><summary>Do my photos upload anywhere?</summary><p>No. Conversion happens right in your browser, on your device. Your photos are never sent to Bum Bum or anyone else.</p></details>
 <details><summary>Why do my iPhone photos end in .heic?</summary><p>HEIC is the photo format iPhones have saved in since iOS 11. It keeps files small on the phone, but many websites, upload forms, and Windows PCs still cannot open it. JPG and PNG open everywhere.</p></details>
-<details><summary>Will the quality change?</summary><p>PNG keeps every pixel and makes a bigger file. JPG lets you pick the quality, and the default setting keeps photos looking the same while opening anywhere. PDF holds the same JPG quality, one photo per page.</p></details>
+<details><summary>Will the quality change?</summary><p>PNG keeps every pixel and makes a bigger file. JPG lets you pick the quality, and the default setting keeps photos looking the same while opening anywhere. PDF holds the same JPG quality, one photo per page. WebP uses the same quality slider and lands smaller than JPG at the same setting.</p></details>
 <details><summary>Can I convert a batch of photos?</summary><p>Yes. Drop in as many HEIC photos as you like. Download each converted photo on its own, grab them all in one ZIP, or pick PDF and get the whole set as a single file.</p></details>
 <details><summary>What about Live Photos?</summary><p>Only the still photo converts. A Live Photo also carries a short video clip, and that part stays a separate file on your phone.</p></details>
 </section>
 <section class="panel" aria-label="Guide">
 <h2><?= htmlspecialchars($bbName) ?>, the short guide</h2>
 <p>HEIC is a fine format on the phone and a headache everywhere else. Product uploads, application forms, shared drives, and most Windows PCs want JPG or PNG. This converter bridges that gap on your own device, so a photo of a product, a receipt, or a whiteboard full of plans becomes a file the rest of the world accepts.</p>
-<p>Picking the output: JPG is the safe default for sharing and uploading, with a quality slider if file size matters. PNG suits screenshots and graphics you plan to edit again, since nothing is thrown away. PDF gathers a whole set, a site visit, a stack of receipts, a photo walkthrough, into one tidy file you can email.</p>
-<p>Working through this converter's family: <a href="/tools/heic-to-jpg/">HEIC to JPG</a>, <a href="/tools/heic-to-png/">HEIC to PNG</a>, and <a href="/tools/heic-to-pdf/">HEIC to PDF</a> are the same tool wearing the outfit you searched for. Your photos stay on your device in all three.</p>
+<p>Picking the output: JPG is the safe default for sharing and uploading, with a quality slider if file size matters. PNG suits screenshots and graphics you plan to edit again, since nothing is thrown away. PDF gathers a whole set, a site visit, a stack of receipts, a photo walkthrough, into one tidy file you can email. WebP makes the smallest file of the four, which suits photos headed for your own website.</p>
+<p>Working through this converter's family: <a href="/tools/heic-to-jpg/">HEIC to JPG</a>, <a href="/tools/heic-to-png/">HEIC to PNG</a>, <a href="/tools/heic-to-pdf/">HEIC to PDF</a>, and <a href="/tools/heic-to-webp/">HEIC to WebP</a> are the same tool wearing the outfit you searched for. Your photos stay on your device in all four.</p>
 </section>
 <?php $bbTool = 'heic-to-jpg'; require dirname(__DIR__, 2) . '/includes/next-tasks.php'; ?>
 </main><?php require dirname(__DIR__, 2) . '/includes/site-footer.php'; ?>
@@ -130,7 +132,7 @@ var items=[];var chain=Promise.resolve();
 function fmtSize(n){if(n<1024)return n+" B";if(n<1048576)return (n/1024).toFixed(1)+" KB";return (n/1048576).toFixed(2)+" MB";}
 function fmt(){return $("fmtSel").value;}
 function setStatus(msg,isErr){var s=$("statusLine");s.textContent=msg||"";s.className="hc-status"+(isErr?" error":"");}
-function outName(name){var base=name.replace(/\.[^.]+$/,"");return base+"."+(fmt()==="png"?"png":"jpg");}
+function outName(name){var base=name.replace(/\.[^.]+$/,"");return base+"."+(fmt()==="png"?"png":fmt()==="webp"?"webp":"jpg");}
 function refreshAllBtn(){
   var done=items.filter(function(i){return i.status==="done";});
   var b=$("downloadAllBtn");
@@ -141,7 +143,23 @@ function refreshAllBtn(){
 function convertItem(item){
   item.status="working";item.stEl.textContent="Converting...";item.dlEl.style.display="none";
   var f=fmt();var q=parseInt($("qualityRange").value,10)/100;
-  var job=(window.heic2any?window.heic2any({blob:item.file,toType:f==="png"?"image/png":"image/jpeg",quality:f==="png"?undefined:q}):Promise.reject(new Error("decoder missing")));
+  var job=(window.heic2any?window.heic2any({blob:item.file,toType:(f==="png"||f==="webp")?"image/png":"image/jpeg",quality:(f==="png"||f==="webp")?undefined:q}):Promise.reject(new Error("decoder missing")));
+  if(f==="webp"){
+    job=Promise.resolve(job).then(function(out){
+      var pngBlob=Array.isArray(out)?out[0]:out;
+      return new Promise(function(res,rej){
+        var u=URL.createObjectURL(pngBlob);var img=new Image();
+        img.onload=function(){
+          var c=document.createElement("canvas");c.width=img.naturalWidth;c.height=img.naturalHeight;
+          c.getContext("2d").drawImage(img,0,0);
+          URL.revokeObjectURL(u);
+          c.toBlob(function(b){if(b)res(b);else rej(new Error("encode"));},"image/webp",q);
+        };
+        img.onerror=function(){URL.revokeObjectURL(u);rej(new Error("load"));};
+        img.src=u;
+      });
+    });
+  }
   return Promise.resolve(job).then(function(out){
     var blob=Array.isArray(out)?out[0]:out;
     item.blob=blob;item.status="done";
