@@ -58,6 +58,60 @@ $bbResizeModes = [
       ['Neighbours', 'The general <a href="/tools/resize-image/">Resize Image</a> tool takes any dimensions, and <a href="/tools/resize-image-for-instagram/">Resize Image for Instagram</a> covers posts and stories. The <a href="/tools/image-compressor/">Image Compressor</a> shrinks file weight, and the <a href="/tools/image-cropper/">Image Cropper</a> trims by hand.'],
     ],
   ],
+  'facebook' => [
+    'slug' => 'resize-image-for-facebook', 'name' => 'Resize Image for Facebook',
+    'title' => 'Resize Image for Facebook | Post, Cover, and Profile Sizes | Leave It to Bum Bum',
+    'desc' => 'Resize images for Facebook in your browser: 1200 by 630 link and post images, 1640 by 924 page covers, 1080 by 1080 square posts, and 720 by 720 profile pictures. Files never leave your device. Free.',
+    'h1' => 'Resize Image for Facebook', 'lede' => 'Facebook sizes, handled. Pick the slot and Bum Bum resizes to fit it.',
+    'presets' => [['Post and link image', 1200, 630], ['Square post', 1080, 1080], ['Page cover', 1640, 924], ['Profile picture', 720, 720], ['Event cover', 1920, 1005]],
+    'howtoSteps' => ['Drop an image into the resizer.', 'Pick the Facebook slot: post image, square post, page cover, profile picture, or event cover.', 'Choose fit to keep the whole picture, or cover to fill the slot edge to edge.', 'Download the resized image and post it. Your file never left your device.'],
+    'faq' => [
+      ['What size is a Facebook post image?', '1200 by 630 is the reliable workhorse for link shares and post images. Square posts at 1080 by 1080 also hold up well in the feed.', 'What size is a Facebook post image? 1200 by 630 is the reliable workhorse for link shares and post images. Square posts at 1080 by 1080 also hold up well in the feed.'],
+      ['What size is a Facebook cover?', 'Page covers display at 1640 by 924 on desktop and crop on mobile, so keep text and faces toward the center. Personal profile covers run smaller, 851 by 315.', 'What size is a Facebook cover? Page covers display at 1640 by 924 on desktop and crop on mobile, so keep text and faces toward the center.'],
+      ['Can I resize a batch?', 'Yes, up to 20 images at a time, all to the same slot.', 'Yes, up to 20 images at a time, all to the same slot.'],
+    ],
+    'guide' => [
+      ['How it works here', 'Pick a slot and your image is resized in your browser to Facebook\'s dimensions for it. Fit keeps the whole picture inside the frame; cover fills the frame and crops the overflow, centered. Nothing uploads while any of that happens.'],
+      ['Why the sizes matter', 'Facebook crops and recompresses uploads that miss its ratios, and the crop it picks is rarely the one you would. Resizing first keeps the composition yours and the edges where you left them, on desktop and mobile alike.'],
+      ['Neighbours', 'The general <a href="/tools/resize-image/">Resize Image</a> tool takes any dimensions, <a href="/tools/resize-image-for-instagram/">Resize Image for Instagram</a> covers posts and stories, and <a href="/tools/resize-image-for-twitter/">Resize Image for Twitter</a> and <a href="/tools/resize-image-for-linkedin/">Resize Image for LinkedIn</a> cover those feeds. Heavy files shrink in the <a href="/tools/image-compressor/">Image Compressor</a>.'],
+    ],
+  ],
+  'twitter' => [
+    'slug' => 'resize-image-for-twitter', 'name' => 'Resize Image for Twitter',
+    'title' => 'Resize Image for Twitter | Post, Header, and Profile Sizes | Leave It to Bum Bum',
+    'desc' => 'Resize images for Twitter (X) in your browser: 1600 by 900 post images, 1500 by 500 headers, and 400 by 400 profile pictures. Files never leave your device. Free, no account needed.',
+    'h1' => 'Resize Image for Twitter', 'lede' => 'Twitter sizes, handled. Pick the slot and Bum Bum resizes to fit it.',
+    'presets' => [['Post image', 1600, 900], ['Header', 1500, 500], ['Profile picture', 400, 400], ['Card image', 1200, 628]],
+    'howtoSteps' => ['Drop an image into the resizer.', 'Pick the Twitter slot: post image, header, profile picture, or card image.', 'Choose fit to keep the whole picture, or cover to fill the slot edge to edge.', 'Download the resized image and post it. Your file never left your device.'],
+    'faq' => [
+      ['What size is a Twitter post image?', '1600 by 900, a 16:9 frame, shows in full in the timeline. Taller images get center-cropped in the preview, which is how heads get cut off.', 'What size is a Twitter post image? 1600 by 900, a 16:9 frame, shows in full in the timeline. Taller images get center-cropped in the preview.'],
+      ['What size is a Twitter header?', '1500 by 500. The profile picture and the interface overlap the bottom corners, so keep anything important in the upper middle stretch.', 'What size is a Twitter header? 1500 by 500. The profile picture and the interface overlap the bottom corners, so keep anything important in the upper middle stretch.'],
+      ['Can I resize a batch?', 'Yes, up to 20 images at a time, all to the same slot.', 'Yes, up to 20 images at a time, all to the same slot.'],
+    ],
+    'guide' => [
+      ['How it works here', 'Pick a slot and your image is resized in your browser to Twitter\'s dimensions for it. Fit keeps the whole picture inside the frame; cover fills the frame and crops the overflow, centered. Nothing uploads while any of that happens.'],
+      ['Why the sizes matter', 'The timeline preview crops first and asks questions later. An image sized for the slot shows exactly what you composed, and a header built at 1500 by 500 keeps its subject clear of the profile picture overlap.'],
+      ['Neighbours', 'The general <a href="/tools/resize-image/">Resize Image</a> tool takes any dimensions, and <a href="/tools/resize-image-for-facebook/">Resize Image for Facebook</a> and <a href="/tools/resize-image-for-linkedin/">Resize Image for LinkedIn</a> cover those feeds. The <a href="/tools/image-compressor/">Image Compressor</a> shrinks file weight, and the <a href="/tools/image-cropper/">Image Cropper</a> trims by hand.'],
+    ],
+  ],
+  'linkedin' => [
+    'slug' => 'resize-image-for-linkedin', 'name' => 'Resize Image for LinkedIn',
+    'title' => 'Resize Image for LinkedIn | Post, Banner, and Profile Sizes | Leave It to Bum Bum',
+    'desc' => 'Resize images for LinkedIn in your browser: 1200 by 627 post images, 1584 by 396 profile banners, 1080 by 1080 square posts, and 400 by 400 profile pictures. Files never leave your device. Free.',
+    'h1' => 'Resize Image for LinkedIn', 'lede' => 'LinkedIn sizes, handled. Pick the slot and Bum Bum resizes to fit it.',
+    'presets' => [['Post image', 1200, 627], ['Square post', 1080, 1080], ['Profile banner', 1584, 396], ['Profile picture', 400, 400], ['Company page logo', 300, 300]],
+    'howtoSteps' => ['Drop an image into the resizer.', 'Pick the LinkedIn slot: post image, square post, profile banner, profile picture, or company logo.', 'Choose fit to keep the whole picture, or cover to fill the slot edge to edge.', 'Download the resized image and post it. Your file never left your device.'],
+    'faq' => [
+      ['What size is a LinkedIn post image?', '1200 by 627 is the standard for link and article images. Square posts at 1080 by 1080 take more feed height and often earn the extra space.', 'What size is a LinkedIn post image? 1200 by 627 is the standard for link and article images. Square posts at 1080 by 1080 take more feed height.'],
+      ['What size is a LinkedIn banner?', '1584 by 396 for personal profiles. The profile picture overlaps the lower left, so keep logos and text toward the right and the middle.', 'What size is a LinkedIn banner? 1584 by 396 for personal profiles. The profile picture overlaps the lower left, so keep logos and text toward the right.'],
+      ['Can I resize a batch?', 'Yes, up to 20 images at a time, all to the same slot.', 'Yes, up to 20 images at a time, all to the same slot.'],
+    ],
+    'guide' => [
+      ['How it works here', 'Pick a slot and your image is resized in your browser to LinkedIn\'s dimensions for it. Fit keeps the whole picture inside the frame; cover fills the frame and crops the overflow, centered. Nothing uploads while any of that happens.'],
+      ['Why the sizes matter', 'LinkedIn crops post images to its ratios in the feed, and a banner built at the wrong size arrives blurry or beheaded. Resizing first keeps the composition yours and the company page looking deliberate.'],
+      ['Neighbours', 'The general <a href="/tools/resize-image/">Resize Image</a> tool takes any dimensions, and <a href="/tools/resize-image-for-facebook/">Resize Image for Facebook</a> and <a href="/tools/resize-image-for-twitter/">Resize Image for Twitter</a> cover those feeds. The <a href="/tools/image-compressor/">Image Compressor</a> shrinks file weight, and the <a href="/tools/image-cropper/">Image Cropper</a> trims by hand.'],
+    ],
+  ],
 ];
 $bbResizeMode = isset($bbResizeMode) && isset($bbResizeModes[$bbResizeMode]) ? $bbResizeMode : 'resize-image';
 $bbM = $bbResizeModes[$bbResizeMode];

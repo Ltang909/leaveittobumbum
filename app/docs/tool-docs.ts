@@ -1555,4 +1555,590 @@ export const TOOL_DOCS: ToolDoc[] = [
     ],
     updated: "December 26, 2026",
   },
+  {
+    key: "mkv-to-mp4",
+    name: "MKV to MP4 Converter",
+    href: "/tools/mkv-to-mp4/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MKV to MP4 Converter turns Matroska videos into MP4s that play on every phone, TV, and app, right in your browser. When the MKV already holds H.264 video, the repack is lossless and fast.",
+    steps: [
+      "Open MKV to MP4 Converter and drop in your MKV.",
+      "Convert; the video is repacked or re-encoded right in your browser.",
+      "Download your MP4.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "Output is capped at 720 tall, which suits posting and sharing.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Keep the MKV as the archive; the MP4 is the copy that plays everywhere.",
+    ],
+    faq: [
+      ["Why does my MKV not play anywhere?", "MKV is a fine container that phones, TVs, and most apps still refuse. MP4 with H.264 video is the combination everything accepts."],
+      ["Will the quality change?", "When the MKV already holds H.264 video and AAC audio, the converter repacks it without re-encoding, so the picture is identical. Other codecs are re-encoded at high quality."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "avi-to-mp4",
+    name: "AVI to MP4 Converter",
+    href: "/tools/avi-to-mp4/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "AVI to MP4 Converter turns old AVI videos into modern MP4s that play on every phone, TV, and app, right in your browser, usually at a fraction of the size.",
+    steps: [
+      "Open AVI to MP4 Converter and drop in your AVI.",
+      "Convert; the video is re-encoded right in your browser.",
+      "Download your MP4.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "Output is capped at 720 tall, which suits the standard-definition footage most AVIs hold.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Converting the family archive once means the footage plays for the next twenty years too.",
+    ],
+    faq: [
+      ["Why does my AVI not play anywhere?", "AVI is a 1992 container holding dozens of possible codecs, and modern phones and browsers support almost none of them. MP4 with H.264 is the combination everything accepts."],
+      ["Will the quality change?", "AVI sources are re-encoded at high quality. The MP4 usually lands far smaller than the AVI it came from."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mp4-to-mov",
+    name: "MP4 to MOV Converter",
+    href: "/tools/mp4-to-mov/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP4 to MOV Converter turns MP4 videos into QuickTime MOV files that Final Cut, Premiere, and Apple apps take happily, right in your browser.",
+    steps: [
+      "Open MP4 to MOV Converter and drop in your MP4.",
+      "Convert; the video is repacked or re-encoded right in your browser.",
+      "Download your MOV.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "Output is capped at 720 tall.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "When an upload form names MOV specifically, this page ends the argument in one conversion.",
+    ],
+    faq: [
+      ["Why would I want MOV instead of MP4?", "Some editors and Apple workflows ask for MOV by name. The video inside is the same H.264; the wrapper is what changes."],
+      ["Will the quality change?", "When the MP4 holds H.264 video and AAC audio, the repack into MOV is lossless and fast. Other codecs are re-encoded at high quality."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mov-to-gif",
+    name: "MOV to GIF Converter",
+    href: "/tools/mov-to-gif/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MOV to GIF Converter turns the first 15 seconds of a QuickTime clip into an animated GIF for chats, docs, and posts, right in your browser.",
+    steps: [
+      "Open MOV to GIF Converter and drop in your MOV.",
+      "Convert; the first 15 seconds become a GIF right in your browser.",
+      "Download your GIF.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "GIFs are capped at the first 15 seconds, 480 wide, at 12 frames per second.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Trim the MOV to the moment first with the Video Trimmer; a tight four-second GIF beats a wandering fifteen-second one.",
+    ],
+    faq: [
+      ["Will the GIF have sound?", "No. GIF is a silent format. The picture loops; the soundtrack stays behind in the MOV."],
+      ["Why is my GIF only 15 seconds?", "GIFs get chunky fast, so Bum Bum caps them at the first 15 seconds at a tidy size."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "video-compressor",
+    name: "Video Compressor",
+    href: "/tools/video-compressor/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "Video Compressor shrinks big videos into smaller MP4s that fit email limits, upload caps, and chat apps, right in your browser. It re-encodes at a leaner quality setting and caps height at 720.",
+    steps: [
+      "Open Video Compressor and drop in your video.",
+      "Convert; the video is re-encoded smaller right in your browser.",
+      "Download your compressed MP4.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB; MP4, WebM, MOV, MKV, and AVI all work.",
+      "Most recordings land at a third to a half of their original size.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Keep the original as your master copy; send the compressed one.",
+    ],
+    faq: [
+      ["How much smaller will my video get?", "Most screen recordings and phone videos land at a third to a half of their original size."],
+      ["Will the quality change?", "A little, by design: compression trades a modest amount of sharpness for a much smaller file. Text in screen recordings stays readable at these settings."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mov-to-mp3",
+    name: "MOV to MP3 Converter",
+    href: "/tools/mov-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MOV to MP3 Converter pulls the audio track out of a QuickTime video as a high-quality MP3, right in your browser, for podcasts, voice notes, and edits.",
+    steps: [
+      "Open MOV to MP3 Converter and drop in your MOV.",
+      "Convert; the audio is extracted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "The picture is discarded; only the sound is kept.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "A video interview becomes a podcast file; a recorded meeting becomes something a transcription tool can chew on.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "webm-to-mp3",
+    name: "WebM to MP3 Converter",
+    href: "/tools/webm-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "WebM to MP3 Converter pulls the audio out of a WebM video or browser recording as a high-quality MP3, right in your browser.",
+    steps: [
+      "Open WebM to MP3 Converter and drop in your WebM.",
+      "Convert; the audio is extracted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "The picture is discarded; only the sound is kept.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Screen recordings give up their narration here; keep the MP3 and delete the heavy video.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mov-to-wav",
+    name: "MOV to WAV Converter",
+    href: "/tools/mov-to-wav/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MOV to WAV Converter pulls the audio track out of a QuickTime video as an uncompressed WAV, right in your browser, ready for editing and archives.",
+    steps: [
+      "Open MOV to WAV Converter and drop in your MOV.",
+      "Convert; the audio is extracted right in your browser.",
+      "Download your WAV.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "WAV runs about 10 MB per minute at CD quality, since nothing is thrown away.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Keep the WAV as the master and make MP3s from it for sharing.",
+    ],
+    faq: [
+      ["Why pick WAV over MP3?", "WAV is uncompressed, which editors, transcription tools, and archives prefer. The trade is size, roughly ten times an MP3 per minute."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "webm-to-wav",
+    name: "WebM to WAV Converter",
+    href: "/tools/webm-to-wav/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "WebM to WAV Converter pulls the audio out of a WebM video or browser recording as an uncompressed WAV, right in your browser.",
+    steps: [
+      "Open WebM to WAV Converter and drop in your WebM.",
+      "Convert; the audio is extracted right in your browser.",
+      "Download your WAV.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Videos up to 100 MB.",
+      "WAV runs about 10 MB per minute at CD quality, since nothing is thrown away.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Keep the WAV as the master and make MP3s from it for sharing.",
+    ],
+    faq: [
+      ["Why pick WAV over MP3?", "WAV is uncompressed, which editors, transcription tools, and archives prefer. The trade is size, roughly ten times an MP3 per minute."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mp3-to-wav",
+    name: "MP3 to WAV Converter",
+    href: "/tools/mp3-to-wav/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP3 to WAV Converter decodes an MP3 into an uncompressed WAV that editors, DAWs, and transcription tools accept happily, right in your browser.",
+    steps: [
+      "Open MP3 to WAV Converter and drop in your MP3.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your WAV.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "The WAV is a faithful copy of what the MP3 plays; converting cannot add back detail the MP3 threw away.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Convert once, edit the WAV, and export MP3s from it for sharing.",
+    ],
+    faq: [
+      ["Why pick WAV over MP3?", "WAV is uncompressed, which editors, transcription tools, and archives prefer. The trade is size, roughly ten times an MP3 per minute."],
+      ["How big will the WAV be?", "About 10 MB per minute at CD quality. A long recording makes a heavy WAV, which is expected: nothing is thrown away."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "wav-to-mp3",
+    name: "WAV to MP3 Converter",
+    href: "/tools/wav-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "WAV to MP3 Converter turns big uncompressed recordings into small, high-quality MP3s that play anywhere and send easily, right in your browser.",
+    steps: [
+      "Open WAV to MP3 Converter and drop in your WAV.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "A three-minute WAV usually comes out around a tenth of its size.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Voice memos and field recordings pile up as WAVs; the MP3 is the version you can actually send.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "m4a-to-mp3",
+    name: "M4A to MP3 Converter",
+    href: "/tools/m4a-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "M4A to MP3 Converter turns iPhone voice memos and iTunes files into MP3s that play on every device and app, right in your browser.",
+    steps: [
+      "Open M4A to MP3 Converter and drop in your M4A.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "Voice memos, recorder apps, and iTunes purchases all save as M4A.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "A voice memo is usually headed for someone else; MP3 is the format all of them accept.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "m4a-to-wav",
+    name: "M4A to WAV Converter",
+    href: "/tools/m4a-to-wav/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "M4A to WAV Converter decodes voice memos and iTunes files into uncompressed WAVs for editing, right in your browser.",
+    steps: [
+      "Open M4A to WAV Converter and drop in your M4A.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your WAV.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "The WAV is a faithful copy of what the M4A plays; converting cannot add back detail the M4A threw away.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Convert the memo once, edit the WAV, and export MP3s from it for sharing.",
+    ],
+    faq: [
+      ["Why pick WAV over MP3?", "WAV is uncompressed, which editors, transcription tools, and archives prefer. The trade is size, roughly ten times an MP3 per minute."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mp3-to-m4a",
+    name: "MP3 to M4A Converter",
+    href: "/tools/mp3-to-m4a/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP3 to M4A Converter re-encodes MP3 audio as AAC in an M4A file, the native format of Apple devices and apps, right in your browser.",
+    steps: [
+      "Open MP3 to M4A Converter and drop in your MP3.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your M4A.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "The M4A is encoded as AAC at 192 kbps, the recipe Apple uses for purchased music.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Upload forms and Apple workflows that name M4A specifically are the usual reason for this trip.",
+    ],
+    faq: [
+      ["What quality is the M4A?", "AAC at 192 kbps. Speech and music both come through clean, and the source file quality is the ceiling."],
+      ["Why pick M4A over MP3?", "M4A (AAC) sounds a touch better than MP3 at the same size and is native to Apple devices. MP3 still wins on raw compatibility with older players."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "ogg-to-mp3",
+    name: "OGG to MP3 Converter",
+    href: "/tools/ogg-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "OGG to MP3 Converter turns game audio, app sounds, and Vorbis files into MP3s that play on every device, right in your browser.",
+    steps: [
+      "Open OGG to MP3 Converter and drop in your OGG.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "OGG Vorbis is the sound format of games and open-source tools; most phones and cars still refuse it.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "A game soundtrack or sound effect library is worth hearing somewhere OGG does not play; MP3 is the universal key.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "mp3-to-ogg",
+    name: "MP3 to OGG Converter",
+    href: "/tools/mp3-to-ogg/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "MP3 to OGG Converter re-encodes MP3 audio as OGG Vorbis, the open format games, apps, and the web prefer, right in your browser.",
+    steps: [
+      "Open MP3 to OGG Converter and drop in your MP3.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your OGG.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "The OGG is encoded with Vorbis at quality 5, around 160 kbps.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Game engines and open-source players that ask for OGG by name take the result without complaint.",
+    ],
+    faq: [
+      ["What quality is the OGG?", "Vorbis quality 5, around 160 kbps, which is transparent for speech and kind to music."],
+      ["Why pick OGG over MP3?", "OGG Vorbis is an open format with no licensing baggage, and it sounds a touch better than MP3 at the same size."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "flac-to-mp3",
+    name: "FLAC to MP3 Converter",
+    href: "/tools/flac-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "FLAC to MP3 Converter turns a lossless library into high-quality MP3s for phones, cars, and sharing, right in your browser. The FLAC stays untouched as the master.",
+    steps: [
+      "Open FLAC to MP3 Converter and drop in your FLAC.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "The FLAC is never modified; the MP3 is a listening copy.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "FLAC is the format of record for a music library; MP3 is the format of travel.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+      ["Will the MP3 sound worse than the FLAC?", "A little, on paper. At this quality setting the difference is beyond what most ears and speakers can catch."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "aac-to-mp3",
+    name: "AAC to MP3 Converter",
+    href: "/tools/aac-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "AAC to MP3 Converter turns raw AAC files from streams, broadcasts, and recorder exports into MP3s that play on every device, right in your browser.",
+    steps: [
+      "Open AAC to MP3 Converter and drop in your AAC.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "Raw AAC turns up in streams and broadcasts, and plenty of players still refuse it.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Converting the file once ends the compatibility conversation with older players and car stereos.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "opus-to-mp3",
+    name: "Opus to MP3 Converter",
+    href: "/tools/opus-to-mp3/",
+    icon: "/bum/icons/video-converter.png",
+    summary:
+      "Opus to MP3 Converter turns WhatsApp voice notes and Discord recordings into MP3s that play on every device, right in your browser.",
+    steps: [
+      "Open Opus to MP3 Converter and drop in your Opus.",
+      "Convert; the audio is converted right in your browser.",
+      "Download your MP3.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Audio files up to 100 MB.",
+      "Chat apps record in Opus: WhatsApp voice notes, Discord and Telegram audio, web recorders.",
+    ],
+    data: "Nothing uploads anywhere. Conversion happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "As an MP3, a voice note plays in every editor and transcription tool, and archives beside the rest of your audio.",
+    ],
+    faq: [
+      ["What quality is the MP3?", "It is encoded with the lame encoder at its high-quality variable setting (around 190 kbps), which is transparent for speech and kind to music. The source audio quality is the ceiling."],
+      ["Where do Opus files come from?", "Chat apps record in Opus. It is a brilliant format for voice and a frustrating one to share, since many players refuse it."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "png-to-ico",
+    name: "PNG to ICO Converter",
+    href: "/tools/png-to-ico/",
+    icon: "/bum/icons/image-converter.png",
+    summary:
+      "PNG to ICO Converter packs a PNG into a proper ICO file with every standard icon size inside (16 to 256 pixels), ready for Windows shortcuts and website favicons, right in your browser.",
+    steps: [
+      "Open PNG to ICO Converter and drop in your PNG.",
+      "Convert; the icon is drawn at every standard size and packed into one ICO.",
+      "Download your ICO.",
+    ],
+    goodToKnow: [
+      "Free with no limits, as a guest or signed in.",
+      "Non-square pictures are centered on a transparent square; nothing is cropped or stretched.",
+      "Transparency survives at every size.",
+    ],
+    data: "Nothing uploads anywhere. Everything happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Start from the biggest, cleanest version of the artwork you have; simple shapes read best at 16 pixels.",
+    ],
+    faq: [
+      ["What is an ICO file?", "ICO is the Windows icon format: the little pictures on shortcuts, apps, and browser tabs (favicons). One ICO holds the same icon at several sizes, and Windows picks the size it needs."],
+      ["Which sizes go inside?", "Every standard size your picture can fill: 16, 24, 32, 48, 64, 128, and 256 pixels."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "rotate-pdf",
+    name: "Rotate PDF",
+    href: "/tools/rotate-pdf/",
+    icon: "/bum/icons/pdf-merger.png",
+    summary:
+      "Rotate PDF turns pages the right way up in your browser: every page, or just the sideways ones, by 90, 180, or 270 degrees. The rotation is written into the file, so it stays fixed in every reader.",
+    steps: [
+      "Open Rotate PDF and drop in your PDF. Bum Bum reads its page count.",
+      "Pick a direction and choose every page or a page range.",
+      "Rotate the PDF.",
+      "Download the fixed PDF.",
+    ],
+    goodToKnow: [
+      "Rotate PDF is free.",
+      "Everything runs in your browser. Your PDF is never uploaded or sent anywhere.",
+      "Rotation changes a page setting only. Text, images, and layout are untouched.",
+    ],
+    data: "Nothing uploads anywhere. Everything happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "One sideways page in a clean set? Name it by number and leave the rest alone.",
+    ],
+    faq: [
+      ["Is the rotation permanent?", "Yes. The new file carries the rotation in its page settings, so the pages open the right way up in every reader and stay that way when printed."],
+      ["Can it open a password-protected PDF?", "No. A locked PDF has to be unlocked by its owner first; rotate the unprotected copy."],
+    ],
+    updated: "December 30, 2026",
+  },
+  {
+    key: "pdf-to-text",
+    name: "PDF to Text",
+    href: "/tools/pdf-to-text/",
+    icon: "/bum/icons/pdf-merger.png",
+    summary:
+      "PDF to Text pulls the words out of a PDF into plain text in your browser, page by page, ready to copy, search, or download as a .txt file.",
+    steps: [
+      "Open PDF to Text and drop in your PDF.",
+      "Bum Bum reads every page and lines the words up.",
+      "Copy the text, or download it as a .txt file.",
+    ],
+    goodToKnow: [
+      "PDF to Text is free.",
+      "Everything runs in your browser. Your PDF is never uploaded or sent anywhere, which matters for contracts and statements.",
+      "Plain text keeps the words, the order, and the line breaks; fonts, columns, and table grids flatten into reading order.",
+    ],
+    data: "Nothing uploads anywhere. Everything happens on your device, and Bum Bum keeps no copy of your files.",
+    tips: [
+      "Feeding a document to an AI tool or a spreadsheet? Plain text is the format all of them accept.",
+    ],
+    faq: [
+      ["Why did my scanned PDF come out empty?", "A scan is a photograph of a page and carries no text layer to extract. Scanned PDFs need OCR first; this tool extracts text that is already in the file."],
+      ["Can it open a password-protected PDF?", "No. A locked PDF has to be unlocked by its owner first; extract from the unprotected copy."],
+    ],
+    updated: "December 30, 2026",
+  },
 ];

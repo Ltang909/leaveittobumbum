@@ -15,7 +15,12 @@ $bbSvgModes = [
     'title' => 'SVG to WebP Converter | Turn Vector Files into WebP in Your Browser | Leave It to Bum Bum',
     'desc' => 'Convert SVG to WebP in your browser at any width, with transparency kept and a small file at the end. Files never leave your device. Free, no account needed.',
     'lede' => 'Your SVG, as a light WebP at the size you pick. Converted right in your browser.'],
+  'avif' => ['name' => 'SVG to AVIF', 'mime' => 'image/avif', 'ext' => 'avif',
+    'title' => 'SVG to AVIF Converter | Turn Vector Files into AVIF in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Convert SVG to AVIF in your browser at any width, with transparency kept and the smallest file of the family. Files never leave your device. Free, no account needed.',
+    'lede' => 'Your SVG, as a tiny AVIF at the size you pick. Converted right in your browser.'],
 ];
+
 $bbSvgMode = isset($bbSvgMode) && isset($bbSvgModes[$bbSvgMode]) ? $bbSvgMode : 'png';
 $bbM = $bbSvgModes[$bbSvgMode];
 $bbSlug = 'svg-to-' . $bbSvgMode;

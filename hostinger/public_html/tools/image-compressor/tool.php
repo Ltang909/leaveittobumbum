@@ -108,9 +108,36 @@ $bbModes = [
       ['The rest of the family', 'The <a href="/tools/image-compressor/">Image Compressor</a> handles any format with a picker. Siblings: <a href="/tools/compress-jpg/">Compress JPG</a> and <a href="/tools/compress-png/">Compress PNG</a>. Target-size pages: <a href="/tools/compress-image-to-100kb/">100KB</a>, <a href="/tools/compress-image-to-200kb/">200KB</a>, <a href="/tools/compress-image-to-500kb/">500KB</a>, <a href="/tools/compress-image-to-1mb/">1MB</a>.'],
     ],
   ],
+  'compress-avif' => [
+    'name' => 'Compress AVIF',
+    'title' => 'Compress AVIF | Shrink AVIF Images in Your Browser | Leave It to Bum Bum',
+    'desc' => 'Compress AVIF images in your browser. Set the quality, see the size before and after, and download a smaller AVIF for your website. Files never leave your device. Free, no account needed.',
+    'h1' => 'Compress AVIF',
+    'lede' => 'Smaller AVIFs for faster pages. Compress them right in your browser.',
+    'panel' => 'Pick some AVIFs',
+    'dropBold' => 'Drop AVIF images here',
+    'dropMeta' => 'AVIFs come in, smaller AVIFs go out. Other image types work too and also come out as AVIF.',
+    'lockedMime' => 'image/avif', 'targetKB' => 0,
+    'howtoName' => 'How to compress an AVIF',
+    'howtoDesc' => 'Shrink an AVIF file in your browser.',
+    'howtoSteps' => ['Drop an AVIF image into the compressor.', 'Set the quality slider. Lower means a smaller file.', 'Bum Bum compresses it right in your browser; your file never leaves your device.', 'Check the before-and-after sizes and download the smaller AVIF.'],
+    'faq' => [
+      ['How much smaller will my AVIF get?', 'AVIF starts out the most efficient format going, so the gains are modest unless the file was saved at maximum quality. Dropping the quality still trims real bytes, and capping the width helps more on oversized images.', 'How much smaller will my AVIF get? AVIF starts out the most efficient format going, so the gains are modest unless the file was saved at maximum quality. Dropping the quality still trims real bytes, and capping the width helps more on oversized images.'],
+      ['Does AVIF keep transparency?', 'Yes. See-through areas stay see-through when an AVIF is compressed here.', 'Yes. See-through areas stay see-through when an AVIF is compressed here.'],
+      ['Which browsers can write AVIF?', 'Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the compressor will say so; Compress WebP is the fallback every browser can write.', 'Which browsers can write AVIF? Chrome writes AVIF right in the browser, and recent Safari versions can too. If your browser cannot write AVIF, the compressor will say so; <a href="/tools/compress-webp/">Compress WebP</a> is the fallback every browser can write.'],
+      ['Can I compress a batch?', 'Yes, up to 20 images at a time.', 'Yes, up to 20 images at a time.'],
+    ],
+    'guideTitle' => 'Compressing AVIFs, the short guide',
+    'guide' => [
+      ['How it works here', 'Your AVIF is re-encoded in your browser at the quality you pick, optionally capped at a maximum width, and handed back smaller. Nothing uploads. Every result shows the size before and after.'],
+      ['Where the real wins are', 'Quality trims the fat; dimensions cut the bone. A hero image saved at 3000 pixels wide and displayed at 1200 is mostly waste, and capping the width to the slot it fills beats any quality setting. The <a href="/tools/resize-image/">Image Resizer</a> does dimensions on their own when you want exact pixels.'],
+      ['The rest of the family', 'The <a href="/tools/image-compressor/">Image Compressor</a> handles any format with a picker. Siblings: <a href="/tools/compress-jpg/">Compress JPG</a>, <a href="/tools/compress-png/">Compress PNG</a>, and <a href="/tools/compress-webp/">Compress WebP</a>. Target-size pages: <a href="/tools/compress-image-to-100kb/">100KB</a>, <a href="/tools/compress-image-to-200kb/">200KB</a>, <a href="/tools/compress-image-to-500kb/">500KB</a>, <a href="/tools/compress-image-to-1mb/">1MB</a>.'],
+    ],
+  ],
+
 ];
-foreach ([100, 200, 500, 1024] as $bbKb) {
-  $bbLabel = $bbKb === 1024 ? '1MB' : $bbKb . 'KB';
+foreach ([20, 50, 100, 200, 500, 1024, 2048] as $bbKb) {
+  $bbLabel = $bbKb === 1024 ? '1MB' : ($bbKb === 2048 ? '2MB' : $bbKb . 'KB');
   $bbSlugT = 'compress-image-to-' . strtolower($bbLabel);
   $bbModes[$bbSlugT] = [
     'name' => 'Compress Image to ' . $bbLabel,
@@ -135,7 +162,7 @@ foreach ([100, 200, 500, 1024] as $bbKb) {
     'guide' => [
       ['How it works here', 'The compressor encodes your image as JPG at a spread of quality settings, picks the best one that fits ' . $bbLabel . ', and only shrinks the dimensions when quality alone cannot get there. Your file never leaves your device while any of that happens.'],
       ['Why forms set these limits', 'Application portals, marketplaces, and email systems cap uploads to keep their storage and pages fast. The cap is about bytes, and bytes are negotiable: the same photo can weigh 4 MB or 90 KB depending on how it is saved. This page does the negotiating for you.'],
-      ['Other sizes and tools', 'Other target sizes: <a href="/tools/compress-image-to-100kb/">100KB</a>, <a href="/tools/compress-image-to-200kb/">200KB</a>, <a href="/tools/compress-image-to-500kb/">500KB</a>, and <a href="/tools/compress-image-to-1mb/">1MB</a>. The <a href="/tools/image-compressor/">Image Compressor</a> gives you the quality slider yourself, and <a href="/tools/compress-jpg/">Compress JPG</a>, <a href="/tools/compress-png/">Compress PNG</a>, and <a href="/tools/compress-webp/">Compress WebP</a> are preset by format. The <a href="/tools/resize-image/">Image Resizer</a> changes dimensions on their own.'],
+      ['Other sizes and tools', 'Other target sizes: <a href="/tools/compress-image-to-20kb/">20KB</a>, <a href="/tools/compress-image-to-50kb/">50KB</a>, <a href="/tools/compress-image-to-100kb/">100KB</a>, <a href="/tools/compress-image-to-200kb/">200KB</a>, <a href="/tools/compress-image-to-500kb/">500KB</a>, <a href="/tools/compress-image-to-1mb/">1MB</a>, and <a href="/tools/compress-image-to-2mb/">2MB</a>. The <a href="/tools/image-compressor/">Image Compressor</a> gives you the quality slider yourself, and <a href="/tools/compress-jpg/">Compress JPG</a>, <a href="/tools/compress-png/">Compress PNG</a>, and <a href="/tools/compress-webp/">Compress WebP</a> are preset by format. The <a href="/tools/resize-image/">Image Resizer</a> changes dimensions on their own.'],
     ],
   ];
 }
@@ -148,7 +175,7 @@ $bbFaqLd = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntit
 foreach ($bbFaqAll as $bbQa) { $bbFaqLd['mainEntity'][] = ['@type' => 'Question', 'name' => $bbQa[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $bbQa[1]]]; }
 $bbHowSteps = [];
 foreach ($bbM['howtoSteps'] as $bbI => $bbStep) { $bbHowSteps[] = ['@type' => 'HowToStep', 'position' => $bbI + 1, 'name' => $bbStep]; }
-$bbDstName = $bbM['targetKB'] > 0 ? 'JPG under ' . ($bbM['targetKB'] === 1024 ? '1MB' : $bbM['targetKB'] . 'KB') : ($bbM['lockedMime'] === 'image/png' ? 'PNG' : ($bbM['lockedMime'] === 'image/webp' ? 'WebP' : 'JPG'));
+$bbDstName = $bbM['targetKB'] > 0 ? 'JPG under ' . ($bbM['targetKB'] === 1024 ? '1MB' : $bbM['targetKB'] . 'KB') : ($bbM['lockedMime'] === 'image/png' ? 'PNG' : ($bbM['lockedMime'] === 'image/webp' ? 'WebP' : ($bbM['lockedMime'] === 'image/avif' ? 'AVIF' : 'JPG')));
 ?>
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="format-detection" content="telephone=no,date=no,address=no,email=no"><title><?= htmlspecialchars($bbM['title']) ?></title>
 <meta name="description" content="<?= htmlspecialchars($bbM['desc']) ?>">
