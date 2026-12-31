@@ -4,7 +4,7 @@ import { join } from 'node:path';
 export const FIXTURES = join(__dirname, 'fixtures');
 export const fixture = (name: string) => join(FIXTURES, name);
 
-/** The 51 live tools, mirroring hostinger/public_html/tools/registry.json.
+/** The 73 live tools, mirroring hostinger/public_html/tools/registry.json.
  *  `primary` is each page's primary control (real id from the page source).
  *  Day Log is accounts-only: for a guest its primary control is the
  *  sign-in CTA, which is all a signed-out visitor ever sees. */
@@ -61,6 +61,28 @@ export const TOOLS: ToolDef[] = [
   { key: 'webm-to-gif', name: 'WebM to GIF Converter', url: '/tools/webm-to-gif/', primary: '#vcDrop' },
   { key: 'mp4-to-mp3', name: 'MP4 to MP3 Converter', url: '/tools/mp4-to-mp3/', primary: '#vcDrop' },
   { key: 'mp4-to-wav', name: 'MP4 to WAV Converter', url: '/tools/mp4-to-wav/', primary: '#vcDrop' },
+  { key: 'mkv-to-mp4', name: 'MKV to MP4 Converter', url: '/tools/mkv-to-mp4/', primary: '#vcDrop' },
+  { key: 'avi-to-mp4', name: 'AVI to MP4 Converter', url: '/tools/avi-to-mp4/', primary: '#vcDrop' },
+  { key: 'mp4-to-mov', name: 'MP4 to MOV Converter', url: '/tools/mp4-to-mov/', primary: '#vcDrop' },
+  { key: 'mov-to-gif', name: 'MOV to GIF Converter', url: '/tools/mov-to-gif/', primary: '#vcDrop' },
+  { key: 'video-compressor', name: 'Video Compressor', url: '/tools/video-compressor/', primary: '#vcDrop' },
+  { key: 'mov-to-mp3', name: 'MOV to MP3 Converter', url: '/tools/mov-to-mp3/', primary: '#vcDrop' },
+  { key: 'webm-to-mp3', name: 'WebM to MP3 Converter', url: '/tools/webm-to-mp3/', primary: '#vcDrop' },
+  { key: 'mov-to-wav', name: 'MOV to WAV Converter', url: '/tools/mov-to-wav/', primary: '#vcDrop' },
+  { key: 'webm-to-wav', name: 'WebM to WAV Converter', url: '/tools/webm-to-wav/', primary: '#vcDrop' },
+  { key: 'mp3-to-wav', name: 'MP3 to WAV Converter', url: '/tools/mp3-to-wav/', primary: '#vcDrop' },
+  { key: 'wav-to-mp3', name: 'WAV to MP3 Converter', url: '/tools/wav-to-mp3/', primary: '#vcDrop' },
+  { key: 'm4a-to-mp3', name: 'M4A to MP3 Converter', url: '/tools/m4a-to-mp3/', primary: '#vcDrop' },
+  { key: 'm4a-to-wav', name: 'M4A to WAV Converter', url: '/tools/m4a-to-wav/', primary: '#vcDrop' },
+  { key: 'mp3-to-m4a', name: 'MP3 to M4A Converter', url: '/tools/mp3-to-m4a/', primary: '#vcDrop' },
+  { key: 'ogg-to-mp3', name: 'OGG to MP3 Converter', url: '/tools/ogg-to-mp3/', primary: '#vcDrop' },
+  { key: 'mp3-to-ogg', name: 'MP3 to OGG Converter', url: '/tools/mp3-to-ogg/', primary: '#vcDrop' },
+  { key: 'flac-to-mp3', name: 'FLAC to MP3 Converter', url: '/tools/flac-to-mp3/', primary: '#vcDrop' },
+  { key: 'aac-to-mp3', name: 'AAC to MP3 Converter', url: '/tools/aac-to-mp3/', primary: '#vcDrop' },
+  { key: 'opus-to-mp3', name: 'Opus to MP3 Converter', url: '/tools/opus-to-mp3/', primary: '#vcDrop' },
+  { key: 'png-to-ico', name: 'PNG to ICO Converter', url: '/tools/png-to-ico/', primary: '#dropzone' },
+  { key: 'rotate-pdf', name: 'Rotate PDF', url: '/tools/rotate-pdf/', primary: '#dropzone' },
+  { key: 'pdf-to-text', name: 'PDF to Text', url: '/tools/pdf-to-text/', primary: '#dropzone' },
 ];
 
 /** Social links every footer (Next chrome AND the PHP tool-page footer)
